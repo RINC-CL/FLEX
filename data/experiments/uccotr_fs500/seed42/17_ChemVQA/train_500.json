@@ -1,0 +1,7002 @@
+[
+  {
+    "id": "mol_430",
+    "image": "ChemVQA/train/mol_430.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "15"
+      }
+    ]
+  },
+  {
+    "id": "mol_219",
+    "image": "ChemVQA/train/mol_219.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_477",
+    "image": "ChemVQA/train/mol_477.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_1004",
+    "image": "ChemVQA/train/mol_1004.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "13"
+      }
+    ]
+  },
+  {
+    "id": "mol_1313",
+    "image": "ChemVQA/train/mol_1313.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "31"
+      }
+    ]
+  },
+  {
+    "id": "mol_360",
+    "image": "ChemVQA/train/mol_360.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "204.74 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_1578",
+    "image": "ChemVQA/train/mol_1578.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "22"
+      }
+    ]
+  },
+  {
+    "id": "mol_926",
+    "image": "ChemVQA/train/mol_926.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "8"
+      }
+    ]
+  },
+  {
+    "id": "mol_899",
+    "image": "ChemVQA/train/mol_899.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "182.24 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_804",
+    "image": "ChemVQA/train/mol_804.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_671",
+    "image": "ChemVQA/train/mol_671.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "21"
+      }
+    ]
+  },
+  {
+    "id": "mol_398",
+    "image": "ChemVQA/train/mol_398.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_1100",
+    "image": "ChemVQA/train/mol_1100.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_958",
+    "image": "ChemVQA/train/mol_958.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "140.63 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_1171",
+    "image": "ChemVQA/train/mol_1171.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "21"
+      }
+    ]
+  },
+  {
+    "id": "mol_415",
+    "image": "ChemVQA/train/mol_415.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "id": "mol_1187",
+    "image": "ChemVQA/train/mol_1187.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "26"
+      }
+    ]
+  },
+  {
+    "id": "mol_987",
+    "image": "ChemVQA/train/mol_987.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "24"
+      }
+    ]
+  },
+  {
+    "id": "mol_210",
+    "image": "ChemVQA/train/mol_210.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_1452",
+    "image": "ChemVQA/train/mol_1452.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "102.14 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_165",
+    "image": "ChemVQA/train/mol_165.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "id": "mol_1906",
+    "image": "ChemVQA/train/mol_1906.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_1182",
+    "image": "ChemVQA/train/mol_1182.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C3H10O"
+      }
+    ]
+  },
+  {
+    "id": "mol_336",
+    "image": "ChemVQA/train/mol_336.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_252",
+    "image": "ChemVQA/train/mol_252.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Alcohol', 'Alkene', 'Ether']"
+      }
+    ]
+  },
+  {
+    "id": "mol_620",
+    "image": "ChemVQA/train/mol_620.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_672",
+    "image": "ChemVQA/train/mol_672.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_557",
+    "image": "ChemVQA/train/mol_557.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_487",
+    "image": "ChemVQA/train/mol_487.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C8H18N2O6S"
+      }
+    ]
+  },
+  {
+    "id": "mol_1873",
+    "image": "ChemVQA/train/mol_1873.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "38"
+      }
+    ]
+  },
+  {
+    "id": "mol_774",
+    "image": "ChemVQA/train/mol_774.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "mol_1700",
+    "image": "ChemVQA/train/mol_1700.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "30"
+      }
+    ]
+  },
+  {
+    "id": "mol_639",
+    "image": "ChemVQA/train/mol_639.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "20"
+      }
+    ]
+  },
+  {
+    "id": "mol_1502",
+    "image": "ChemVQA/train/mol_1502.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "230.31 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_1423",
+    "image": "ChemVQA/train/mol_1423.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_1269",
+    "image": "ChemVQA/train/mol_1269.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "16"
+      }
+    ]
+  },
+  {
+    "id": "mol_374",
+    "image": "ChemVQA/train/mol_374.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "mol_1179",
+    "image": "ChemVQA/train/mol_1179.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "28"
+      }
+    ]
+  },
+  {
+    "id": "mol_730",
+    "image": "ChemVQA/train/mol_730.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "12"
+      }
+    ]
+  },
+  {
+    "id": "mol_1423",
+    "image": "ChemVQA/train/mol_1423.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Carboxylic acid', 'Amine', 'Carbonyl', 'Halogen compound', 'Nitro compound']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1103",
+    "image": "ChemVQA/train/mol_1103.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "17"
+      }
+    ]
+  },
+  {
+    "id": "mol_234",
+    "image": "ChemVQA/train/mol_234.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "8"
+      }
+    ]
+  },
+  {
+    "id": "mol_1251",
+    "image": "ChemVQA/train/mol_1251.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "14"
+      }
+    ]
+  },
+  {
+    "id": "mol_1455",
+    "image": "ChemVQA/train/mol_1455.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "43"
+      }
+    ]
+  },
+  {
+    "id": "mol_1599",
+    "image": "ChemVQA/train/mol_1599.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_167",
+    "image": "ChemVQA/train/mol_167.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "mol_534",
+    "image": "ChemVQA/train/mol_534.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_1028",
+    "image": "ChemVQA/train/mol_1028.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_1909",
+    "image": "ChemVQA/train/mol_1909.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "id": "mol_1252",
+    "image": "ChemVQA/train/mol_1252.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "14"
+      }
+    ]
+  },
+  {
+    "id": "mol_747",
+    "image": "ChemVQA/train/mol_747.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "id": "mol_766",
+    "image": "ChemVQA/train/mol_766.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "21"
+      }
+    ]
+  },
+  {
+    "id": "mol_1094",
+    "image": "ChemVQA/train/mol_1094.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_305",
+    "image": "ChemVQA/train/mol_305.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_59",
+    "image": "ChemVQA/train/mol_59.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C14H25FO"
+      }
+    ]
+  },
+  {
+    "id": "mol_1464",
+    "image": "ChemVQA/train/mol_1464.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_1134",
+    "image": "ChemVQA/train/mol_1134.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "mol_1059",
+    "image": "ChemVQA/train/mol_1059.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C12H15N3O"
+      }
+    ]
+  },
+  {
+    "id": "mol_676",
+    "image": "ChemVQA/train/mol_676.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C11H26BrNO"
+      }
+    ]
+  },
+  {
+    "id": "mol_542",
+    "image": "ChemVQA/train/mol_542.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C7H10N2O"
+      }
+    ]
+  },
+  {
+    "id": "mol_888",
+    "image": "ChemVQA/train/mol_888.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Non-polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_938",
+    "image": "ChemVQA/train/mol_938.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_194",
+    "image": "ChemVQA/train/mol_194.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "16"
+      }
+    ]
+  },
+  {
+    "id": "mol_1694",
+    "image": "ChemVQA/train/mol_1694.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "mol_1496",
+    "image": "ChemVQA/train/mol_1496.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_815",
+    "image": "ChemVQA/train/mol_815.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Alcohol', 'Carbonyl', 'Ether']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1816",
+    "image": "ChemVQA/train/mol_1816.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "105.14 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_876",
+    "image": "ChemVQA/train/mol_876.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C6H18O3S2"
+      }
+    ]
+  },
+  {
+    "id": "mol_257",
+    "image": "ChemVQA/train/mol_257.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C7H14Cl2O2"
+      }
+    ]
+  },
+  {
+    "id": "mol_15",
+    "image": "ChemVQA/train/mol_15.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Alcohol', 'Amide', 'Carbonyl']"
+      }
+    ]
+  },
+  {
+    "id": "mol_480",
+    "image": "ChemVQA/train/mol_480.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "25"
+      }
+    ]
+  },
+  {
+    "id": "mol_629",
+    "image": "ChemVQA/train/mol_629.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_682",
+    "image": "ChemVQA/train/mol_682.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C11H23Cl2FO2"
+      }
+    ]
+  },
+  {
+    "id": "mol_1460",
+    "image": "ChemVQA/train/mol_1460.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "286.42 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_798",
+    "image": "ChemVQA/train/mol_798.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "188.24 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_419",
+    "image": "ChemVQA/train/mol_419.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "28"
+      }
+    ]
+  },
+  {
+    "id": "mol_388",
+    "image": "ChemVQA/train/mol_388.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "122.23 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_812",
+    "image": "ChemVQA/train/mol_812.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "123.18 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_1087",
+    "image": "ChemVQA/train/mol_1087.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "21"
+      }
+    ]
+  },
+  {
+    "id": "mol_859",
+    "image": "ChemVQA/train/mol_859.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_184",
+    "image": "ChemVQA/train/mol_184.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "202.68 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_849",
+    "image": "ChemVQA/train/mol_849.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "mol_1065",
+    "image": "ChemVQA/train/mol_1065.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_1109",
+    "image": "ChemVQA/train/mol_1109.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C7H18ClNO"
+      }
+    ]
+  },
+  {
+    "id": "mol_1621",
+    "image": "ChemVQA/train/mol_1621.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "mol_1825",
+    "image": "ChemVQA/train/mol_1825.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_1394",
+    "image": "ChemVQA/train/mol_1394.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_822",
+    "image": "ChemVQA/train/mol_822.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "mol_1255",
+    "image": "ChemVQA/train/mol_1255.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_515",
+    "image": "ChemVQA/train/mol_515.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_1699",
+    "image": "ChemVQA/train/mol_1699.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "24"
+      }
+    ]
+  },
+  {
+    "id": "mol_703",
+    "image": "ChemVQA/train/mol_703.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_964",
+    "image": "ChemVQA/train/mol_964.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_1274",
+    "image": "ChemVQA/train/mol_1274.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C6H19NO5S2"
+      }
+    ]
+  },
+  {
+    "id": "mol_1898",
+    "image": "ChemVQA/train/mol_1898.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_1867",
+    "image": "ChemVQA/train/mol_1867.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_45",
+    "image": "ChemVQA/train/mol_45.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_72",
+    "image": "ChemVQA/train/mol_72.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "id": "mol_901",
+    "image": "ChemVQA/train/mol_901.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C9H24O4S"
+      }
+    ]
+  },
+  {
+    "id": "mol_1560",
+    "image": "ChemVQA/train/mol_1560.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "8"
+      }
+    ]
+  },
+  {
+    "id": "mol_1400",
+    "image": "ChemVQA/train/mol_1400.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "14"
+      }
+    ]
+  },
+  {
+    "id": "mol_981",
+    "image": "ChemVQA/train/mol_981.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "mol_842",
+    "image": "ChemVQA/train/mol_842.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "146.19 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_570",
+    "image": "ChemVQA/train/mol_570.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "32"
+      }
+    ]
+  },
+  {
+    "id": "mol_433",
+    "image": "ChemVQA/train/mol_433.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "17"
+      }
+    ]
+  },
+  {
+    "id": "mol_1628",
+    "image": "ChemVQA/train/mol_1628.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "16"
+      }
+    ]
+  },
+  {
+    "id": "mol_539",
+    "image": "ChemVQA/train/mol_539.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_1847",
+    "image": "ChemVQA/train/mol_1847.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_1830",
+    "image": "ChemVQA/train/mol_1830.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Alcohol', 'Amine', 'Sulfonic acid']"
+      }
+    ]
+  },
+  {
+    "id": "mol_915",
+    "image": "ChemVQA/train/mol_915.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "13"
+      }
+    ]
+  },
+  {
+    "id": "mol_1740",
+    "image": "ChemVQA/train/mol_1740.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "id": "mol_655",
+    "image": "ChemVQA/train/mol_655.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "92.18 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_652",
+    "image": "ChemVQA/train/mol_652.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "id": "mol_1144",
+    "image": "ChemVQA/train/mol_1144.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "7"
+      }
+    ]
+  },
+  {
+    "id": "mol_1072",
+    "image": "ChemVQA/train/mol_1072.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_709",
+    "image": "ChemVQA/train/mol_709.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Halogen compound', 'Nitrile']"
+      }
+    ]
+  },
+  {
+    "id": "mol_383",
+    "image": "ChemVQA/train/mol_383.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Carboxylic acid', 'Carbonyl', 'Halogen compound']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1384",
+    "image": "ChemVQA/train/mol_1384.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "mol_1631",
+    "image": "ChemVQA/train/mol_1631.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_170",
+    "image": "ChemVQA/train/mol_170.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "39"
+      }
+    ]
+  },
+  {
+    "id": "mol_1220",
+    "image": "ChemVQA/train/mol_1220.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C7H17FO2"
+      }
+    ]
+  },
+  {
+    "id": "mol_247",
+    "image": "ChemVQA/train/mol_247.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C5H16O3"
+      }
+    ]
+  },
+  {
+    "id": "mol_1672",
+    "image": "ChemVQA/train/mol_1672.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "15"
+      }
+    ]
+  },
+  {
+    "id": "mol_1203",
+    "image": "ChemVQA/train/mol_1203.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "35"
+      }
+    ]
+  },
+  {
+    "id": "mol_147",
+    "image": "ChemVQA/train/mol_147.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "7"
+      }
+    ]
+  },
+  {
+    "id": "mol_1137",
+    "image": "ChemVQA/train/mol_1137.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Alcohol', 'Amine', 'Aromatic compound', 'Nitro compound']"
+      }
+    ]
+  },
+  {
+    "id": "mol_687",
+    "image": "ChemVQA/train/mol_687.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "5"
+      }
+    ]
+  },
+  {
+    "id": "mol_914",
+    "image": "ChemVQA/train/mol_914.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "8"
+      }
+    ]
+  },
+  {
+    "id": "mol_298",
+    "image": "ChemVQA/train/mol_298.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C4H14ClN"
+      }
+    ]
+  },
+  {
+    "id": "mol_685",
+    "image": "ChemVQA/train/mol_685.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C8H19NO5"
+      }
+    ]
+  },
+  {
+    "id": "mol_41",
+    "image": "ChemVQA/train/mol_41.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "id": "mol_865",
+    "image": "ChemVQA/train/mol_865.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "251.32 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_648",
+    "image": "ChemVQA/train/mol_648.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_1845",
+    "image": "ChemVQA/train/mol_1845.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_761",
+    "image": "ChemVQA/train/mol_761.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "6"
+      }
+    ]
+  },
+  {
+    "id": "mol_1715",
+    "image": "ChemVQA/train/mol_1715.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "153.22 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_282",
+    "image": "ChemVQA/train/mol_282.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "35"
+      }
+    ]
+  },
+  {
+    "id": "mol_835",
+    "image": "ChemVQA/train/mol_835.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Alcohol', 'Sulfonic acid']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1761",
+    "image": "ChemVQA/train/mol_1761.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "195.31 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_511",
+    "image": "ChemVQA/train/mol_511.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "25"
+      }
+    ]
+  },
+  {
+    "id": "mol_1205",
+    "image": "ChemVQA/train/mol_1205.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_1387",
+    "image": "ChemVQA/train/mol_1387.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "40"
+      }
+    ]
+  },
+  {
+    "id": "mol_189",
+    "image": "ChemVQA/train/mol_189.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "id": "mol_1402",
+    "image": "ChemVQA/train/mol_1402.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C9H19NO4"
+      }
+    ]
+  },
+  {
+    "id": "mol_918",
+    "image": "ChemVQA/train/mol_918.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Carboxylic acid', 'Carbonyl', 'Ether']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1876",
+    "image": "ChemVQA/train/mol_1876.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C9H26BrNOS"
+      }
+    ]
+  },
+  {
+    "id": "mol_968",
+    "image": "ChemVQA/train/mol_968.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Alcohol', 'Amine']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1176",
+    "image": "ChemVQA/train/mol_1176.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "7"
+      }
+    ]
+  },
+  {
+    "id": "mol_165",
+    "image": "ChemVQA/train/mol_165.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "id": "mol_595",
+    "image": "ChemVQA/train/mol_595.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_157",
+    "image": "ChemVQA/train/mol_157.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "28"
+      }
+    ]
+  },
+  {
+    "id": "mol_377",
+    "image": "ChemVQA/train/mol_377.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "30"
+      }
+    ]
+  },
+  {
+    "id": "mol_1131",
+    "image": "ChemVQA/train/mol_1131.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "245.34 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_423",
+    "image": "ChemVQA/train/mol_423.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Amine', 'Alkene', 'Aromatic compound', 'Halogen compound']"
+      }
+    ]
+  },
+  {
+    "id": "mol_763",
+    "image": "ChemVQA/train/mol_763.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "29"
+      }
+    ]
+  },
+  {
+    "id": "mol_920",
+    "image": "ChemVQA/train/mol_920.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Non-polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_477",
+    "image": "ChemVQA/train/mol_477.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "mol_539",
+    "image": "ChemVQA/train/mol_539.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "6"
+      }
+    ]
+  },
+  {
+    "id": "mol_564",
+    "image": "ChemVQA/train/mol_564.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C6H14BrNO"
+      }
+    ]
+  },
+  {
+    "id": "mol_251",
+    "image": "ChemVQA/train/mol_251.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "mol_1150",
+    "image": "ChemVQA/train/mol_1150.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_1019",
+    "image": "ChemVQA/train/mol_1019.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_989",
+    "image": "ChemVQA/train/mol_989.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "136.22 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_1131",
+    "image": "ChemVQA/train/mol_1131.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "23"
+      }
+    ]
+  },
+  {
+    "id": "mol_1197",
+    "image": "ChemVQA/train/mol_1197.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "19"
+      }
+    ]
+  },
+  {
+    "id": "mol_1450",
+    "image": "ChemVQA/train/mol_1450.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C9H17N3O"
+      }
+    ]
+  },
+  {
+    "id": "mol_266",
+    "image": "ChemVQA/train/mol_266.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_150",
+    "image": "ChemVQA/train/mol_150.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_361",
+    "image": "ChemVQA/train/mol_361.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "8"
+      }
+    ]
+  },
+  {
+    "id": "mol_1662",
+    "image": "ChemVQA/train/mol_1662.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "id": "mol_1650",
+    "image": "ChemVQA/train/mol_1650.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "5"
+      }
+    ]
+  },
+  {
+    "id": "mol_300",
+    "image": "ChemVQA/train/mol_300.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_1847",
+    "image": "ChemVQA/train/mol_1847.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "CHN"
+      }
+    ]
+  },
+  {
+    "id": "mol_1273",
+    "image": "ChemVQA/train/mol_1273.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "183.32 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_1333",
+    "image": "ChemVQA/train/mol_1333.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "mol_239",
+    "image": "ChemVQA/train/mol_239.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_1728",
+    "image": "ChemVQA/train/mol_1728.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "18"
+      }
+    ]
+  },
+  {
+    "id": "mol_769",
+    "image": "ChemVQA/train/mol_769.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "8"
+      }
+    ]
+  },
+  {
+    "id": "mol_1127",
+    "image": "ChemVQA/train/mol_1127.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "14"
+      }
+    ]
+  },
+  {
+    "id": "mol_1042",
+    "image": "ChemVQA/train/mol_1042.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "id": "mol_593",
+    "image": "ChemVQA/train/mol_593.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Alcohol', 'Amine', 'Halogen compound']"
+      }
+    ]
+  },
+  {
+    "id": "mol_210",
+    "image": "ChemVQA/train/mol_210.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "16"
+      }
+    ]
+  },
+  {
+    "id": "mol_303",
+    "image": "ChemVQA/train/mol_303.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "7"
+      }
+    ]
+  },
+  {
+    "id": "mol_269",
+    "image": "ChemVQA/train/mol_269.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "125.01 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_1245",
+    "image": "ChemVQA/train/mol_1245.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_1722",
+    "image": "ChemVQA/train/mol_1722.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C12H20BrNO"
+      }
+    ]
+  },
+  {
+    "id": "mol_55",
+    "image": "ChemVQA/train/mol_55.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C4H9ClO2"
+      }
+    ]
+  },
+  {
+    "id": "mol_51",
+    "image": "ChemVQA/train/mol_51.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_187",
+    "image": "ChemVQA/train/mol_187.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "15"
+      }
+    ]
+  },
+  {
+    "id": "mol_838",
+    "image": "ChemVQA/train/mol_838.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "6"
+      }
+    ]
+  },
+  {
+    "id": "mol_1840",
+    "image": "ChemVQA/train/mol_1840.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "9"
+      }
+    ]
+  },
+  {
+    "id": "mol_1576",
+    "image": "ChemVQA/train/mol_1576.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C10H29NO3"
+      }
+    ]
+  },
+  {
+    "id": "mol_1062",
+    "image": "ChemVQA/train/mol_1062.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Alcohol', 'Amine', 'Halogen compound']"
+      }
+    ]
+  },
+  {
+    "id": "mol_840",
+    "image": "ChemVQA/train/mol_840.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "198.35 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_461",
+    "image": "ChemVQA/train/mol_461.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "29"
+      }
+    ]
+  },
+  {
+    "id": "mol_426",
+    "image": "ChemVQA/train/mol_426.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "55.08 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_597",
+    "image": "ChemVQA/train/mol_597.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_885",
+    "image": "ChemVQA/train/mol_885.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "mol_1338",
+    "image": "ChemVQA/train/mol_1338.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Non-polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_1791",
+    "image": "ChemVQA/train/mol_1791.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "7"
+      }
+    ]
+  },
+  {
+    "id": "mol_235",
+    "image": "ChemVQA/train/mol_235.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "id": "mol_1282",
+    "image": "ChemVQA/train/mol_1282.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "38"
+      }
+    ]
+  },
+  {
+    "id": "mol_179",
+    "image": "ChemVQA/train/mol_179.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "id": "mol_955",
+    "image": "ChemVQA/train/mol_955.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "213.16 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_807",
+    "image": "ChemVQA/train/mol_807.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "7"
+      }
+    ]
+  },
+  {
+    "id": "mol_981",
+    "image": "ChemVQA/train/mol_981.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C9H14FNO2"
+      }
+    ]
+  },
+  {
+    "id": "mol_806",
+    "image": "ChemVQA/train/mol_806.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "22"
+      }
+    ]
+  },
+  {
+    "id": "mol_645",
+    "image": "ChemVQA/train/mol_645.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "20"
+      }
+    ]
+  },
+  {
+    "id": "mol_1675",
+    "image": "ChemVQA/train/mol_1675.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "248.59 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_1237",
+    "image": "ChemVQA/train/mol_1237.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "13"
+      }
+    ]
+  },
+  {
+    "id": "mol_903",
+    "image": "ChemVQA/train/mol_903.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "19"
+      }
+    ]
+  },
+  {
+    "id": "mol_928",
+    "image": "ChemVQA/train/mol_928.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "6"
+      }
+    ]
+  },
+  {
+    "id": "mol_1523",
+    "image": "ChemVQA/train/mol_1523.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "id": "mol_1660",
+    "image": "ChemVQA/train/mol_1660.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_443",
+    "image": "ChemVQA/train/mol_443.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_918",
+    "image": "ChemVQA/train/mol_918.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_694",
+    "image": "ChemVQA/train/mol_694.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "6"
+      }
+    ]
+  },
+  {
+    "id": "mol_786",
+    "image": "ChemVQA/train/mol_786.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C8H23NOS"
+      }
+    ]
+  },
+  {
+    "id": "mol_117",
+    "image": "ChemVQA/train/mol_117.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_1226",
+    "image": "ChemVQA/train/mol_1226.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Amine', 'Carbonyl', 'Acyl chloride', 'Halogen compound', 'Nitrile']"
+      }
+    ]
+  },
+  {
+    "id": "mol_812",
+    "image": "ChemVQA/train/mol_812.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "14"
+      }
+    ]
+  },
+  {
+    "id": "mol_460",
+    "image": "ChemVQA/train/mol_460.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "231.41 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_1638",
+    "image": "ChemVQA/train/mol_1638.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_557",
+    "image": "ChemVQA/train/mol_557.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_1135",
+    "image": "ChemVQA/train/mol_1135.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_1522",
+    "image": "ChemVQA/train/mol_1522.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_1018",
+    "image": "ChemVQA/train/mol_1018.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_1065",
+    "image": "ChemVQA/train/mol_1065.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "16"
+      }
+    ]
+  },
+  {
+    "id": "mol_442",
+    "image": "ChemVQA/train/mol_442.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "29"
+      }
+    ]
+  },
+  {
+    "id": "mol_1255",
+    "image": "ChemVQA/train/mol_1255.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "32"
+      }
+    ]
+  },
+  {
+    "id": "mol_792",
+    "image": "ChemVQA/train/mol_792.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_1554",
+    "image": "ChemVQA/train/mol_1554.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_54",
+    "image": "ChemVQA/train/mol_54.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "mol_160",
+    "image": "ChemVQA/train/mol_160.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "24"
+      }
+    ]
+  },
+  {
+    "id": "mol_994",
+    "image": "ChemVQA/train/mol_994.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "id": "mol_206",
+    "image": "ChemVQA/train/mol_206.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "26"
+      }
+    ]
+  },
+  {
+    "id": "mol_874",
+    "image": "ChemVQA/train/mol_874.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C7H17NO"
+      }
+    ]
+  },
+  {
+    "id": "mol_765",
+    "image": "ChemVQA/train/mol_765.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "29"
+      }
+    ]
+  },
+  {
+    "id": "mol_721",
+    "image": "ChemVQA/train/mol_721.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C9H24ClNO"
+      }
+    ]
+  },
+  {
+    "id": "mol_774",
+    "image": "ChemVQA/train/mol_774.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "6"
+      }
+    ]
+  },
+  {
+    "id": "mol_824",
+    "image": "ChemVQA/train/mol_824.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C4H14FN"
+      }
+    ]
+  },
+  {
+    "id": "mol_399",
+    "image": "ChemVQA/train/mol_399.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C9H16N2O2"
+      }
+    ]
+  },
+  {
+    "id": "mol_388",
+    "image": "ChemVQA/train/mol_388.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C5H14OS"
+      }
+    ]
+  },
+  {
+    "id": "mol_1615",
+    "image": "ChemVQA/train/mol_1615.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_1637",
+    "image": "ChemVQA/train/mol_1637.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "id": "mol_860",
+    "image": "ChemVQA/train/mol_860.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_1021",
+    "image": "ChemVQA/train/mol_1021.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "id": "mol_142",
+    "image": "ChemVQA/train/mol_142.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "5"
+      }
+    ]
+  },
+  {
+    "id": "mol_1072",
+    "image": "ChemVQA/train/mol_1072.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "mol_1045",
+    "image": "ChemVQA/train/mol_1045.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Carboxylic acid', 'Carbonyl', 'Acyl chloride', 'Halogen compound']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1812",
+    "image": "ChemVQA/train/mol_1812.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_1571",
+    "image": "ChemVQA/train/mol_1571.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "23"
+      }
+    ]
+  },
+  {
+    "id": "mol_1279",
+    "image": "ChemVQA/train/mol_1279.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "35"
+      }
+    ]
+  },
+  {
+    "id": "mol_896",
+    "image": "ChemVQA/train/mol_896.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "11"
+      }
+    ]
+  },
+  {
+    "id": "mol_122",
+    "image": "ChemVQA/train/mol_122.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "25"
+      }
+    ]
+  },
+  {
+    "id": "mol_1699",
+    "image": "ChemVQA/train/mol_1699.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "134.22 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_515",
+    "image": "ChemVQA/train/mol_515.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Non-polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_1130",
+    "image": "ChemVQA/train/mol_1130.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_156",
+    "image": "ChemVQA/train/mol_156.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_213",
+    "image": "ChemVQA/train/mol_213.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "mol_1470",
+    "image": "ChemVQA/train/mol_1470.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Halogen compound', 'Nitrile']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1207",
+    "image": "ChemVQA/train/mol_1207.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "172.24 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_1015",
+    "image": "ChemVQA/train/mol_1015.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "77.13 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_1613",
+    "image": "ChemVQA/train/mol_1613.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "id": "mol_1490",
+    "image": "ChemVQA/train/mol_1490.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_1469",
+    "image": "ChemVQA/train/mol_1469.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "id": "mol_146",
+    "image": "ChemVQA/train/mol_146.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "mol_1557",
+    "image": "ChemVQA/train/mol_1557.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "9"
+      }
+    ]
+  },
+  {
+    "id": "mol_1746",
+    "image": "ChemVQA/train/mol_1746.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "11"
+      }
+    ]
+  },
+  {
+    "id": "mol_1314",
+    "image": "ChemVQA/train/mol_1314.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "7"
+      }
+    ]
+  },
+  {
+    "id": "mol_799",
+    "image": "ChemVQA/train/mol_799.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_710",
+    "image": "ChemVQA/train/mol_710.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "id": "mol_743",
+    "image": "ChemVQA/train/mol_743.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "11"
+      }
+    ]
+  },
+  {
+    "id": "mol_638",
+    "image": "ChemVQA/train/mol_638.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C9H19BrCl2O3"
+      }
+    ]
+  },
+  {
+    "id": "mol_1267",
+    "image": "ChemVQA/train/mol_1267.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "id": "mol_379",
+    "image": "ChemVQA/train/mol_379.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "40"
+      }
+    ]
+  },
+  {
+    "id": "mol_1801",
+    "image": "ChemVQA/train/mol_1801.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C9H23N3"
+      }
+    ]
+  },
+  {
+    "id": "mol_1594",
+    "image": "ChemVQA/train/mol_1594.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C6H15FO"
+      }
+    ]
+  },
+  {
+    "id": "mol_552",
+    "image": "ChemVQA/train/mol_552.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "158.24 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_1263",
+    "image": "ChemVQA/train/mol_1263.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "30"
+      }
+    ]
+  },
+  {
+    "id": "mol_1753",
+    "image": "ChemVQA/train/mol_1753.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "17"
+      }
+    ]
+  },
+  {
+    "id": "mol_119",
+    "image": "ChemVQA/train/mol_119.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "211.3 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_1006",
+    "image": "ChemVQA/train/mol_1006.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "mol_1711",
+    "image": "ChemVQA/train/mol_1711.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_1534",
+    "image": "ChemVQA/train/mol_1534.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "168.17 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_1170",
+    "image": "ChemVQA/train/mol_1170.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_579",
+    "image": "ChemVQA/train/mol_579.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Carbonyl', 'Halogen compound']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1217",
+    "image": "ChemVQA/train/mol_1217.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "13"
+      }
+    ]
+  },
+  {
+    "id": "mol_931",
+    "image": "ChemVQA/train/mol_931.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_527",
+    "image": "ChemVQA/train/mol_527.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_912",
+    "image": "ChemVQA/train/mol_912.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "172.2 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_395",
+    "image": "ChemVQA/train/mol_395.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "29"
+      }
+    ]
+  },
+  {
+    "id": "mol_24",
+    "image": "ChemVQA/train/mol_24.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "38"
+      }
+    ]
+  },
+  {
+    "id": "mol_1299",
+    "image": "ChemVQA/train/mol_1299.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "19"
+      }
+    ]
+  },
+  {
+    "id": "mol_1627",
+    "image": "ChemVQA/train/mol_1627.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "6"
+      }
+    ]
+  },
+  {
+    "id": "mol_1063",
+    "image": "ChemVQA/train/mol_1063.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_718",
+    "image": "ChemVQA/train/mol_718.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_613",
+    "image": "ChemVQA/train/mol_613.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "7"
+      }
+    ]
+  },
+  {
+    "id": "mol_1572",
+    "image": "ChemVQA/train/mol_1572.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "6"
+      }
+    ]
+  },
+  {
+    "id": "mol_519",
+    "image": "ChemVQA/train/mol_519.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "22"
+      }
+    ]
+  },
+  {
+    "id": "mol_1260",
+    "image": "ChemVQA/train/mol_1260.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Aromatic heterocycle', 'Ether']"
+      }
+    ]
+  },
+  {
+    "id": "mol_871",
+    "image": "ChemVQA/train/mol_871.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "38"
+      }
+    ]
+  },
+  {
+    "id": "mol_32",
+    "image": "ChemVQA/train/mol_32.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C11H31FN2O3S"
+      }
+    ]
+  },
+  {
+    "id": "mol_1214",
+    "image": "ChemVQA/train/mol_1214.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "22"
+      }
+    ]
+  },
+  {
+    "id": "mol_795",
+    "image": "ChemVQA/train/mol_795.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "mol_714",
+    "image": "ChemVQA/train/mol_714.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "32"
+      }
+    ]
+  },
+  {
+    "id": "mol_678",
+    "image": "ChemVQA/train/mol_678.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "19"
+      }
+    ]
+  },
+  {
+    "id": "mol_1784",
+    "image": "ChemVQA/train/mol_1784.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "mol_1586",
+    "image": "ChemVQA/train/mol_1586.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "17"
+      }
+    ]
+  },
+  {
+    "id": "mol_531",
+    "image": "ChemVQA/train/mol_531.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "17"
+      }
+    ]
+  },
+  {
+    "id": "mol_1362",
+    "image": "ChemVQA/train/mol_1362.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Carboxylic acid', 'Alcohol', 'Carbonyl', 'Aromatic heterocycle']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1028",
+    "image": "ChemVQA/train/mol_1028.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "38"
+      }
+    ]
+  },
+  {
+    "id": "mol_1749",
+    "image": "ChemVQA/train/mol_1749.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "16"
+      }
+    ]
+  },
+  {
+    "id": "mol_1375",
+    "image": "ChemVQA/train/mol_1375.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_1245",
+    "image": "ChemVQA/train/mol_1245.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C15H22ClN"
+      }
+    ]
+  },
+  {
+    "id": "mol_942",
+    "image": "ChemVQA/train/mol_942.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "5"
+      }
+    ]
+  },
+  {
+    "id": "mol_1674",
+    "image": "ChemVQA/train/mol_1674.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_1439",
+    "image": "ChemVQA/train/mol_1439.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "16"
+      }
+    ]
+  },
+  {
+    "id": "mol_729",
+    "image": "ChemVQA/train/mol_729.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_335",
+    "image": "ChemVQA/train/mol_335.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Alcohol', 'Amide', 'Carbonyl', 'Halogen compound', 'Ether']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1604",
+    "image": "ChemVQA/train/mol_1604.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "22"
+      }
+    ]
+  },
+  {
+    "id": "mol_400",
+    "image": "ChemVQA/train/mol_400.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "mol_1023",
+    "image": "ChemVQA/train/mol_1023.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "id": "mol_906",
+    "image": "ChemVQA/train/mol_906.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "37"
+      }
+    ]
+  },
+  {
+    "id": "mol_1526",
+    "image": "ChemVQA/train/mol_1526.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "19"
+      }
+    ]
+  },
+  {
+    "id": "mol_861",
+    "image": "ChemVQA/train/mol_861.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_953",
+    "image": "ChemVQA/train/mol_953.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "mol_1456",
+    "image": "ChemVQA/train/mol_1456.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Alcohol', 'Amine', 'Alkene', 'Aromatic heterocycle']"
+      }
+    ]
+  },
+  {
+    "id": "mol_504",
+    "image": "ChemVQA/train/mol_504.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Amine', 'Aromatic heterocycle']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1657",
+    "image": "ChemVQA/train/mol_1657.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "17"
+      }
+    ]
+  },
+  {
+    "id": "mol_312",
+    "image": "ChemVQA/train/mol_312.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Non-polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_123",
+    "image": "ChemVQA/train/mol_123.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "mol_215",
+    "image": "ChemVQA/train/mol_215.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "18"
+      }
+    ]
+  },
+  {
+    "id": "mol_1792",
+    "image": "ChemVQA/train/mol_1792.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C9H15FN2O3S"
+      }
+    ]
+  },
+  {
+    "id": "mol_882",
+    "image": "ChemVQA/train/mol_882.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Carboxylic acid', 'Carbonyl', 'Nitrile']"
+      }
+    ]
+  },
+  {
+    "id": "mol_797",
+    "image": "ChemVQA/train/mol_797.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "37"
+      }
+    ]
+  },
+  {
+    "id": "mol_261",
+    "image": "ChemVQA/train/mol_261.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "23"
+      }
+    ]
+  },
+  {
+    "id": "mol_1707",
+    "image": "ChemVQA/train/mol_1707.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_1633",
+    "image": "ChemVQA/train/mol_1633.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "17"
+      }
+    ]
+  },
+  {
+    "id": "mol_1403",
+    "image": "ChemVQA/train/mol_1403.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "31"
+      }
+    ]
+  },
+  {
+    "id": "mol_683",
+    "image": "ChemVQA/train/mol_683.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "15"
+      }
+    ]
+  },
+  {
+    "id": "mol_1387",
+    "image": "ChemVQA/train/mol_1387.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Carboxylic acid', 'Alcohol', 'Amine', 'Carbonyl', 'Nitro compound']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1804",
+    "image": "ChemVQA/train/mol_1804.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "mol_849",
+    "image": "ChemVQA/train/mol_849.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C15H18N2O"
+      }
+    ]
+  },
+  {
+    "id": "mol_95",
+    "image": "ChemVQA/train/mol_95.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "9"
+      }
+    ]
+  },
+  {
+    "id": "mol_1640",
+    "image": "ChemVQA/train/mol_1640.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "9"
+      }
+    ]
+  },
+  {
+    "id": "mol_379",
+    "image": "ChemVQA/train/mol_379.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "43"
+      }
+    ]
+  },
+  {
+    "id": "mol_1176",
+    "image": "ChemVQA/train/mol_1176.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "23"
+      }
+    ]
+  },
+  {
+    "id": "mol_645",
+    "image": "ChemVQA/train/mol_645.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "13"
+      }
+    ]
+  },
+  {
+    "id": "mol_623",
+    "image": "ChemVQA/train/mol_623.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_1590",
+    "image": "ChemVQA/train/mol_1590.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "mol_381",
+    "image": "ChemVQA/train/mol_381.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_1884",
+    "image": "ChemVQA/train/mol_1884.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "mol_562",
+    "image": "ChemVQA/train/mol_562.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Carboxylic acid', 'Amine', 'Amide', 'Carbonyl']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1150",
+    "image": "ChemVQA/train/mol_1150.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "31"
+      }
+    ]
+  },
+  {
+    "id": "mol_102",
+    "image": "ChemVQA/train/mol_102.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_1412",
+    "image": "ChemVQA/train/mol_1412.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_360",
+    "image": "ChemVQA/train/mol_360.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_327",
+    "image": "ChemVQA/train/mol_327.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Amine', 'Carbonyl', 'Acyl chloride', 'Halogen compound']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1120",
+    "image": "ChemVQA/train/mol_1120.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "20"
+      }
+    ]
+  },
+  {
+    "id": "mol_834",
+    "image": "ChemVQA/train/mol_834.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "17"
+      }
+    ]
+  },
+  {
+    "id": "mol_127",
+    "image": "ChemVQA/train/mol_127.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "177.29 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_299",
+    "image": "ChemVQA/train/mol_299.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "8"
+      }
+    ]
+  },
+  {
+    "id": "mol_1323",
+    "image": "ChemVQA/train/mol_1323.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "18"
+      }
+    ]
+  },
+  {
+    "id": "mol_1173",
+    "image": "ChemVQA/train/mol_1173.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "id": "mol_648",
+    "image": "ChemVQA/train/mol_648.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "168.03 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_406",
+    "image": "ChemVQA/train/mol_406.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Carbonyl', 'Acyl chloride', 'Halogen compound']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1843",
+    "image": "ChemVQA/train/mol_1843.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Alkene', 'Ether']"
+      }
+    ]
+  },
+  {
+    "id": "mol_929",
+    "image": "ChemVQA/train/mol_929.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "138.19 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_1755",
+    "image": "ChemVQA/train/mol_1755.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "136.15 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_1110",
+    "image": "ChemVQA/train/mol_1110.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Amine', 'Halogen compound', 'Nitro compound', 'Ether']"
+      }
+    ]
+  },
+  {
+    "id": "mol_799",
+    "image": "ChemVQA/train/mol_799.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "17"
+      }
+    ]
+  },
+  {
+    "id": "mol_1904",
+    "image": "ChemVQA/train/mol_1904.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "24"
+      }
+    ]
+  },
+  {
+    "id": "mol_958",
+    "image": "ChemVQA/train/mol_958.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "16"
+      }
+    ]
+  },
+  {
+    "id": "mol_1239",
+    "image": "ChemVQA/train/mol_1239.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_1216",
+    "image": "ChemVQA/train/mol_1216.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "22"
+      }
+    ]
+  },
+  {
+    "id": "mol_1716",
+    "image": "ChemVQA/train/mol_1716.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "24"
+      }
+    ]
+  },
+  {
+    "id": "mol_1059",
+    "image": "ChemVQA/train/mol_1059.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "30"
+      }
+    ]
+  },
+  {
+    "id": "mol_217",
+    "image": "ChemVQA/train/mol_217.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_1041",
+    "image": "ChemVQA/train/mol_1041.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C3H7BrO"
+      }
+    ]
+  },
+  {
+    "id": "mol_1161",
+    "image": "ChemVQA/train/mol_1161.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "19"
+      }
+    ]
+  },
+  {
+    "id": "mol_1460",
+    "image": "ChemVQA/train/mol_1460.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "30"
+      }
+    ]
+  },
+  {
+    "id": "mol_979",
+    "image": "ChemVQA/train/mol_979.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "33"
+      }
+    ]
+  },
+  {
+    "id": "mol_97",
+    "image": "ChemVQA/train/mol_97.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "32"
+      }
+    ]
+  },
+  {
+    "id": "mol_146",
+    "image": "ChemVQA/train/mol_146.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "146.15 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_1086",
+    "image": "ChemVQA/train/mol_1086.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C4H12BrN"
+      }
+    ]
+  },
+  {
+    "id": "mol_389",
+    "image": "ChemVQA/train/mol_389.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "31"
+      }
+    ]
+  },
+  {
+    "id": "mol_1282",
+    "image": "ChemVQA/train/mol_1282.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C14H20N2O2"
+      }
+    ]
+  },
+  {
+    "id": "mol_1524",
+    "image": "ChemVQA/train/mol_1524.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_316",
+    "image": "ChemVQA/train/mol_316.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "5"
+      }
+    ]
+  },
+  {
+    "id": "mol_1214",
+    "image": "ChemVQA/train/mol_1214.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_27",
+    "image": "ChemVQA/train/mol_27.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_584",
+    "image": "ChemVQA/train/mol_584.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_726",
+    "image": "ChemVQA/train/mol_726.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_1182",
+    "image": "ChemVQA/train/mol_1182.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_699",
+    "image": "ChemVQA/train/mol_699.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C9H15NO"
+      }
+    ]
+  },
+  {
+    "id": "mol_182",
+    "image": "ChemVQA/train/mol_182.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "42"
+      }
+    ]
+  },
+  {
+    "id": "mol_1138",
+    "image": "ChemVQA/train/mol_1138.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "209.33 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_437",
+    "image": "ChemVQA/train/mol_437.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Amine', 'Amide', 'Carbonyl', 'Nitro compound']"
+      }
+    ]
+  },
+  {
+    "id": "mol_19",
+    "image": "ChemVQA/train/mol_19.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "17"
+      }
+    ]
+  },
+  {
+    "id": "mol_77",
+    "image": "ChemVQA/train/mol_77.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "96.56 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_1017",
+    "image": "ChemVQA/train/mol_1017.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Ether']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1414",
+    "image": "ChemVQA/train/mol_1414.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C8H16BrNO"
+      }
+    ]
+  },
+  {
+    "id": "mol_1307",
+    "image": "ChemVQA/train/mol_1307.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "5"
+      }
+    ]
+  },
+  {
+    "id": "mol_1757",
+    "image": "ChemVQA/train/mol_1757.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "41"
+      }
+    ]
+  },
+  {
+    "id": "mol_334",
+    "image": "ChemVQA/train/mol_334.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Alcohol', 'Ether']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1215",
+    "image": "ChemVQA/train/mol_1215.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C6H11BrCl2O2"
+      }
+    ]
+  },
+  {
+    "id": "mol_662",
+    "image": "ChemVQA/train/mol_662.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_1027",
+    "image": "ChemVQA/train/mol_1027.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "121.2 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_1710",
+    "image": "ChemVQA/train/mol_1710.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_1837",
+    "image": "ChemVQA/train/mol_1837.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "9"
+      }
+    ]
+  },
+  {
+    "id": "mol_903",
+    "image": "ChemVQA/train/mol_903.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "31"
+      }
+    ]
+  },
+  {
+    "id": "mol_906",
+    "image": "ChemVQA/train/mol_906.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "22"
+      }
+    ]
+  },
+  {
+    "id": "mol_1447",
+    "image": "ChemVQA/train/mol_1447.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "17"
+      }
+    ]
+  },
+  {
+    "id": "mol_1072",
+    "image": "ChemVQA/train/mol_1072.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C6H12BrClO3"
+      }
+    ]
+  },
+  {
+    "id": "mol_790",
+    "image": "ChemVQA/train/mol_790.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_1047",
+    "image": "ChemVQA/train/mol_1047.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "id": "mol_1493",
+    "image": "ChemVQA/train/mol_1493.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "15"
+      }
+    ]
+  },
+  {
+    "id": "mol_1646",
+    "image": "ChemVQA/train/mol_1646.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "23"
+      }
+    ]
+  },
+  {
+    "id": "mol_1063",
+    "image": "ChemVQA/train/mol_1063.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "mol_1481",
+    "image": "ChemVQA/train/mol_1481.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Alcohol', 'Aromatic compound']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1875",
+    "image": "ChemVQA/train/mol_1875.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_880",
+    "image": "ChemVQA/train/mol_880.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C10H26N2O5"
+      }
+    ]
+  },
+  {
+    "id": "mol_640",
+    "image": "ChemVQA/train/mol_640.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_544",
+    "image": "ChemVQA/train/mol_544.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Alcohol', 'Amine', 'Alkene', 'Nitro compound']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1356",
+    "image": "ChemVQA/train/mol_1356.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "mol_1382",
+    "image": "ChemVQA/train/mol_1382.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Carbonyl', 'Alkene', 'Halogen compound']"
+      }
+    ]
+  },
+  {
+    "id": "mol_826",
+    "image": "ChemVQA/train/mol_826.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "8"
+      }
+    ]
+  },
+  {
+    "id": "mol_56",
+    "image": "ChemVQA/train/mol_56.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C2H10N2"
+      }
+    ]
+  },
+  {
+    "id": "mol_1075",
+    "image": "ChemVQA/train/mol_1075.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "8"
+      }
+    ]
+  },
+  {
+    "id": "mol_1234",
+    "image": "ChemVQA/train/mol_1234.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "mol_425",
+    "image": "ChemVQA/train/mol_425.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_1748",
+    "image": "ChemVQA/train/mol_1748.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "5"
+      }
+    ]
+  },
+  {
+    "id": "mol_179",
+    "image": "ChemVQA/train/mol_179.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Amine', 'Amide', 'Carbonyl', 'Halogen compound']"
+      }
+    ]
+  },
+  {
+    "id": "mol_48",
+    "image": "ChemVQA/train/mol_48.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Ether', 'Nitrile']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1878",
+    "image": "ChemVQA/train/mol_1878.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_523",
+    "image": "ChemVQA/train/mol_523.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Carboxylic acid', 'Amine', 'Carbonyl']"
+      }
+    ]
+  },
+  {
+    "id": "mol_759",
+    "image": "ChemVQA/train/mol_759.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "mol_96",
+    "image": "ChemVQA/train/mol_96.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Alcohol', 'Amine', 'Sulfonic acid']"
+      }
+    ]
+  },
+  {
+    "id": "mol_337",
+    "image": "ChemVQA/train/mol_337.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "id": "mol_464",
+    "image": "ChemVQA/train/mol_464.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Halogen compound', 'Sulfonic acid', 'Ether', 'Nitrile']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1701",
+    "image": "ChemVQA/train/mol_1701.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Amine', 'Amide', 'Carbonyl', 'Nitro compound']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1730",
+    "image": "ChemVQA/train/mol_1730.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "246.19 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_636",
+    "image": "ChemVQA/train/mol_636.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Alcohol', 'Carbonyl', 'Acyl chloride', 'Halogen compound']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1731",
+    "image": "ChemVQA/train/mol_1731.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "25"
+      }
+    ]
+  },
+  {
+    "id": "mol_1642",
+    "image": "ChemVQA/train/mol_1642.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "23"
+      }
+    ]
+  },
+  {
+    "id": "mol_238",
+    "image": "ChemVQA/train/mol_238.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "13"
+      }
+    ]
+  },
+  {
+    "id": "mol_1328",
+    "image": "ChemVQA/train/mol_1328.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "104.15 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_206",
+    "image": "ChemVQA/train/mol_206.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "6"
+      }
+    ]
+  },
+  {
+    "id": "mol_618",
+    "image": "ChemVQA/train/mol_618.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "26"
+      }
+    ]
+  },
+  {
+    "id": "mol_910",
+    "image": "ChemVQA/train/mol_910.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_397",
+    "image": "ChemVQA/train/mol_397.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "16"
+      }
+    ]
+  },
+  {
+    "id": "mol_263",
+    "image": "ChemVQA/train/mol_263.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "15"
+      }
+    ]
+  },
+  {
+    "id": "mol_1081",
+    "image": "ChemVQA/train/mol_1081.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_1807",
+    "image": "ChemVQA/train/mol_1807.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_300",
+    "image": "ChemVQA/train/mol_300.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "6"
+      }
+    ]
+  },
+  {
+    "id": "mol_1771",
+    "image": "ChemVQA/train/mol_1771.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "14"
+      }
+    ]
+  },
+  {
+    "id": "mol_127",
+    "image": "ChemVQA/train/mol_127.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_456",
+    "image": "ChemVQA/train/mol_456.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_1217",
+    "image": "ChemVQA/train/mol_1217.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "id": "mol_1308",
+    "image": "ChemVQA/train/mol_1308.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "20"
+      }
+    ]
+  },
+  {
+    "id": "mol_1600",
+    "image": "ChemVQA/train/mol_1600.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "25"
+      }
+    ]
+  },
+  {
+    "id": "mol_494",
+    "image": "ChemVQA/train/mol_494.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "mol_714",
+    "image": "ChemVQA/train/mol_714.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "22"
+      }
+    ]
+  },
+  {
+    "id": "mol_1736",
+    "image": "ChemVQA/train/mol_1736.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Alkene', 'Aromatic heterocycle', 'Ether']"
+      }
+    ]
+  },
+  {
+    "id": "mol_689",
+    "image": "ChemVQA/train/mol_689.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Amide', 'Carbonyl', 'Ether']"
+      }
+    ]
+  },
+  {
+    "id": "mol_1837",
+    "image": "ChemVQA/train/mol_1837.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Amine', 'Carbonyl']"
+      }
+    ]
+  },
+  {
+    "id": "mol_556",
+    "image": "ChemVQA/train/mol_556.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C4H10O"
+      }
+    ]
+  },
+  {
+    "id": "mol_512",
+    "image": "ChemVQA/train/mol_512.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_680",
+    "image": "ChemVQA/train/mol_680.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_463",
+    "image": "ChemVQA/train/mol_463.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "15"
+      }
+    ]
+  },
+  {
+    "id": "mol_1091",
+    "image": "ChemVQA/train/mol_1091.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_1730",
+    "image": "ChemVQA/train/mol_1730.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Amine', 'Alkene', 'Aromatic compound', 'Halogen compound']"
+      }
+    ]
+  },
+  {
+    "id": "mol_483",
+    "image": "ChemVQA/train/mol_483.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "mol_1764",
+    "image": "ChemVQA/train/mol_1764.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C11H33N3"
+      }
+    ]
+  },
+  {
+    "id": "mol_1297",
+    "image": "ChemVQA/train/mol_1297.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "32"
+      }
+    ]
+  },
+  {
+    "id": "mol_957",
+    "image": "ChemVQA/train/mol_957.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_705",
+    "image": "ChemVQA/train/mol_705.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "mol_436",
+    "image": "ChemVQA/train/mol_436.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C10H25ClO2"
+      }
+    ]
+  },
+  {
+    "id": "mol_588",
+    "image": "ChemVQA/train/mol_588.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "164.29 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_1340",
+    "image": "ChemVQA/train/mol_1340.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "20"
+      }
+    ]
+  },
+  {
+    "id": "mol_830",
+    "image": "ChemVQA/train/mol_830.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Carboxylic acid', 'Carbonyl', 'Alkene', 'Halogen compound', 'Nitrile']"
+      }
+    ]
+  },
+  {
+    "id": "mol_679",
+    "image": "ChemVQA/train/mol_679.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_817",
+    "image": "ChemVQA/train/mol_817.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "30"
+      }
+    ]
+  },
+  {
+    "id": "mol_1858",
+    "image": "ChemVQA/train/mol_1858.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_740",
+    "image": "ChemVQA/train/mol_740.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C13H24BrNO4S"
+      }
+    ]
+  },
+  {
+    "id": "mol_180",
+    "image": "ChemVQA/train/mol_180.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "39"
+      }
+    ]
+  },
+  {
+    "id": "mol_654",
+    "image": "ChemVQA/train/mol_654.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total nitrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_658",
+    "image": "ChemVQA/train/mol_658.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_947",
+    "image": "ChemVQA/train/mol_947.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total carbon atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "9"
+      }
+    ]
+  },
+  {
+    "id": "mol_1615",
+    "image": "ChemVQA/train/mol_1615.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total hydrogen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "23"
+      }
+    ]
+  },
+  {
+    "id": "mol_1268",
+    "image": "ChemVQA/train/mol_1268.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "mol_256",
+    "image": "ChemVQA/train/mol_256.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich functional groups are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "['Ether']"
+      }
+    ]
+  },
+  {
+    "id": "mol_762",
+    "image": "ChemVQA/train/mol_762.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the molecule polar or non-polar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Polar"
+      }
+    ]
+  },
+  {
+    "id": "mol_102",
+    "image": "ChemVQA/train/mol_102.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "227.69 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_1023",
+    "image": "ChemVQA/train/mol_1023.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total bonds are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "34"
+      }
+    ]
+  },
+  {
+    "id": "mol_1055",
+    "image": "ChemVQA/train/mol_1055.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "mol_1843",
+    "image": "ChemVQA/train/mol_1843.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular weight?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "74.12 g/mol"
+      }
+    ]
+  },
+  {
+    "id": "mol_539",
+    "image": "ChemVQA/train/mol_539.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the molecular formula of this molecule?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "C3H6BrN"
+      }
+    ]
+  },
+  {
+    "id": "mol_1579",
+    "image": "ChemVQA/train/mol_1579.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many total oxygen atoms are present?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "5"
+      }
+    ]
+  }
+]

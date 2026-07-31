@@ -1,0 +1,7002 @@
+[
+  {
+    "question_id": "00017951",
+    "image": "VizWiz/train/VizWiz_train_00017951.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "On a brown wooden table shown next to a brown couch is a ceramic pot holder with peppers on it, a white bottle, and three remotes"
+      }
+    ]
+  },
+  {
+    "question_id": "00014647",
+    "image": "VizWiz/train/VizWiz_train_00014647.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A grey cat is laying on a brown couch"
+      }
+    ]
+  },
+  {
+    "question_id": "00000914",
+    "image": "VizWiz/train/VizWiz_train_00000914.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A bottle of wine is on top of a table"
+      }
+    ]
+  },
+  {
+    "question_id": "00018370",
+    "image": "VizWiz/train/VizWiz_train_00018370.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A pair of blue jeans that are a very dark blue"
+      }
+    ]
+  },
+  {
+    "question_id": "00004378",
+    "image": "VizWiz/train/VizWiz_train_00004378.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A glass of chocolate milk is in a orange cup"
+      }
+    ]
+  },
+  {
+    "question_id": "00002698",
+    "image": "VizWiz/train/VizWiz_train_00002698.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A paper showing a cartoon donkey with a barrel loaded on his back"
+      }
+    ]
+  },
+  {
+    "question_id": "00009540",
+    "image": "VizWiz/train/VizWiz_train_00009540.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00000150",
+    "image": "VizWiz/train/VizWiz_train_00000150.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00006782",
+    "image": "VizWiz/train/VizWiz_train_00006782.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a can of Campbell's chunky chicken noodle soup"
+      }
+    ]
+  },
+  {
+    "question_id": "00015689",
+    "image": "VizWiz/train/VizWiz_train_00015689.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "white box of Lanvin Paris one hundred milliliter perfume"
+      }
+    ]
+  },
+  {
+    "question_id": "00019195",
+    "image": "VizWiz/train/VizWiz_train_00019195.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A pack of a chocolate crisp made by Skinny cow"
+      }
+    ]
+  },
+  {
+    "question_id": "00013485",
+    "image": "VizWiz/train/VizWiz_train_00013485.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A package of Roman Zesty Italian Sausage Lasagna"
+      }
+    ]
+  },
+  {
+    "question_id": "00006356",
+    "image": "VizWiz/train/VizWiz_train_00006356.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00015039",
+    "image": "VizWiz/train/VizWiz_train_00015039.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "some type of frozen dinner that is still in the package"
+      }
+    ]
+  },
+  {
+    "question_id": "00015039",
+    "image": "VizWiz/train/VizWiz_train_00015039.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The packaging for the product has the ingredients on the back"
+      }
+    ]
+  },
+  {
+    "question_id": "00000007",
+    "image": "VizWiz/train/VizWiz_train_00000007.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A cleaning kit is shown in plastic packaging on someone's legs"
+      }
+    ]
+  },
+  {
+    "question_id": "00013373",
+    "image": "VizWiz/train/VizWiz_train_00013373.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Laptop computer screen opened in front of a black router that has the center blue light on"
+      }
+    ]
+  },
+  {
+    "question_id": "00014542",
+    "image": "VizWiz/train/VizWiz_train_00014542.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Several chrome knobs on a device seated on a floor"
+      }
+    ]
+  },
+  {
+    "question_id": "00019977",
+    "image": "VizWiz/train/VizWiz_train_00019977.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A coupon card for a service is attached to a cardboard information sheet"
+      }
+    ]
+  },
+  {
+    "question_id": "00016586",
+    "image": "VizWiz/train/VizWiz_train_00016586.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Bushes brand Secret Family Recipe canned baked beans"
+      }
+    ]
+  },
+  {
+    "question_id": "00006927",
+    "image": "VizWiz/train/VizWiz_train_00006927.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "I see a living room with messy shelves that have too much junk on them and other miscellaneous junk on a coffee table near a couch"
+      }
+    ]
+  },
+  {
+    "question_id": "00009956",
+    "image": "VizWiz/train/VizWiz_train_00009956.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A deck of component on top of a table"
+      }
+    ]
+  },
+  {
+    "question_id": "00009341",
+    "image": "VizWiz/train/VizWiz_train_00009341.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "kitchen stove with microwave and closet fixed auto kitchen bench"
+      }
+    ]
+  },
+  {
+    "question_id": "00015749",
+    "image": "VizWiz/train/VizWiz_train_00015749.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Nutritional facts on the side of a can of some kind of food product"
+      }
+    ]
+  },
+  {
+    "question_id": "00004730",
+    "image": "VizWiz/train/VizWiz_train_00004730.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A white plastic bin with a green lid on a counter next to a clear plastic container full of objects"
+      }
+    ]
+  },
+  {
+    "question_id": "00006025",
+    "image": "VizWiz/train/VizWiz_train_00006025.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a black color sachet pack was placed on a brown table"
+      }
+    ]
+  },
+  {
+    "question_id": "00016211",
+    "image": "VizWiz/train/VizWiz_train_00016211.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Metal object that might be a water kettle on a kitchen counter"
+      }
+    ]
+  },
+  {
+    "question_id": "00012151",
+    "image": "VizWiz/train/VizWiz_train_00012151.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Scented fragrance product in a worded plastic container"
+      }
+    ]
+  },
+  {
+    "question_id": "00012157",
+    "image": "VizWiz/train/VizWiz_train_00012157.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00014815",
+    "image": "VizWiz/train/VizWiz_train_00014815.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A watch showing the time as 435 and showing it's the 25th day of the month"
+      }
+    ]
+  },
+  {
+    "question_id": "00007092",
+    "image": "VizWiz/train/VizWiz_train_00007092.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a glass bottle of peach mango HAND SOAP"
+      }
+    ]
+  },
+  {
+    "question_id": "00004439",
+    "image": "VizWiz/train/VizWiz_train_00004439.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00018224",
+    "image": "VizWiz/train/VizWiz_train_00018224.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00019634",
+    "image": "VizWiz/train/VizWiz_train_00019634.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A can that says the velvet devil on it"
+      }
+    ]
+  },
+  {
+    "question_id": "00020896",
+    "image": "VizWiz/train/VizWiz_train_00020896.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a pattern of orange and white koi fish"
+      }
+    ]
+  },
+  {
+    "question_id": "00007936",
+    "image": "VizWiz/train/VizWiz_train_00007936.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00017821",
+    "image": "VizWiz/train/VizWiz_train_00017821.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00012378",
+    "image": "VizWiz/train/VizWiz_train_00012378.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a small ceramic container with blue and white flowers on it"
+      }
+    ]
+  },
+  {
+    "question_id": "00019406",
+    "image": "VizWiz/train/VizWiz_train_00019406.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A can of food with the nutrition label facing towards the viewer"
+      }
+    ]
+  },
+  {
+    "question_id": "00011977",
+    "image": "VizWiz/train/VizWiz_train_00011977.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A coffee cup labeled \"Soccer Coach\" with an image of a flaming soccer ball sitting on a desk"
+      }
+    ]
+  },
+  {
+    "question_id": "00021136",
+    "image": "VizWiz/train/VizWiz_train_00021136.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00000981",
+    "image": "VizWiz/train/VizWiz_train_00000981.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A red and white package with lettering on top of it"
+      }
+    ]
+  },
+  {
+    "question_id": "00005835",
+    "image": "VizWiz/train/VizWiz_train_00005835.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Coke is in the plastic bottle next to the stove"
+      }
+    ]
+  },
+  {
+    "question_id": "00017657",
+    "image": "VizWiz/train/VizWiz_train_00017657.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A boys bedroom with a pendant and a picture of an athletic leg and foot"
+      }
+    ]
+  },
+  {
+    "question_id": "00020508",
+    "image": "VizWiz/train/VizWiz_train_00020508.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A sealed bag of tortilla stuffers on a couch cushion next to a person in strawberry-patterned clothes"
+      }
+    ]
+  },
+  {
+    "question_id": "00005301",
+    "image": "VizWiz/train/VizWiz_train_00005301.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00005359",
+    "image": "VizWiz/train/VizWiz_train_00005359.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A box containing some Keurig cups of coffee on a counter"
+      }
+    ]
+  },
+  {
+    "question_id": "00018026",
+    "image": "VizWiz/train/VizWiz_train_00018026.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A cat is looking a tub of butter as he likes it"
+      }
+    ]
+  },
+  {
+    "question_id": "00017720",
+    "image": "VizWiz/train/VizWiz_train_00017720.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The extended arm of a person with a red long sleeve shirt"
+      }
+    ]
+  },
+  {
+    "question_id": "00014604",
+    "image": "VizWiz/train/VizWiz_train_00014604.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A magazine titled Woman's World with a cover image of a woman drinking out of a glass through a straw"
+      }
+    ]
+  },
+  {
+    "question_id": "00007722",
+    "image": "VizWiz/train/VizWiz_train_00007722.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "List of ingredients on a label from a General Mills product"
+      }
+    ]
+  },
+  {
+    "question_id": "00016824",
+    "image": "VizWiz/train/VizWiz_train_00016824.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A portion of a white and blue container is shown"
+      }
+    ]
+  },
+  {
+    "question_id": "00022055",
+    "image": "VizWiz/train/VizWiz_train_00022055.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An office desk with a wheeled chair in front of it and a computer on it and a large fan next to it"
+      }
+    ]
+  },
+  {
+    "question_id": "00012498",
+    "image": "VizWiz/train/VizWiz_train_00012498.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Pictured is a box of Trader Joe's carrot ginger soup"
+      }
+    ]
+  },
+  {
+    "question_id": "00002482",
+    "image": "VizWiz/train/VizWiz_train_00002482.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An opened container of 12 caplets that are an Anti-Diarrheal"
+      }
+    ]
+  },
+  {
+    "question_id": "00020660",
+    "image": "VizWiz/train/VizWiz_train_00020660.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Black and red product on a grey stone countertop"
+      }
+    ]
+  },
+  {
+    "question_id": "00001189",
+    "image": "VizWiz/train/VizWiz_train_00001189.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A wonderful view of the fog windows in the room is very thick"
+      }
+    ]
+  },
+  {
+    "question_id": "00023271",
+    "image": "VizWiz/train/VizWiz_train_00023271.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00007372",
+    "image": "VizWiz/train/VizWiz_train_00007372.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Smartphone in red case, screen of phone is cracked and shattered"
+      }
+    ]
+  },
+  {
+    "question_id": "00012399",
+    "image": "VizWiz/train/VizWiz_train_00012399.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A piece of fabric, maybe a comforter from a bed that has a silver and black pattern on it"
+      }
+    ]
+  },
+  {
+    "question_id": "00013048",
+    "image": "VizWiz/train/VizWiz_train_00013048.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A piece of a laptop screen in front of a door knob"
+      }
+    ]
+  },
+  {
+    "question_id": "00005947",
+    "image": "VizWiz/train/VizWiz_train_00005947.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a picture of a box yellow and black"
+      }
+    ]
+  },
+  {
+    "question_id": "00020013",
+    "image": "VizWiz/train/VizWiz_train_00020013.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A piece of white cloth  contain  red, blue and purple flowers"
+      }
+    ]
+  },
+  {
+    "question_id": "00018335",
+    "image": "VizWiz/train/VizWiz_train_00018335.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "side of a Yoplait cup with blueberries on it"
+      }
+    ]
+  },
+  {
+    "question_id": "00012483",
+    "image": "VizWiz/train/VizWiz_train_00012483.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A pair of new lace-up casual shoes sit on a white tile floor"
+      }
+    ]
+  },
+  {
+    "question_id": "00020264",
+    "image": "VizWiz/train/VizWiz_train_00020264.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The back of a backing box with instructions on how to bake"
+      }
+    ]
+  },
+  {
+    "question_id": "00010167",
+    "image": "VizWiz/train/VizWiz_train_00010167.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "I see a man holding a bottle of Sparkling Mountain Spring water in his hand with the brand name ARROWHEAD"
+      }
+    ]
+  },
+  {
+    "question_id": "00020780",
+    "image": "VizWiz/train/VizWiz_train_00020780.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00013231",
+    "image": "VizWiz/train/VizWiz_train_00013231.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A fabric with a printed camouflage pattern on it"
+      }
+    ]
+  },
+  {
+    "question_id": "00011665",
+    "image": "VizWiz/train/VizWiz_train_00011665.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A folded gray top and a pair of dark gray pants laying on a wood table"
+      }
+    ]
+  },
+  {
+    "question_id": "00010157",
+    "image": "VizWiz/train/VizWiz_train_00010157.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A gray flip cell phone with a camera in front and the time reads 2:08"
+      }
+    ]
+  },
+  {
+    "question_id": "00004799",
+    "image": "VizWiz/train/VizWiz_train_00004799.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Plastic zip lock bag with a makeup brush inside"
+      }
+    ]
+  },
+  {
+    "question_id": "00015027",
+    "image": "VizWiz/train/VizWiz_train_00015027.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Jar of tomato sauce, a pack of boost drinks and a 2 liter sprite bottle on a white kitchen counter underneath wooden cabinets"
+      }
+    ]
+  },
+  {
+    "question_id": "00003568",
+    "image": "VizWiz/train/VizWiz_train_00003568.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A can of tomatoes is lying on top of a counter"
+      }
+    ]
+  },
+  {
+    "question_id": "00000971",
+    "image": "VizWiz/train/VizWiz_train_00000971.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a white washing machine speed adjustable switch  on it"
+      }
+    ]
+  },
+  {
+    "question_id": "00003942",
+    "image": "VizWiz/train/VizWiz_train_00003942.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A slightly open jar of creamy salted peanut butter with a black plastic knife in front of the jar"
+      }
+    ]
+  },
+  {
+    "question_id": "00015192",
+    "image": "VizWiz/train/VizWiz_train_00015192.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a small flat decorative object sitting on the floor"
+      }
+    ]
+  },
+  {
+    "question_id": "00012523",
+    "image": "VizWiz/train/VizWiz_train_00012523.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A ball of yarn that is in the color brown that is neat"
+      }
+    ]
+  },
+  {
+    "question_id": "00017632",
+    "image": "VizWiz/train/VizWiz_train_00017632.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Partial view of an apple logo on a silver surface"
+      }
+    ]
+  },
+  {
+    "question_id": "00014534",
+    "image": "VizWiz/train/VizWiz_train_00014534.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "appears to be a picture of brown pill"
+      }
+    ]
+  },
+  {
+    "question_id": "00014655",
+    "image": "VizWiz/train/VizWiz_train_00014655.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A material of some sort with colorful shapes of various sizes"
+      }
+    ]
+  },
+  {
+    "question_id": "00022180",
+    "image": "VizWiz/train/VizWiz_train_00022180.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a brown pack of paper placed on the floor"
+      }
+    ]
+  },
+  {
+    "question_id": "00000950",
+    "image": "VizWiz/train/VizWiz_train_00000950.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A type of canned food like soup or stew"
+      }
+    ]
+  },
+  {
+    "question_id": "00012824",
+    "image": "VizWiz/train/VizWiz_train_00012824.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A closeup of packaging for a bag of taco seasoning"
+      }
+    ]
+  },
+  {
+    "question_id": "00006364",
+    "image": "VizWiz/train/VizWiz_train_00006364.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "I see a jar that is labeled sea salt"
+      }
+    ]
+  },
+  {
+    "question_id": "00007382",
+    "image": "VizWiz/train/VizWiz_train_00007382.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A computer screen is displaying a window with a message"
+      }
+    ]
+  },
+  {
+    "question_id": "00009642",
+    "image": "VizWiz/train/VizWiz_train_00009642.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A keyboard is on a blankets and has a gray background"
+      }
+    ]
+  },
+  {
+    "question_id": "00021906",
+    "image": "VizWiz/train/VizWiz_train_00021906.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A person sits at a table with a computer, there's also a green cloth bag"
+      }
+    ]
+  },
+  {
+    "question_id": "00015733",
+    "image": "VizWiz/train/VizWiz_train_00015733.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A pink bag is on a black leather seat"
+      }
+    ]
+  },
+  {
+    "question_id": "00005493",
+    "image": "VizWiz/train/VizWiz_train_00005493.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "food item placed upon brown wooden table with brown wrapper"
+      }
+    ]
+  },
+  {
+    "question_id": "00009394",
+    "image": "VizWiz/train/VizWiz_train_00009394.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00016839",
+    "image": "VizWiz/train/VizWiz_train_00016839.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A jar of Fair trade Colombian freeze dried instant coffee"
+      }
+    ]
+  },
+  {
+    "question_id": "00014661",
+    "image": "VizWiz/train/VizWiz_train_00014661.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A container of some sort is visible on a countertop"
+      }
+    ]
+  },
+  {
+    "question_id": "00006696",
+    "image": "VizWiz/train/VizWiz_train_00006696.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A telephone is on a black table and closed"
+      }
+    ]
+  },
+  {
+    "question_id": "00020236",
+    "image": "VizWiz/train/VizWiz_train_00020236.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Three overripe bananas on a white plate"
+      }
+    ]
+  },
+  {
+    "question_id": "00017635",
+    "image": "VizWiz/train/VizWiz_train_00017635.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A jar of pasta sauce that is showing a recipe for the sauce and a picture of the tomato and garlic"
+      }
+    ]
+  },
+  {
+    "question_id": "00022323",
+    "image": "VizWiz/train/VizWiz_train_00022323.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A sink with a spoon and scouring pad in it and a window overlooking a garden behind it"
+      }
+    ]
+  },
+  {
+    "question_id": "00005826",
+    "image": "VizWiz/train/VizWiz_train_00005826.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a bottle of peanut butter with a blue and white label"
+      }
+    ]
+  },
+  {
+    "question_id": "00021717",
+    "image": "VizWiz/train/VizWiz_train_00021717.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00015795",
+    "image": "VizWiz/train/VizWiz_train_00015795.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An orange t shirt has white text of logos"
+      }
+    ]
+  },
+  {
+    "question_id": "00018644",
+    "image": "VizWiz/train/VizWiz_train_00018644.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The cover of  The Big Print address book with a green leaf pattern"
+      }
+    ]
+  },
+  {
+    "question_id": "00011033",
+    "image": "VizWiz/train/VizWiz_train_00011033.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A half full bottle of Nyquil is sitting on a bathroom counter top"
+      }
+    ]
+  },
+  {
+    "question_id": "00010882",
+    "image": "VizWiz/train/VizWiz_train_00010882.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Landscape with street, trees, blue sky, and contrails"
+      }
+    ]
+  },
+  {
+    "question_id": "00010327",
+    "image": "VizWiz/train/VizWiz_train_00010327.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A can of raisins on what looks like a marble countertop"
+      }
+    ]
+  },
+  {
+    "question_id": "00012196",
+    "image": "VizWiz/train/VizWiz_train_00012196.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An Apricot Chicken and rice dinner in a purple package"
+      }
+    ]
+  },
+  {
+    "question_id": "00021949",
+    "image": "VizWiz/train/VizWiz_train_00021949.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A clear glass ashtray with a cigarette resting on a green and red cloth surface"
+      }
+    ]
+  },
+  {
+    "question_id": "00017758",
+    "image": "VizWiz/train/VizWiz_train_00017758.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A Mario Nintendo game in a red cover"
+      }
+    ]
+  },
+  {
+    "question_id": "00004173",
+    "image": "VizWiz/train/VizWiz_train_00004173.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Four bottles of milk sitting on a white surface"
+      }
+    ]
+  },
+  {
+    "question_id": "00008825",
+    "image": "VizWiz/train/VizWiz_train_00008825.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00015627",
+    "image": "VizWiz/train/VizWiz_train_00015627.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "an aluminum can of soup with pull back opening"
+      }
+    ]
+  },
+  {
+    "question_id": "00000358",
+    "image": "VizWiz/train/VizWiz_train_00000358.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A tag for a mixer with the serial number and model number"
+      }
+    ]
+  },
+  {
+    "question_id": "00010742",
+    "image": "VizWiz/train/VizWiz_train_00010742.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00016187",
+    "image": "VizWiz/train/VizWiz_train_00016187.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A white poster against a dark background with the message \"Call 3-1-1\""
+      }
+    ]
+  },
+  {
+    "question_id": "00015370",
+    "image": "VizWiz/train/VizWiz_train_00015370.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A yellow logo with letters on a blue baseball cap"
+      }
+    ]
+  },
+  {
+    "question_id": "00013664",
+    "image": "VizWiz/train/VizWiz_train_00013664.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A glass jar with a green and blue label weighing 1 lb 14 ounces"
+      }
+    ]
+  },
+  {
+    "question_id": "00022153",
+    "image": "VizWiz/train/VizWiz_train_00022153.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A black dress shirt laying on a bed"
+      }
+    ]
+  },
+  {
+    "question_id": "00002955",
+    "image": "VizWiz/train/VizWiz_train_00002955.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "I see a box sitting on the table near a black shirt"
+      }
+    ]
+  },
+  {
+    "question_id": "00009293",
+    "image": "VizWiz/train/VizWiz_train_00009293.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A t-shirt with a screen printed loco in the center from Las Vegas"
+      }
+    ]
+  },
+  {
+    "question_id": "00002003",
+    "image": "VizWiz/train/VizWiz_train_00002003.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Pictured is the top left corner of a tablet or other device"
+      }
+    ]
+  },
+  {
+    "question_id": "00020684",
+    "image": "VizWiz/train/VizWiz_train_00020684.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a gray knitted thread ball on a plaid blanket"
+      }
+    ]
+  },
+  {
+    "question_id": "00014806",
+    "image": "VizWiz/train/VizWiz_train_00014806.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A ready to microwave meal of pasta with meat and sauce"
+      }
+    ]
+  },
+  {
+    "question_id": "00016938",
+    "image": "VizWiz/train/VizWiz_train_00016938.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Looks like instructions on the back of a muffin mix"
+      }
+    ]
+  },
+  {
+    "question_id": "00017429",
+    "image": "VizWiz/train/VizWiz_train_00017429.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The long silver bag has coffee in it, and is from Guatemala"
+      }
+    ]
+  },
+  {
+    "question_id": "00008477",
+    "image": "VizWiz/train/VizWiz_train_00008477.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00000935",
+    "image": "VizWiz/train/VizWiz_train_00000935.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A container of Hershey's Strawberry Syrup laying on the wood floor"
+      }
+    ]
+  },
+  {
+    "question_id": "00018442",
+    "image": "VizWiz/train/VizWiz_train_00018442.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Bright green vase with a light colored background"
+      }
+    ]
+  },
+  {
+    "question_id": "00015724",
+    "image": "VizWiz/train/VizWiz_train_00015724.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Digital message recorder that also displays the time"
+      }
+    ]
+  },
+  {
+    "question_id": "00005394",
+    "image": "VizWiz/train/VizWiz_train_00005394.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A container consist of a red lid is positioned on the floor"
+      }
+    ]
+  },
+  {
+    "question_id": "00023196",
+    "image": "VizWiz/train/VizWiz_train_00023196.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Shipping boxes from Yogi with numbers N9416549-1029649, part of another box with partial bar code"
+      }
+    ]
+  },
+  {
+    "question_id": "00006936",
+    "image": "VizWiz/train/VizWiz_train_00006936.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A knit cloth has a pattern of gold and pink on it"
+      }
+    ]
+  },
+  {
+    "question_id": "00013874",
+    "image": "VizWiz/train/VizWiz_train_00013874.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An old fashioned thermostat on a white wall"
+      }
+    ]
+  },
+  {
+    "question_id": "00014492",
+    "image": "VizWiz/train/VizWiz_train_00014492.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a box of Special K bar  on a table with other things"
+      }
+    ]
+  },
+  {
+    "question_id": "00018945",
+    "image": "VizWiz/train/VizWiz_train_00018945.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A small book with a little boy on the cover"
+      }
+    ]
+  },
+  {
+    "question_id": "00003373",
+    "image": "VizWiz/train/VizWiz_train_00003373.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A can of vegetables in front of an electronic speaker"
+      }
+    ]
+  },
+  {
+    "question_id": "00014221",
+    "image": "VizWiz/train/VizWiz_train_00014221.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a cotton wear which is black in color and white stripes"
+      }
+    ]
+  },
+  {
+    "question_id": "00002771",
+    "image": "VizWiz/train/VizWiz_train_00002771.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A white paper has an advertisement printed on it"
+      }
+    ]
+  },
+  {
+    "question_id": "00019310",
+    "image": "VizWiz/train/VizWiz_train_00019310.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A bag of Pepperidge farm goldfish snack in the flavor wild white cheddar"
+      }
+    ]
+  },
+  {
+    "question_id": "00006702",
+    "image": "VizWiz/train/VizWiz_train_00006702.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a plaid t shirt that is currently laid out somewhere"
+      }
+    ]
+  },
+  {
+    "question_id": "00020138",
+    "image": "VizWiz/train/VizWiz_train_00020138.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A hand holding a container of yogurt, the back and barcode visible"
+      }
+    ]
+  },
+  {
+    "question_id": "00021499",
+    "image": "VizWiz/train/VizWiz_train_00021499.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Seems to be a picture of a small box of some kind next to some files"
+      }
+    ]
+  },
+  {
+    "question_id": "00023090",
+    "image": "VizWiz/train/VizWiz_train_00023090.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00009034",
+    "image": "VizWiz/train/VizWiz_train_00009034.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Whole Peeled Tomatoes in a can, made by Red Gold"
+      }
+    ]
+  },
+  {
+    "question_id": "00001202",
+    "image": "VizWiz/train/VizWiz_train_00001202.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A black and silver  keyboard sitting near a beige object on a white surface"
+      }
+    ]
+  },
+  {
+    "question_id": "00002298",
+    "image": "VizWiz/train/VizWiz_train_00002298.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00020939",
+    "image": "VizWiz/train/VizWiz_train_00020939.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00005746",
+    "image": "VizWiz/train/VizWiz_train_00005746.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The back of a scrub bush with bar coded sticker"
+      }
+    ]
+  },
+  {
+    "question_id": "00018343",
+    "image": "VizWiz/train/VizWiz_train_00018343.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00011626",
+    "image": "VizWiz/train/VizWiz_train_00011626.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The back side of a blister package of medicine lies on a striped surface"
+      }
+    ]
+  },
+  {
+    "question_id": "00020785",
+    "image": "VizWiz/train/VizWiz_train_00020785.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Glass bottle of Kopparberg branded premium genuine Swedish cider"
+      }
+    ]
+  },
+  {
+    "question_id": "00023410",
+    "image": "VizWiz/train/VizWiz_train_00023410.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A plastic rewards card lying face down on the floor"
+      }
+    ]
+  },
+  {
+    "question_id": "00003257",
+    "image": "VizWiz/train/VizWiz_train_00003257.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "I see a clear bottle that is on light blue fabric"
+      }
+    ]
+  },
+  {
+    "question_id": "00021906",
+    "image": "VizWiz/train/VizWiz_train_00021906.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "in this image is a green bag and a laptop with a girl sitting at a table"
+      }
+    ]
+  },
+  {
+    "question_id": "00008735",
+    "image": "VizWiz/train/VizWiz_train_00008735.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A room is full of clothes laying on the floor and has walls that are blue in color"
+      }
+    ]
+  },
+  {
+    "question_id": "00013662",
+    "image": "VizWiz/train/VizWiz_train_00013662.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A Red Hat with a white bring and a black horse on a yellow background"
+      }
+    ]
+  },
+  {
+    "question_id": "00020245",
+    "image": "VizWiz/train/VizWiz_train_00020245.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Image shows a dark red plant on a glass table"
+      }
+    ]
+  },
+  {
+    "question_id": "00019658",
+    "image": "VizWiz/train/VizWiz_train_00019658.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A hand is holding an orange-red package with white lettering"
+      }
+    ]
+  },
+  {
+    "question_id": "00002913",
+    "image": "VizWiz/train/VizWiz_train_00002913.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A digital temperature control reading states the temperature is 77 degrees F and its 11:03 am"
+      }
+    ]
+  },
+  {
+    "question_id": "00007005",
+    "image": "VizWiz/train/VizWiz_train_00007005.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a ash color necklace with a cross sign"
+      }
+    ]
+  },
+  {
+    "question_id": "00016911",
+    "image": "VizWiz/train/VizWiz_train_00016911.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00018066",
+    "image": "VizWiz/train/VizWiz_train_00018066.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Something and Stacey novels on a wired bookshelf"
+      }
+    ]
+  },
+  {
+    "question_id": "00008834",
+    "image": "VizWiz/train/VizWiz_train_00008834.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A black bottle of men's shampoo is sitting on the white porcelain top of a bathroom toilet"
+      }
+    ]
+  },
+  {
+    "question_id": "00018988",
+    "image": "VizWiz/train/VizWiz_train_00018988.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Tesco Indian Meal - Chicken tikka masala and pilau rice"
+      }
+    ]
+  },
+  {
+    "question_id": "00003411",
+    "image": "VizWiz/train/VizWiz_train_00003411.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A jar of pickles sitting on a beige colored counter"
+      }
+    ]
+  },
+  {
+    "question_id": "00002011",
+    "image": "VizWiz/train/VizWiz_train_00002011.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The scale on the floor gives the weight of one hundred and six pounds"
+      }
+    ]
+  },
+  {
+    "question_id": "00012132",
+    "image": "VizWiz/train/VizWiz_train_00012132.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "White plastic magnifying glass on top of a wooden surface"
+      }
+    ]
+  },
+  {
+    "question_id": "00018077",
+    "image": "VizWiz/train/VizWiz_train_00018077.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a package of Cars magic markers with a barcode showing on the back"
+      }
+    ]
+  },
+  {
+    "question_id": "00012298",
+    "image": "VizWiz/train/VizWiz_train_00012298.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A food pack container is kept on the table"
+      }
+    ]
+  },
+  {
+    "question_id": "00003759",
+    "image": "VizWiz/train/VizWiz_train_00003759.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "hand holding plastic container with black labels and black lid"
+      }
+    ]
+  },
+  {
+    "question_id": "00009781",
+    "image": "VizWiz/train/VizWiz_train_00009781.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The back instruction label of a bottle of cleaning product"
+      }
+    ]
+  },
+  {
+    "question_id": "00017267",
+    "image": "VizWiz/train/VizWiz_train_00017267.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Image shows a red can of Chef Boyardee"
+      }
+    ]
+  },
+  {
+    "question_id": "00010743",
+    "image": "VizWiz/train/VizWiz_train_00010743.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A cute black and white puppy in a pink tutu dress"
+      }
+    ]
+  },
+  {
+    "question_id": "00012316",
+    "image": "VizWiz/train/VizWiz_train_00012316.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Pictured is what appears to be the top half of an apple MacBook or other laptop computer"
+      }
+    ]
+  },
+  {
+    "question_id": "00012356",
+    "image": "VizWiz/train/VizWiz_train_00012356.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A red candy box is pictured here shown in landscape"
+      }
+    ]
+  },
+  {
+    "question_id": "00015114",
+    "image": "VizWiz/train/VizWiz_train_00015114.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Glass windows or doors for a cabinet containing wine glasses"
+      }
+    ]
+  },
+  {
+    "question_id": "00014455",
+    "image": "VizWiz/train/VizWiz_train_00014455.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00011908",
+    "image": "VizWiz/train/VizWiz_train_00011908.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a device which is used to recharge the apple products"
+      }
+    ]
+  },
+  {
+    "question_id": "00012716",
+    "image": "VizWiz/train/VizWiz_train_00012716.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A red packet of cherry flavored kool aid powder"
+      }
+    ]
+  },
+  {
+    "question_id": "00015080",
+    "image": "VizWiz/train/VizWiz_train_00015080.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An unmade bed with tan striped sheets lies next to a wooden dresser with a music system on it"
+      }
+    ]
+  },
+  {
+    "question_id": "00015279",
+    "image": "VizWiz/train/VizWiz_train_00015279.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a green skirt a girl that is sitting is wearing"
+      }
+    ]
+  },
+  {
+    "question_id": "00003447",
+    "image": "VizWiz/train/VizWiz_train_00003447.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "the top of a brown dogs head a a persons white pants"
+      }
+    ]
+  },
+  {
+    "question_id": "00021284",
+    "image": "VizWiz/train/VizWiz_train_00021284.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A red canteen is right next to the laptop"
+      }
+    ]
+  },
+  {
+    "question_id": "00004298",
+    "image": "VizWiz/train/VizWiz_train_00004298.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Framed photograph on the wall of white flowers in a pot"
+      }
+    ]
+  },
+  {
+    "question_id": "00017008",
+    "image": "VizWiz/train/VizWiz_train_00017008.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00017852",
+    "image": "VizWiz/train/VizWiz_train_00017852.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A light blue canister on a black sofa"
+      }
+    ]
+  },
+  {
+    "question_id": "00013675",
+    "image": "VizWiz/train/VizWiz_train_00013675.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The back of a Bayer aspirin bottle with listing the ingredients"
+      }
+    ]
+  },
+  {
+    "question_id": "00016883",
+    "image": "VizWiz/train/VizWiz_train_00016883.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00017161",
+    "image": "VizWiz/train/VizWiz_train_00017161.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a box of canon PowerShot camera on a mans legs"
+      }
+    ]
+  },
+  {
+    "question_id": "00021287",
+    "image": "VizWiz/train/VizWiz_train_00021287.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A picture of blurry writing that is upside down and can't be made out"
+      }
+    ]
+  },
+  {
+    "question_id": "00016356",
+    "image": "VizWiz/train/VizWiz_train_00016356.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00019627",
+    "image": "VizWiz/train/VizWiz_train_00019627.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A wooden and black lounging chair is shown sitting in a white room with tan tile"
+      }
+    ]
+  },
+  {
+    "question_id": "00015101",
+    "image": "VizWiz/train/VizWiz_train_00015101.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00014649",
+    "image": "VizWiz/train/VizWiz_train_00014649.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An old brownish or tan guitar with 6 strings in front of white curtains"
+      }
+    ]
+  },
+  {
+    "question_id": "00004001",
+    "image": "VizWiz/train/VizWiz_train_00004001.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A plastic bag is covering a box of meat"
+      }
+    ]
+  },
+  {
+    "question_id": "00022288",
+    "image": "VizWiz/train/VizWiz_train_00022288.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a glass container holding some sort of flower that's green"
+      }
+    ]
+  },
+  {
+    "question_id": "00002998",
+    "image": "VizWiz/train/VizWiz_train_00002998.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00015569",
+    "image": "VizWiz/train/VizWiz_train_00015569.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A thermostat for a device that cools, heats and has a fan, the temp appears to be around 70 degrees"
+      }
+    ]
+  },
+  {
+    "question_id": "00000026",
+    "image": "VizWiz/train/VizWiz_train_00000026.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "blue and sparkly bottle with the word sleep written on it"
+      }
+    ]
+  },
+  {
+    "question_id": "00006702",
+    "image": "VizWiz/train/VizWiz_train_00006702.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A purple and white checkered fabric of some sort"
+      }
+    ]
+  },
+  {
+    "question_id": "00016186",
+    "image": "VizWiz/train/VizWiz_train_00016186.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Blue fabric on top of a bed with clothing folded in the background"
+      }
+    ]
+  },
+  {
+    "question_id": "00016193",
+    "image": "VizWiz/train/VizWiz_train_00016193.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A package of ready made pie crusts sits on the floor"
+      }
+    ]
+  },
+  {
+    "question_id": "00019969",
+    "image": "VizWiz/train/VizWiz_train_00019969.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a phone home screen with some apps downloaded"
+      }
+    ]
+  },
+  {
+    "question_id": "00003624",
+    "image": "VizWiz/train/VizWiz_train_00003624.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A bottle of Target brand mineral oil sits on a white bathroom counter"
+      }
+    ]
+  },
+  {
+    "question_id": "00008198",
+    "image": "VizWiz/train/VizWiz_train_00008198.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Bottle of an alcoholic drink with a gold and black label on a counter with white tiles"
+      }
+    ]
+  },
+  {
+    "question_id": "00023136",
+    "image": "VizWiz/train/VizWiz_train_00023136.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Silver laptop with large mouse keyboard and wire hanging"
+      }
+    ]
+  },
+  {
+    "question_id": "00020720",
+    "image": "VizWiz/train/VizWiz_train_00020720.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A pink eraser that has been lightly used on both sides"
+      }
+    ]
+  },
+  {
+    "question_id": "00009318",
+    "image": "VizWiz/train/VizWiz_train_00009318.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Appears to  be a picture of a black box"
+      }
+    ]
+  },
+  {
+    "question_id": "00020215",
+    "image": "VizWiz/train/VizWiz_train_00020215.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A can of Campbell's tomato juice is placed atop a kitchen cabinet"
+      }
+    ]
+  },
+  {
+    "question_id": "00005960",
+    "image": "VizWiz/train/VizWiz_train_00005960.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A silver dial with a blue rim on a black appliance"
+      }
+    ]
+  },
+  {
+    "question_id": "00018896",
+    "image": "VizWiz/train/VizWiz_train_00018896.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00015622",
+    "image": "VizWiz/train/VizWiz_train_00015622.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A small portion of a computer keyboard is shown with the X, C, V, B keys and space bar showing, along with part of the touch pad showing"
+      }
+    ]
+  },
+  {
+    "question_id": "00022387",
+    "image": "VizWiz/train/VizWiz_train_00022387.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A brightly colored picture is in front of the keypad on a microwave oven"
+      }
+    ]
+  },
+  {
+    "question_id": "00005717",
+    "image": "VizWiz/train/VizWiz_train_00005717.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A frozen dinner meal is showing its instructions"
+      }
+    ]
+  },
+  {
+    "question_id": "00019490",
+    "image": "VizWiz/train/VizWiz_train_00019490.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A red beverage cup, pack of cigarettes and lighter sit on a metal table"
+      }
+    ]
+  },
+  {
+    "question_id": "00017954",
+    "image": "VizWiz/train/VizWiz_train_00017954.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A person's belly button is shown and they are fat"
+      }
+    ]
+  },
+  {
+    "question_id": "00020051",
+    "image": "VizWiz/train/VizWiz_train_00020051.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Front of a glass package containing a candle that is lemon pound cake scented"
+      }
+    ]
+  },
+  {
+    "question_id": "00015036",
+    "image": "VizWiz/train/VizWiz_train_00015036.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A light brown cotton material with linear lines"
+      }
+    ]
+  },
+  {
+    "question_id": "00001125",
+    "image": "VizWiz/train/VizWiz_train_00001125.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A very wonderful view and worth seeing at all times, my friend"
+      }
+    ]
+  },
+  {
+    "question_id": "00021228",
+    "image": "VizWiz/train/VizWiz_train_00021228.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Computer monitor which is showing a loading bar"
+      }
+    ]
+  },
+  {
+    "question_id": "00007485",
+    "image": "VizWiz/train/VizWiz_train_00007485.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a container/ box / bottle that contains liquid / goods"
+      }
+    ]
+  },
+  {
+    "question_id": "00000450",
+    "image": "VizWiz/train/VizWiz_train_00000450.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a jar of sliced pimentos sitting on a stove top"
+      }
+    ]
+  },
+  {
+    "question_id": "00020278",
+    "image": "VizWiz/train/VizWiz_train_00020278.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00014225",
+    "image": "VizWiz/train/VizWiz_train_00014225.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A white box with a picture of a plate of rice and vegetables"
+      }
+    ]
+  },
+  {
+    "question_id": "00006201",
+    "image": "VizWiz/train/VizWiz_train_00006201.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A light grey rug on a white bathroom tiled floor"
+      }
+    ]
+  },
+  {
+    "question_id": "00009176",
+    "image": "VizWiz/train/VizWiz_train_00009176.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a black control of a device with two controls of bake and broil"
+      }
+    ]
+  },
+  {
+    "question_id": "00022532",
+    "image": "VizWiz/train/VizWiz_train_00022532.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00022901",
+    "image": "VizWiz/train/VizWiz_train_00022901.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Red, black and green pens resting on wooden surface or table"
+      }
+    ]
+  },
+  {
+    "question_id": "00005707",
+    "image": "VizWiz/train/VizWiz_train_00005707.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A CD hung on white wall next to a coat hanger"
+      }
+    ]
+  },
+  {
+    "question_id": "00021142",
+    "image": "VizWiz/train/VizWiz_train_00021142.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A white machine has a label with support info on it"
+      }
+    ]
+  },
+  {
+    "question_id": "00007872",
+    "image": "VizWiz/train/VizWiz_train_00007872.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A food item in a vacuum sealed package with the brand Kirkland on it"
+      }
+    ]
+  },
+  {
+    "question_id": "00020007",
+    "image": "VizWiz/train/VizWiz_train_00020007.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A white box sitting on a brown cabinet with the letter A underlined on it"
+      }
+    ]
+  },
+  {
+    "question_id": "00017954",
+    "image": "VizWiz/train/VizWiz_train_00017954.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Belly button of a human beings abdominal area"
+      }
+    ]
+  },
+  {
+    "question_id": "00004255",
+    "image": "VizWiz/train/VizWiz_train_00004255.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "dark brown and cream striped curtains textured like wood covering a screened window"
+      }
+    ]
+  },
+  {
+    "question_id": "00010169",
+    "image": "VizWiz/train/VizWiz_train_00010169.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A computer monitor with a background saver of outer space"
+      }
+    ]
+  },
+  {
+    "question_id": "00002371",
+    "image": "VizWiz/train/VizWiz_train_00002371.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00004263",
+    "image": "VizWiz/train/VizWiz_train_00004263.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An iPod nano label is attached to a plastic box"
+      }
+    ]
+  },
+  {
+    "question_id": "00007983",
+    "image": "VizWiz/train/VizWiz_train_00007983.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A room with a divider, looks like a bed in the background"
+      }
+    ]
+  },
+  {
+    "question_id": "00006710",
+    "image": "VizWiz/train/VizWiz_train_00006710.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a large package of coffee mix on their counter"
+      }
+    ]
+  },
+  {
+    "question_id": "00013639",
+    "image": "VizWiz/train/VizWiz_train_00013639.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a metal can in the forefront and an indoor leafed plant in a pot"
+      }
+    ]
+  },
+  {
+    "question_id": "00017935",
+    "image": "VizWiz/train/VizWiz_train_00017935.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A hand holds a bottle of grand bateau Bordeaux wine"
+      }
+    ]
+  },
+  {
+    "question_id": "00021779",
+    "image": "VizWiz/train/VizWiz_train_00021779.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Red grape juice in the container that has juice inside of the box"
+      }
+    ]
+  },
+  {
+    "question_id": "00009989",
+    "image": "VizWiz/train/VizWiz_train_00009989.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "This fabric is a vibrant pink color with swirl and flower patterns"
+      }
+    ]
+  },
+  {
+    "question_id": "00005461",
+    "image": "VizWiz/train/VizWiz_train_00005461.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A white leathery curtain and a dark wooden shelf"
+      }
+    ]
+  },
+  {
+    "question_id": "00009261",
+    "image": "VizWiz/train/VizWiz_train_00009261.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An dull close up of an dry carpet"
+      }
+    ]
+  },
+  {
+    "question_id": "00005659",
+    "image": "VizWiz/train/VizWiz_train_00005659.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A can of Hunt's tomato sauce is captured sitting on a wooden table"
+      }
+    ]
+  },
+  {
+    "question_id": "00021959",
+    "image": "VizWiz/train/VizWiz_train_00021959.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A frame over a fireplace mantle shows a photo of a dunk by a basketball player"
+      }
+    ]
+  },
+  {
+    "question_id": "00012330",
+    "image": "VizWiz/train/VizWiz_train_00012330.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00008580",
+    "image": "VizWiz/train/VizWiz_train_00008580.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A box of cereal laying down on a wood surface"
+      }
+    ]
+  },
+  {
+    "question_id": "00015881",
+    "image": "VizWiz/train/VizWiz_train_00015881.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Blue clothing with feet sticking out and a white cord leading from the top to the bottom"
+      }
+    ]
+  },
+  {
+    "question_id": "00017881",
+    "image": "VizWiz/train/VizWiz_train_00017881.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "BallPoint pen sitting on top of a desk"
+      }
+    ]
+  },
+  {
+    "question_id": "00011843",
+    "image": "VizWiz/train/VizWiz_train_00011843.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A package of Microwaveable food contains ingredients  and heating instructions"
+      }
+    ]
+  },
+  {
+    "question_id": "00023430",
+    "image": "VizWiz/train/VizWiz_train_00023430.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The back of a plastic money or credit card with a scratch off area for hidden information"
+      }
+    ]
+  },
+  {
+    "question_id": "00011701",
+    "image": "VizWiz/train/VizWiz_train_00011701.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A picture of food including pasta, chicken, spaghetti, and salad"
+      }
+    ]
+  },
+  {
+    "question_id": "00007322",
+    "image": "VizWiz/train/VizWiz_train_00007322.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A closed container has a price and barcode marked on the surface facing the camera"
+      }
+    ]
+  },
+  {
+    "question_id": "00017648",
+    "image": "VizWiz/train/VizWiz_train_00017648.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a router and can of soda sitting on an entertainment shelf"
+      }
+    ]
+  },
+  {
+    "question_id": "00010498",
+    "image": "VizWiz/train/VizWiz_train_00010498.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a ceiling with a part of a ceiling fan and light bulb"
+      }
+    ]
+  },
+  {
+    "question_id": "00000317",
+    "image": "VizWiz/train/VizWiz_train_00000317.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A Sony electronic device is sitting on a cushion next to a person's leg"
+      }
+    ]
+  },
+  {
+    "question_id": "00003553",
+    "image": "VizWiz/train/VizWiz_train_00003553.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Some sort of box or DVD case with a kid and a dog"
+      }
+    ]
+  },
+  {
+    "question_id": "00018456",
+    "image": "VizWiz/train/VizWiz_train_00018456.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a closeup of a MacBook keyboard and mouse pad"
+      }
+    ]
+  },
+  {
+    "question_id": "00006230",
+    "image": "VizWiz/train/VizWiz_train_00006230.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A can with a white label on it that says \"Great Value Cream of Chicken\" and has the image of a spoon and a bowl of soup on it, along with more text describing the product"
+      }
+    ]
+  },
+  {
+    "question_id": "00008870",
+    "image": "VizWiz/train/VizWiz_train_00008870.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a storefront orange and white with lights underneath and the name John Straube"
+      }
+    ]
+  },
+  {
+    "question_id": "00022958",
+    "image": "VizWiz/train/VizWiz_train_00022958.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The interior of a car with keys in the ignition"
+      }
+    ]
+  },
+  {
+    "question_id": "00021655",
+    "image": "VizWiz/train/VizWiz_train_00021655.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A grey polo shirt with striped white lines going lengthwise"
+      }
+    ]
+  },
+  {
+    "question_id": "00019116",
+    "image": "VizWiz/train/VizWiz_train_00019116.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Someone is holding a bottle of wine next to a round table"
+      }
+    ]
+  },
+  {
+    "question_id": "00017286",
+    "image": "VizWiz/train/VizWiz_train_00017286.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a container/ box / bottle that contains liquid / goods"
+      }
+    ]
+  },
+  {
+    "question_id": "00016351",
+    "image": "VizWiz/train/VizWiz_train_00016351.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Some bright purple flowers with bright green leaves and some rocks"
+      }
+    ]
+  },
+  {
+    "question_id": "00001585",
+    "image": "VizWiz/train/VizWiz_train_00001585.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A bottle of white wine in a green bottle with a yellow label"
+      }
+    ]
+  },
+  {
+    "question_id": "00016417",
+    "image": "VizWiz/train/VizWiz_train_00016417.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A 500 gram bag of Arctic Gardens green beans"
+      }
+    ]
+  },
+  {
+    "question_id": "00019966",
+    "image": "VizWiz/train/VizWiz_train_00019966.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "computer screen with a login window for a postcard website"
+      }
+    ]
+  },
+  {
+    "question_id": "00005472",
+    "image": "VizWiz/train/VizWiz_train_00005472.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A computer is checking the file system as seen on it's monitor"
+      }
+    ]
+  },
+  {
+    "question_id": "00007373",
+    "image": "VizWiz/train/VizWiz_train_00007373.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A black suitcase stands next to a white wall in front of a light switch plate by a white door framed with wood has a white envelope on top of it"
+      }
+    ]
+  },
+  {
+    "question_id": "00015177",
+    "image": "VizWiz/train/VizWiz_train_00015177.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A landline telephone set sits on top of a desk"
+      }
+    ]
+  },
+  {
+    "question_id": "00020055",
+    "image": "VizWiz/train/VizWiz_train_00020055.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A picture of some sort of spaghetti sauce probably from Walmart"
+      }
+    ]
+  },
+  {
+    "question_id": "00001253",
+    "image": "VizWiz/train/VizWiz_train_00001253.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Bed with triangles and stripe patterns with a polka dot purse sitting on it"
+      }
+    ]
+  },
+  {
+    "question_id": "00013967",
+    "image": "VizWiz/train/VizWiz_train_00013967.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A McDonald's paper cup with a plastic lid that's off a little bit"
+      }
+    ]
+  },
+  {
+    "question_id": "00007608",
+    "image": "VizWiz/train/VizWiz_train_00007608.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An orange and brown corduroy style fabric upholstery on a couch"
+      }
+    ]
+  },
+  {
+    "question_id": "00020784",
+    "image": "VizWiz/train/VizWiz_train_00020784.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A poster advertising baked ziti is on a table"
+      }
+    ]
+  },
+  {
+    "question_id": "00007691",
+    "image": "VizWiz/train/VizWiz_train_00007691.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A bottle of cherry pepper with Vega on the side of the bottle"
+      }
+    ]
+  },
+  {
+    "question_id": "00001175",
+    "image": "VizWiz/train/VizWiz_train_00001175.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00006103",
+    "image": "VizWiz/train/VizWiz_train_00006103.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A loose section of woven fabric with a pin strip design"
+      }
+    ]
+  },
+  {
+    "question_id": "00011406",
+    "image": "VizWiz/train/VizWiz_train_00011406.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A bottle of Nexus split end binding daily conditioner"
+      }
+    ]
+  },
+  {
+    "question_id": "00003290",
+    "image": "VizWiz/train/VizWiz_train_00003290.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A wonderful view of the fog windows in the room is very thick"
+      }
+    ]
+  },
+  {
+    "question_id": "00020729",
+    "image": "VizWiz/train/VizWiz_train_00020729.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "White hand holding a red package of food"
+      }
+    ]
+  },
+  {
+    "question_id": "00010818",
+    "image": "VizWiz/train/VizWiz_train_00010818.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A glass with a dark liquid in it standing on a blue patterned surface"
+      }
+    ]
+  },
+  {
+    "question_id": "00017580",
+    "image": "VizWiz/train/VizWiz_train_00017580.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Beautiful view from behind the walls hidden under dark mist"
+      }
+    ]
+  },
+  {
+    "question_id": "00007340",
+    "image": "VizWiz/train/VizWiz_train_00007340.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Appears to  be a picture of a casserole package"
+      }
+    ]
+  },
+  {
+    "question_id": "00007635",
+    "image": "VizWiz/train/VizWiz_train_00007635.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A small paper tea package with text on the back,"
+      }
+    ]
+  },
+  {
+    "question_id": "00022760",
+    "image": "VizWiz/train/VizWiz_train_00022760.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A bottle for a drink with nutritional information on the label"
+      }
+    ]
+  },
+  {
+    "question_id": "00004506",
+    "image": "VizWiz/train/VizWiz_train_00004506.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Beige article of clothing that have some slight wrinkles"
+      }
+    ]
+  },
+  {
+    "question_id": "00016768",
+    "image": "VizWiz/train/VizWiz_train_00016768.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a floral pattern on someone's shirt, also showing their arm"
+      }
+    ]
+  },
+  {
+    "question_id": "00000338",
+    "image": "VizWiz/train/VizWiz_train_00000338.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "appears to be a picture of ea sport Tiger Woods"
+      }
+    ]
+  },
+  {
+    "question_id": "00005118",
+    "image": "VizWiz/train/VizWiz_train_00005118.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A box of cereal is right on top of the table"
+      }
+    ]
+  },
+  {
+    "question_id": "00013040",
+    "image": "VizWiz/train/VizWiz_train_00013040.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A small black Casio calculator with advanced math functions"
+      }
+    ]
+  },
+  {
+    "question_id": "00011286",
+    "image": "VizWiz/train/VizWiz_train_00011286.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a laptop with a bunch of keys and letters on it"
+      }
+    ]
+  },
+  {
+    "question_id": "00001770",
+    "image": "VizWiz/train/VizWiz_train_00001770.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The back label of a white plastic carton of organic milk"
+      }
+    ]
+  },
+  {
+    "question_id": "00014866",
+    "image": "VizWiz/train/VizWiz_train_00014866.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Red can of Hot Shot bug spray poison with aerosol spray top"
+      }
+    ]
+  },
+  {
+    "question_id": "00010008",
+    "image": "VizWiz/train/VizWiz_train_00010008.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A package of an cookies and cream ice cream sandwich"
+      }
+    ]
+  },
+  {
+    "question_id": "00020202",
+    "image": "VizWiz/train/VizWiz_train_00020202.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A wonderful view of the fog windows in the room is very thick"
+      }
+    ]
+  },
+  {
+    "question_id": "00000845",
+    "image": "VizWiz/train/VizWiz_train_00000845.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A kitchen countertop with various items like a 2 liter soda bottle, a can of food, a jug of water, and some appliances is shown in this picture"
+      }
+    ]
+  },
+  {
+    "question_id": "00015257",
+    "image": "VizWiz/train/VizWiz_train_00015257.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A bottle of Suave men's 2-in-1 shampoo and hair conditioner"
+      }
+    ]
+  },
+  {
+    "question_id": "00018124",
+    "image": "VizWiz/train/VizWiz_train_00018124.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Green box of Limited Edition Gingerbread flavored coffee on floral sheets"
+      }
+    ]
+  },
+  {
+    "question_id": "00020145",
+    "image": "VizWiz/train/VizWiz_train_00020145.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A hand holding a black helmet with white trim"
+      }
+    ]
+  },
+  {
+    "question_id": "00012002",
+    "image": "VizWiz/train/VizWiz_train_00012002.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00019401",
+    "image": "VizWiz/train/VizWiz_train_00019401.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A silver and black wrist watch on a man's wrist"
+      }
+    ]
+  },
+  {
+    "question_id": "00015766",
+    "image": "VizWiz/train/VizWiz_train_00015766.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "IMAGE IS TOO CLEAR  IT'S A ROAD IMAGE"
+      }
+    ]
+  },
+  {
+    "question_id": "00016870",
+    "image": "VizWiz/train/VizWiz_train_00016870.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "White background with a black button up polo shirt with the type button buttoned"
+      }
+    ]
+  },
+  {
+    "question_id": "00015141",
+    "image": "VizWiz/train/VizWiz_train_00015141.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00007484",
+    "image": "VizWiz/train/VizWiz_train_00007484.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Someone is holding a styrofoam coffee cup with a lid on it"
+      }
+    ]
+  },
+  {
+    "question_id": "00018615",
+    "image": "VizWiz/train/VizWiz_train_00018615.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A yellow tin can of some kind of food item"
+      }
+    ]
+  },
+  {
+    "question_id": "00010252",
+    "image": "VizWiz/train/VizWiz_train_00010252.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Canned beverage sitting in between someone's legs who is wearing denim"
+      }
+    ]
+  },
+  {
+    "question_id": "00000879",
+    "image": "VizWiz/train/VizWiz_train_00000879.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a table with a phone and boxes of snacks on it in a room with a balcony"
+      }
+    ]
+  },
+  {
+    "question_id": "00014811",
+    "image": "VizWiz/train/VizWiz_train_00014811.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00000507",
+    "image": "VizWiz/train/VizWiz_train_00000507.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00022338",
+    "image": "VizWiz/train/VizWiz_train_00022338.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A computer screen is on and is displaying a white screen"
+      }
+    ]
+  },
+  {
+    "question_id": "00006633",
+    "image": "VizWiz/train/VizWiz_train_00006633.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00006271",
+    "image": "VizWiz/train/VizWiz_train_00006271.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00016335",
+    "image": "VizWiz/train/VizWiz_train_00016335.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A computer monitoring showing the startup sequence of an operating system"
+      }
+    ]
+  },
+  {
+    "question_id": "00014216",
+    "image": "VizWiz/train/VizWiz_train_00014216.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00020816",
+    "image": "VizWiz/train/VizWiz_train_00020816.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A close up of a zippered jacket that is light in color and has blue appliqued letters"
+      }
+    ]
+  },
+  {
+    "question_id": "00022186",
+    "image": "VizWiz/train/VizWiz_train_00022186.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A blue pencil with a dull tip and piece of paper with writing"
+      }
+    ]
+  },
+  {
+    "question_id": "00002887",
+    "image": "VizWiz/train/VizWiz_train_00002887.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A container of wet wipes is closed and sitting on top of a surface"
+      }
+    ]
+  },
+  {
+    "question_id": "00010225",
+    "image": "VizWiz/train/VizWiz_train_00010225.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a back panel of a computer that someone is looking at"
+      }
+    ]
+  },
+  {
+    "question_id": "00011363",
+    "image": "VizWiz/train/VizWiz_train_00011363.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A large spool of green yarn, with medium strings"
+      }
+    ]
+  },
+  {
+    "question_id": "00016680",
+    "image": "VizWiz/train/VizWiz_train_00016680.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A bottle laying on a seat with the back label showing"
+      }
+    ]
+  },
+  {
+    "question_id": "00001407",
+    "image": "VizWiz/train/VizWiz_train_00001407.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The bottom of a back label of a shampoo in front of orange bathroom tile"
+      }
+    ]
+  },
+  {
+    "question_id": "00009070",
+    "image": "VizWiz/train/VizWiz_train_00009070.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A package of the drug Mucinex for a 12 hour expectorant and cough suppressant"
+      }
+    ]
+  },
+  {
+    "question_id": "00016321",
+    "image": "VizWiz/train/VizWiz_train_00016321.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Store brand cortisone cream that has been used"
+      }
+    ]
+  },
+  {
+    "question_id": "00021943",
+    "image": "VizWiz/train/VizWiz_train_00021943.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00004418",
+    "image": "VizWiz/train/VizWiz_train_00004418.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A gray chair is near other gray chairs and tables in a large room"
+      }
+    ]
+  },
+  {
+    "question_id": "00022234",
+    "image": "VizWiz/train/VizWiz_train_00022234.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A kitchen table surface with a tube of drink powder and candle decor, directly in front is a large window with open shades showing parts of a yard"
+      }
+    ]
+  },
+  {
+    "question_id": "00017358",
+    "image": "VizWiz/train/VizWiz_train_00017358.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a computer screen with a person and a blue background"
+      }
+    ]
+  },
+  {
+    "question_id": "00021063",
+    "image": "VizWiz/train/VizWiz_train_00021063.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a person holding a black iPhone that is shut off"
+      }
+    ]
+  },
+  {
+    "question_id": "00010458",
+    "image": "VizWiz/train/VizWiz_train_00010458.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Box of jasmine tea and two cans of tomato soup"
+      }
+    ]
+  },
+  {
+    "question_id": "00005950",
+    "image": "VizWiz/train/VizWiz_train_00005950.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Can of citrus soft drink lying on a crumpled sheet"
+      }
+    ]
+  },
+  {
+    "question_id": "00001082",
+    "image": "VizWiz/train/VizWiz_train_00001082.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00014204",
+    "image": "VizWiz/train/VizWiz_train_00014204.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Someone holding a small, round, brown, spiky object"
+      }
+    ]
+  },
+  {
+    "question_id": "00022253",
+    "image": "VizWiz/train/VizWiz_train_00022253.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A silver watch with a black face is on a table"
+      }
+    ]
+  },
+  {
+    "question_id": "00002189",
+    "image": "VizWiz/train/VizWiz_train_00002189.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Image is of a gift card, with a 20 dollar bill in the background"
+      }
+    ]
+  },
+  {
+    "question_id": "00000657",
+    "image": "VizWiz/train/VizWiz_train_00000657.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A wall has giant text written to inspire"
+      }
+    ]
+  },
+  {
+    "question_id": "00002621",
+    "image": "VizWiz/train/VizWiz_train_00002621.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A photo of a stove top with an item on top of it that includes instructions"
+      }
+    ]
+  },
+  {
+    "question_id": "00022632",
+    "image": "VizWiz/train/VizWiz_train_00022632.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00019687",
+    "image": "VizWiz/train/VizWiz_train_00019687.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A container of banana boat sunscreen for kids"
+      }
+    ]
+  },
+  {
+    "question_id": "00013075",
+    "image": "VizWiz/train/VizWiz_train_00013075.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A capped, plastic bottle of French's mustard is narrower in the middle"
+      }
+    ]
+  },
+  {
+    "question_id": "00008652",
+    "image": "VizWiz/train/VizWiz_train_00008652.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Can of food being held by a person with only hand visible"
+      }
+    ]
+  },
+  {
+    "question_id": "00021630",
+    "image": "VizWiz/train/VizWiz_train_00021630.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A brown magic marker with a white cap on the end"
+      }
+    ]
+  },
+  {
+    "question_id": "00019011",
+    "image": "VizWiz/train/VizWiz_train_00019011.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00008661",
+    "image": "VizWiz/train/VizWiz_train_00008661.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00013860",
+    "image": "VizWiz/train/VizWiz_train_00013860.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "part of a screen treadmill showing some numbers and buttons"
+      }
+    ]
+  },
+  {
+    "question_id": "00011455",
+    "image": "VizWiz/train/VizWiz_train_00011455.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00018278",
+    "image": "VizWiz/train/VizWiz_train_00018278.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00009014",
+    "image": "VizWiz/train/VizWiz_train_00009014.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A Hippocrene handy Japanese dictionary on a wood grained surface"
+      }
+    ]
+  },
+  {
+    "question_id": "00013786",
+    "image": "VizWiz/train/VizWiz_train_00013786.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Looks like a can of food in someone's hand"
+      }
+    ]
+  },
+  {
+    "question_id": "00007555",
+    "image": "VizWiz/train/VizWiz_train_00007555.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A white unopened yogurt container sits on a black table"
+      }
+    ]
+  },
+  {
+    "question_id": "00001215",
+    "image": "VizWiz/train/VizWiz_train_00001215.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A red cloth with a black Scottie dog is shown"
+      }
+    ]
+  },
+  {
+    "question_id": "00006435",
+    "image": "VizWiz/train/VizWiz_train_00006435.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A gallon of reduced fat milk on a round wood paneled kitchen table"
+      }
+    ]
+  },
+  {
+    "question_id": "00022935",
+    "image": "VizWiz/train/VizWiz_train_00022935.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00020162",
+    "image": "VizWiz/train/VizWiz_train_00020162.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A wooden counter with four small red items on top"
+      }
+    ]
+  },
+  {
+    "question_id": "00004488",
+    "image": "VizWiz/train/VizWiz_train_00004488.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Bright blue fabric from a shirt with a wooden bed frame in the background"
+      }
+    ]
+  },
+  {
+    "question_id": "00017483",
+    "image": "VizWiz/train/VizWiz_train_00017483.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Toilet paper on a bronze holder next to a pink toilet"
+      }
+    ]
+  },
+  {
+    "question_id": "00012672",
+    "image": "VizWiz/train/VizWiz_train_00012672.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "bottle of white Aveda botanical kinetics hydrating lotion"
+      }
+    ]
+  },
+  {
+    "question_id": "00011200",
+    "image": "VizWiz/train/VizWiz_train_00011200.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A green travel mug half filled with liquid sitting on a table"
+      }
+    ]
+  },
+  {
+    "question_id": "00002302",
+    "image": "VizWiz/train/VizWiz_train_00002302.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A black remote with white buttons sits on a dark surface"
+      }
+    ]
+  },
+  {
+    "question_id": "00022124",
+    "image": "VizWiz/train/VizWiz_train_00022124.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Grey tile floor with a border of black tile extending up the wall which is painted a beige color"
+      }
+    ]
+  },
+  {
+    "question_id": "00009713",
+    "image": "VizWiz/train/VizWiz_train_00009713.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A zipper on a quilted navy blue jacket"
+      }
+    ]
+  },
+  {
+    "question_id": "00006366",
+    "image": "VizWiz/train/VizWiz_train_00006366.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a nutrition label on the back of a green labeled can"
+      }
+    ]
+  },
+  {
+    "question_id": "00015694",
+    "image": "VizWiz/train/VizWiz_train_00015694.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "I see a picture of a blue sky with clouds"
+      }
+    ]
+  },
+  {
+    "question_id": "00007152",
+    "image": "VizWiz/train/VizWiz_train_00007152.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A circular white item with Chinese text has numerous colors"
+      }
+    ]
+  },
+  {
+    "question_id": "00022007",
+    "image": "VizWiz/train/VizWiz_train_00022007.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Red aluminum can of Coca Cola soft drink"
+      }
+    ]
+  },
+  {
+    "question_id": "00000367",
+    "image": "VizWiz/train/VizWiz_train_00000367.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a toy with a face still in the packaging"
+      }
+    ]
+  },
+  {
+    "question_id": "00004598",
+    "image": "VizWiz/train/VizWiz_train_00004598.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00004835",
+    "image": "VizWiz/train/VizWiz_train_00004835.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A bottle of vitamins is shown in the photo, the rear side of the bottle shows ingredients in text"
+      }
+    ]
+  },
+  {
+    "question_id": "00018802",
+    "image": "VizWiz/train/VizWiz_train_00018802.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00002428",
+    "image": "VizWiz/train/VizWiz_train_00002428.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00004666",
+    "image": "VizWiz/train/VizWiz_train_00004666.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "white box of Marlboro brand cigarettes on a desk"
+      }
+    ]
+  },
+  {
+    "question_id": "00018880",
+    "image": "VizWiz/train/VizWiz_train_00018880.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A piece of grey textured fabric with a star on it"
+      }
+    ]
+  },
+  {
+    "question_id": "00000721",
+    "image": "VizWiz/train/VizWiz_train_00000721.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The green foliage patterned front cover of an address book"
+      }
+    ]
+  },
+  {
+    "question_id": "00014393",
+    "image": "VizWiz/train/VizWiz_train_00014393.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "part of a television remote, volume controls are visible"
+      }
+    ]
+  },
+  {
+    "question_id": "00001459",
+    "image": "VizWiz/train/VizWiz_train_00001459.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A magazine is open to pages showing bubbly water and a story"
+      }
+    ]
+  },
+  {
+    "question_id": "00013911",
+    "image": "VizWiz/train/VizWiz_train_00013911.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A light beige striped chenille bedspread with wrinkles"
+      }
+    ]
+  },
+  {
+    "question_id": "00020811",
+    "image": "VizWiz/train/VizWiz_train_00020811.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A piece of black fabric has pinstripes running down it"
+      }
+    ]
+  },
+  {
+    "question_id": "00010415",
+    "image": "VizWiz/train/VizWiz_train_00010415.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The nutritional label side for a supplement in a red container"
+      }
+    ]
+  },
+  {
+    "question_id": "00000170",
+    "image": "VizWiz/train/VizWiz_train_00000170.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00000244",
+    "image": "VizWiz/train/VizWiz_train_00000244.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "some type of liquid that is in a container"
+      }
+    ]
+  },
+  {
+    "question_id": "00018962",
+    "image": "VizWiz/train/VizWiz_train_00018962.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A package of fettuccine chicken balsamic dinner sitting on a table"
+      }
+    ]
+  },
+  {
+    "question_id": "00018327",
+    "image": "VizWiz/train/VizWiz_train_00018327.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A DVD of the third season on a television show"
+      }
+    ]
+  },
+  {
+    "question_id": "00010875",
+    "image": "VizWiz/train/VizWiz_train_00010875.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A plastic container with dark liquid in it sitting on a white surface"
+      }
+    ]
+  },
+  {
+    "question_id": "00008972",
+    "image": "VizWiz/train/VizWiz_train_00008972.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Excalibur brand super beam battery operated mini flashlight"
+      }
+    ]
+  },
+  {
+    "question_id": "00004325",
+    "image": "VizWiz/train/VizWiz_train_00004325.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A closeup of a grey article of clothing that looks like a jacket shot from above with a person's feet showing in the bottom"
+      }
+    ]
+  },
+  {
+    "question_id": "00004923",
+    "image": "VizWiz/train/VizWiz_train_00004923.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A white CD is laying on a brown leather surface"
+      }
+    ]
+  },
+  {
+    "question_id": "00021233",
+    "image": "VizWiz/train/VizWiz_train_00021233.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A lime green apple iPod shuffle with the buttons facing up"
+      }
+    ]
+  },
+  {
+    "question_id": "00002612",
+    "image": "VizWiz/train/VizWiz_train_00002612.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A plastic wrapped package of some sort, possibly popcorn"
+      }
+    ]
+  },
+  {
+    "question_id": "00000168",
+    "image": "VizWiz/train/VizWiz_train_00000168.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A pink fabric with white patterning embedded into it"
+      }
+    ]
+  },
+  {
+    "question_id": "00001510",
+    "image": "VizWiz/train/VizWiz_train_00001510.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A half of red packet shows in the image"
+      }
+    ]
+  },
+  {
+    "question_id": "00008311",
+    "image": "VizWiz/train/VizWiz_train_00008311.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A telephone to chat with one's friends and others with"
+      }
+    ]
+  },
+  {
+    "question_id": "00022776",
+    "image": "VizWiz/train/VizWiz_train_00022776.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00000654",
+    "image": "VizWiz/train/VizWiz_train_00000654.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A red box of chicken flavored Starter Stuffing Mix"
+      }
+    ]
+  },
+  {
+    "question_id": "00016124",
+    "image": "VizWiz/train/VizWiz_train_00016124.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00006783",
+    "image": "VizWiz/train/VizWiz_train_00006783.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A ceiling fan suspended under a lowered ceiling"
+      }
+    ]
+  },
+  {
+    "question_id": "00017813",
+    "image": "VizWiz/train/VizWiz_train_00017813.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A TV entertainment center with a painting hung up on the wall"
+      }
+    ]
+  },
+  {
+    "question_id": "00005809",
+    "image": "VizWiz/train/VizWiz_train_00005809.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A shirt or fabric that's green and very zoomed in"
+      }
+    ]
+  },
+  {
+    "question_id": "00011306",
+    "image": "VizWiz/train/VizWiz_train_00011306.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An up close picture of a 10 pound note"
+      }
+    ]
+  },
+  {
+    "question_id": "00002106",
+    "image": "VizWiz/train/VizWiz_train_00002106.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Placemats and coasters on the table at the Bordeaux restaurant"
+      }
+    ]
+  },
+  {
+    "question_id": "00004686",
+    "image": "VizWiz/train/VizWiz_train_00004686.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A dishwasher that is black is turned on"
+      }
+    ]
+  },
+  {
+    "question_id": "00010794",
+    "image": "VizWiz/train/VizWiz_train_00010794.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An individual-serving size packet of Chick-fil-A light Italian dressing is face down on a salmon colored fabric with gray stitching"
+      }
+    ]
+  },
+  {
+    "question_id": "00000577",
+    "image": "VizWiz/train/VizWiz_train_00000577.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A can of Comstock blueberry filling laying on carpet"
+      }
+    ]
+  },
+  {
+    "question_id": "00002427",
+    "image": "VizWiz/train/VizWiz_train_00002427.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00018829",
+    "image": "VizWiz/train/VizWiz_train_00018829.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a set of white linen sheets ruffled and creased"
+      }
+    ]
+  },
+  {
+    "question_id": "00004344",
+    "image": "VizWiz/train/VizWiz_train_00004344.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "appears to be a picture of a remote"
+      }
+    ]
+  },
+  {
+    "question_id": "00013523",
+    "image": "VizWiz/train/VizWiz_train_00013523.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A box of white chicken pizza from Kroger"
+      }
+    ]
+  },
+  {
+    "question_id": "00021285",
+    "image": "VizWiz/train/VizWiz_train_00021285.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A black hp mouse with a cord coming from it"
+      }
+    ]
+  },
+  {
+    "question_id": "00013165",
+    "image": "VizWiz/train/VizWiz_train_00013165.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Hey Box of hot pockets in a kitchen"
+      }
+    ]
+  },
+  {
+    "question_id": "00004214",
+    "image": "VizWiz/train/VizWiz_train_00004214.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A picture of the food is on the packaging"
+      }
+    ]
+  },
+  {
+    "question_id": "00010596",
+    "image": "VizWiz/train/VizWiz_train_00010596.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A photo of a silver sierra Mist Natural can of soda"
+      }
+    ]
+  },
+  {
+    "question_id": "00018657",
+    "image": "VizWiz/train/VizWiz_train_00018657.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A bracelet with blue and clear beads on it and silver findings"
+      }
+    ]
+  },
+  {
+    "question_id": "00018386",
+    "image": "VizWiz/train/VizWiz_train_00018386.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a box of magazines and a plastic grocery bag in a pile"
+      }
+    ]
+  },
+  {
+    "question_id": "00000229",
+    "image": "VizWiz/train/VizWiz_train_00000229.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00023389",
+    "image": "VizWiz/train/VizWiz_train_00023389.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man is standing over a kitchen counter with his back turned in front of white cabinets and two blocks of knives sitting on the counter"
+      }
+    ]
+  },
+  {
+    "question_id": "00020522",
+    "image": "VizWiz/train/VizWiz_train_00020522.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An electronic device with buttons for input on a wooden surface"
+      }
+    ]
+  },
+  {
+    "question_id": "00011600",
+    "image": "VizWiz/train/VizWiz_train_00011600.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A plastic container is filled with a seed mix on a table"
+      }
+    ]
+  },
+  {
+    "question_id": "00011742",
+    "image": "VizWiz/train/VizWiz_train_00011742.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Red cardboard box on top of a white and black checkered table cloth"
+      }
+    ]
+  },
+  {
+    "question_id": "00001513",
+    "image": "VizWiz/train/VizWiz_train_00001513.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A bright red Tabasco sportswear cap or shirt"
+      }
+    ]
+  },
+  {
+    "question_id": "00006687",
+    "image": "VizWiz/train/VizWiz_train_00006687.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A blue skirt or dress with white stripes on it"
+      }
+    ]
+  },
+  {
+    "question_id": "00002698",
+    "image": "VizWiz/train/VizWiz_train_00002698.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A book cover with animated donkey drawn on it"
+      }
+    ]
+  },
+  {
+    "question_id": "00022660",
+    "image": "VizWiz/train/VizWiz_train_00022660.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A computer screen displaying a ReCAPTCHA with an agreement to continue"
+      }
+    ]
+  },
+  {
+    "question_id": "00018733",
+    "image": "VizWiz/train/VizWiz_train_00018733.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A gray cable box with red letters showing the time"
+      }
+    ]
+  },
+  {
+    "question_id": "00000682",
+    "image": "VizWiz/train/VizWiz_train_00000682.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A box of rice is being held up by a hand"
+      }
+    ]
+  },
+  {
+    "question_id": "00011027",
+    "image": "VizWiz/train/VizWiz_train_00011027.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Dark blue ceramic mug filled partway with liquid"
+      }
+    ]
+  },
+  {
+    "question_id": "00007999",
+    "image": "VizWiz/train/VizWiz_train_00007999.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A box with a red and black logo written on it"
+      }
+    ]
+  },
+  {
+    "question_id": "00019751",
+    "image": "VizWiz/train/VizWiz_train_00019751.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A gold, red, and brown carpet over hardwood floors"
+      }
+    ]
+  },
+  {
+    "question_id": "00017747",
+    "image": "VizWiz/train/VizWiz_train_00017747.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A clothing tag from the manufacturer of women's clothes"
+      }
+    ]
+  },
+  {
+    "question_id": "00021750",
+    "image": "VizWiz/train/VizWiz_train_00021750.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Mac laptop keyboard and mouse pad lit up"
+      }
+    ]
+  },
+  {
+    "question_id": "00002563",
+    "image": "VizWiz/train/VizWiz_train_00002563.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "I see a small ceramic cup with some drunk coffee"
+      }
+    ]
+  },
+  {
+    "question_id": "00006983",
+    "image": "VizWiz/train/VizWiz_train_00006983.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a digital LCD display for a home use treadmill"
+      }
+    ]
+  },
+  {
+    "question_id": "00012065",
+    "image": "VizWiz/train/VizWiz_train_00012065.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00008830",
+    "image": "VizWiz/train/VizWiz_train_00008830.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A white container with printing on it laying on a counter top"
+      }
+    ]
+  },
+  {
+    "question_id": "00000966",
+    "image": "VizWiz/train/VizWiz_train_00000966.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A person holds a tray with a packet of mucinex and a speaker on top"
+      }
+    ]
+  },
+  {
+    "question_id": "00002602",
+    "image": "VizWiz/train/VizWiz_train_00002602.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A box of powder that is black, yellow, red, and white in color"
+      }
+    ]
+  },
+  {
+    "question_id": "00002304",
+    "image": "VizWiz/train/VizWiz_train_00002304.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Bath and Body Works Coconut lime verbena volumizing shampoo"
+      }
+    ]
+  },
+  {
+    "question_id": "00010168",
+    "image": "VizWiz/train/VizWiz_train_00010168.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A blue room with a window and a white fan on a table"
+      }
+    ]
+  },
+  {
+    "question_id": "00020810",
+    "image": "VizWiz/train/VizWiz_train_00020810.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a wall thermostat from Luxpro reading 74 degrees"
+      }
+    ]
+  },
+  {
+    "question_id": "00007012",
+    "image": "VizWiz/train/VizWiz_train_00007012.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "In this photo is the side view of a barcode on a can of pineapples on a table"
+      }
+    ]
+  },
+  {
+    "question_id": "00015336",
+    "image": "VizWiz/train/VizWiz_train_00015336.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "the back of some sort of white electronic device with its information"
+      }
+    ]
+  },
+  {
+    "question_id": "00006269",
+    "image": "VizWiz/train/VizWiz_train_00006269.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Salisbury steak and macaroni and cheese is displayed on a box of Stouffer's TV dinner box"
+      }
+    ]
+  },
+  {
+    "question_id": "00013323",
+    "image": "VizWiz/train/VizWiz_train_00013323.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A black animal is partly in the sun"
+      }
+    ]
+  },
+  {
+    "question_id": "00020090",
+    "image": "VizWiz/train/VizWiz_train_00020090.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A horizontally striped polo shirt is laid out"
+      }
+    ]
+  },
+  {
+    "question_id": "00007673",
+    "image": "VizWiz/train/VizWiz_train_00007673.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a building where people live which trees are  covered along with a compound made of iron"
+      }
+    ]
+  },
+  {
+    "question_id": "00006196",
+    "image": "VizWiz/train/VizWiz_train_00006196.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A person is holding an electronic device in their hand"
+      }
+    ]
+  },
+  {
+    "question_id": "00001707",
+    "image": "VizWiz/train/VizWiz_train_00001707.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A white electronic appliance on a counter top"
+      }
+    ]
+  },
+  {
+    "question_id": "00011107",
+    "image": "VizWiz/train/VizWiz_train_00011107.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a black color desktop computer system was placed on a person lap"
+      }
+    ]
+  },
+  {
+    "question_id": "00007693",
+    "image": "VizWiz/train/VizWiz_train_00007693.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A wrinkled solid white unisex T-shirt laid flat"
+      }
+    ]
+  },
+  {
+    "question_id": "00011642",
+    "image": "VizWiz/train/VizWiz_train_00011642.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A dog sitting on the ground looking at the camera, with food bowl visible beside it"
+      }
+    ]
+  },
+  {
+    "question_id": "00019994",
+    "image": "VizWiz/train/VizWiz_train_00019994.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A flower pot and a restaurant menu on the side of a bar"
+      }
+    ]
+  },
+  {
+    "question_id": "00013311",
+    "image": "VizWiz/train/VizWiz_train_00013311.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "not clearly seem this picture was wont identify"
+      }
+    ]
+  },
+  {
+    "question_id": "00007543",
+    "image": "VizWiz/train/VizWiz_train_00007543.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a knitted fabric piece on a wood table"
+      }
+    ]
+  },
+  {
+    "question_id": "00019337",
+    "image": "VizWiz/train/VizWiz_train_00019337.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A photo of a fish, swimming inside a fish tank"
+      }
+    ]
+  },
+  {
+    "question_id": "00010154",
+    "image": "VizWiz/train/VizWiz_train_00010154.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Nothing was captured by the eye of the camera"
+      }
+    ]
+  },
+  {
+    "question_id": "00018450",
+    "image": "VizWiz/train/VizWiz_train_00018450.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A person's thumb in front of a light grey surface"
+      }
+    ]
+  },
+  {
+    "question_id": "00013398",
+    "image": "VizWiz/train/VizWiz_train_00013398.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Velvet like fabric with embroidery stitches and beads"
+      }
+    ]
+  },
+  {
+    "question_id": "00013549",
+    "image": "VizWiz/train/VizWiz_train_00013549.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A dining table has a vase of flowers and drink coasters sitting atop it"
+      }
+    ]
+  },
+  {
+    "question_id": "00002933",
+    "image": "VizWiz/train/VizWiz_train_00002933.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a small container of single serve yogurt on a table top with a sandwich sitting next to it"
+      }
+    ]
+  },
+  {
+    "question_id": "00005028",
+    "image": "VizWiz/train/VizWiz_train_00005028.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A black dog is near the coffee table on the floor"
+      }
+    ]
+  },
+  {
+    "question_id": "00005919",
+    "image": "VizWiz/train/VizWiz_train_00005919.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A bottle of Beachcomber Summer Ale sitting on a table mat with a box behind it on the left"
+      }
+    ]
+  },
+  {
+    "question_id": "00015948",
+    "image": "VizWiz/train/VizWiz_train_00015948.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "imagine how you would describe this image on the phone to a friend"
+      }
+    ]
+  },
+  {
+    "question_id": "00006198",
+    "image": "VizWiz/train/VizWiz_train_00006198.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A bottle of conditioner is on top of a table"
+      }
+    ]
+  },
+  {
+    "question_id": "00002414",
+    "image": "VizWiz/train/VizWiz_train_00002414.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a five dollar bill that is on a wooden desk"
+      }
+    ]
+  },
+  {
+    "question_id": "00001892",
+    "image": "VizWiz/train/VizWiz_train_00001892.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Observed here is a normal sized rubber doormat that has multi-colored checkerboard in the center frame with spirals and some type of storage in the top left corner"
+      }
+    ]
+  },
+  {
+    "question_id": "00011669",
+    "image": "VizWiz/train/VizWiz_train_00011669.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A kitchen counter is shown with a can of beef ravioli, a white toaster with the plug in an outlet, and a black cup hanging on a wooden stand"
+      }
+    ]
+  },
+  {
+    "question_id": "00015306",
+    "image": "VizWiz/train/VizWiz_train_00015306.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00014605",
+    "image": "VizWiz/train/VizWiz_train_00014605.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A stainless steel drinking bottle and its lid are sitting on a desktop"
+      }
+    ]
+  },
+  {
+    "question_id": "00021128",
+    "image": "VizWiz/train/VizWiz_train_00021128.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Appears to  be a picture of a white plaque"
+      }
+    ]
+  },
+  {
+    "question_id": "00021416",
+    "image": "VizWiz/train/VizWiz_train_00021416.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "This looks like a flash drive that contains 2GB"
+      }
+    ]
+  },
+  {
+    "question_id": "00004637",
+    "image": "VizWiz/train/VizWiz_train_00004637.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "colorful embroidered flower pattern on black fabric by child's shoe"
+      }
+    ]
+  },
+  {
+    "question_id": "00011187",
+    "image": "VizWiz/train/VizWiz_train_00011187.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00005836",
+    "image": "VizWiz/train/VizWiz_train_00005836.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An arm next to a Tetley package on an orange fabric surface"
+      }
+    ]
+  },
+  {
+    "question_id": "00022920",
+    "image": "VizWiz/train/VizWiz_train_00022920.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Blue jean fabric with a seam going across the bottom"
+      }
+    ]
+  },
+  {
+    "question_id": "00002906",
+    "image": "VizWiz/train/VizWiz_train_00002906.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "blurry image shows part of a cooking instruments"
+      }
+    ]
+  },
+  {
+    "question_id": "00002576",
+    "image": "VizWiz/train/VizWiz_train_00002576.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00009421",
+    "image": "VizWiz/train/VizWiz_train_00009421.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Shelves in a store with protein powders and bars next to a cooler with sport drinks in it"
+      }
+    ]
+  },
+  {
+    "question_id": "00015237",
+    "image": "VizWiz/train/VizWiz_train_00015237.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Label of Levi Strauss 517 jeans waist 35 length 32"
+      }
+    ]
+  },
+  {
+    "question_id": "00011143",
+    "image": "VizWiz/train/VizWiz_train_00011143.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A close up view of a wrinkled piece of white fabric"
+      }
+    ]
+  },
+  {
+    "question_id": "00006562",
+    "image": "VizWiz/train/VizWiz_train_00006562.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00006979",
+    "image": "VizWiz/train/VizWiz_train_00006979.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Orange and black label with Mar 18 written at the top"
+      }
+    ]
+  },
+  {
+    "question_id": "00007735",
+    "image": "VizWiz/train/VizWiz_train_00007735.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "I see a shoe that has the sign new balance"
+      }
+    ]
+  },
+  {
+    "question_id": "00002803",
+    "image": "VizWiz/train/VizWiz_train_00002803.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A box containing cordless telephone made by clarity"
+      }
+    ]
+  },
+  {
+    "question_id": "00007480",
+    "image": "VizWiz/train/VizWiz_train_00007480.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two bottles of cleaner are laying side by side on the gray carpet"
+      }
+    ]
+  },
+  {
+    "question_id": "00021200",
+    "image": "VizWiz/train/VizWiz_train_00021200.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00002101",
+    "image": "VizWiz/train/VizWiz_train_00002101.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a small white tube of cream sitting on a rug with a flower pattern"
+      }
+    ]
+  },
+  {
+    "question_id": "00006406",
+    "image": "VizWiz/train/VizWiz_train_00006406.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A red, brown and white package of food in a room near some silver items"
+      }
+    ]
+  },
+  {
+    "question_id": "00012085",
+    "image": "VizWiz/train/VizWiz_train_00012085.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The top of a can for soda or beer is shown"
+      }
+    ]
+  },
+  {
+    "question_id": "00008430",
+    "image": "VizWiz/train/VizWiz_train_00008430.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "glass jar of organic baby food sitting on a table with a glass and napkin holder behind it"
+      }
+    ]
+  },
+  {
+    "question_id": "00018774",
+    "image": "VizWiz/train/VizWiz_train_00018774.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A fabric with a on the floor next to a white floor"
+      }
+    ]
+  },
+  {
+    "question_id": "00019915",
+    "image": "VizWiz/train/VizWiz_train_00019915.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Several small bottles of possibly shampoo or lotion sitting on a small brown holder mounted on the wall"
+      }
+    ]
+  },
+  {
+    "question_id": "00018356",
+    "image": "VizWiz/train/VizWiz_train_00018356.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Base of a white drywall wall next to a hardwood floor"
+      }
+    ]
+  },
+  {
+    "question_id": "00017335",
+    "image": "VizWiz/train/VizWiz_train_00017335.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A jar of some edible substance is on a counter top"
+      }
+    ]
+  },
+  {
+    "question_id": "00020940",
+    "image": "VizWiz/train/VizWiz_train_00020940.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A white colored textile is shown against a blackish background"
+      }
+    ]
+  },
+  {
+    "question_id": "00000807",
+    "image": "VizWiz/train/VizWiz_train_00000807.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A can of food is sitting on a counter"
+      }
+    ]
+  },
+  {
+    "question_id": "00015169",
+    "image": "VizWiz/train/VizWiz_train_00015169.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a black garbage bin with an empty bag in it"
+      }
+    ]
+  },
+  {
+    "question_id": "00001636",
+    "image": "VizWiz/train/VizWiz_train_00001636.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A medium sized can of food made by Chef Boyardee"
+      }
+    ]
+  },
+  {
+    "question_id": "00023005",
+    "image": "VizWiz/train/VizWiz_train_00023005.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two pieces of clothing, one sitting on top of the other, both sitting on top of cloth"
+      }
+    ]
+  },
+  {
+    "question_id": "00008112",
+    "image": "VizWiz/train/VizWiz_train_00008112.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Quality issues are too severe to recognize visual content"
+      }
+    ]
+  },
+  {
+    "question_id": "00002083",
+    "image": "VizWiz/train/VizWiz_train_00002083.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Frozen pizza box on top of kitchen table"
+      }
+    ]
+  }
+]

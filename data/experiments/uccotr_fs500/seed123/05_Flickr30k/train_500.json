@@ -1,0 +1,7002 @@
+[
+  {
+    "question_id": "3005787021",
+    "image": "Flickr30k/train/3005787021.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two men sitting on the grass wearing bicycle helmets"
+      }
+    ]
+  },
+  {
+    "question_id": "305979887",
+    "image": "Flickr30k/train/305979887.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman next to a stroller stops for a drink of water on a bench"
+      }
+    ]
+  },
+  {
+    "question_id": "3700377054",
+    "image": "Flickr30k/train/3700377054.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A young boy kicking in the air in a grass field"
+      }
+    ]
+  },
+  {
+    "question_id": "445140686",
+    "image": "Flickr30k/train/445140686.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A young woman is rock climbing"
+      }
+    ]
+  },
+  {
+    "question_id": "5573511334",
+    "image": "Flickr30k/train/5573511334.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A pilot wearing headphones flying above land"
+      }
+    ]
+  },
+  {
+    "question_id": "1521623639",
+    "image": "Flickr30k/train/1521623639.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man sits on a couch outside under an overpass"
+      }
+    ]
+  },
+  {
+    "question_id": "3012229",
+    "image": "Flickr30k/train/3012229.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A family is sitting outside a store"
+      }
+    ]
+  },
+  {
+    "question_id": "3217291172",
+    "image": "Flickr30k/train/3217291172.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two black males are posing for a picture with winter clothes on"
+      }
+    ]
+  },
+  {
+    "question_id": "566446626",
+    "image": "Flickr30k/train/566446626.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A girl hangs upside down on a swing set at a park"
+      }
+    ]
+  },
+  {
+    "question_id": "4953409972",
+    "image": "Flickr30k/train/4953409972.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a person in a checkered red shit is standing next to a wall while smoking"
+      }
+    ]
+  },
+  {
+    "question_id": "10010052",
+    "image": "Flickr30k/train/10010052.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Woman talking on cellphone and wearing rollerskates"
+      }
+    ]
+  },
+  {
+    "question_id": "4013421575",
+    "image": "Flickr30k/train/4013421575.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Five young women are in a room interacting with one another"
+      }
+    ]
+  },
+  {
+    "question_id": "3461106572",
+    "image": "Flickr30k/train/3461106572.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A group of 5 people standing wearing name badges"
+      }
+    ]
+  },
+  {
+    "question_id": "1149179852",
+    "image": "Flickr30k/train/1149179852.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A shirtless man leading a horse that is pulling a carriage"
+      }
+    ]
+  },
+  {
+    "question_id": "1280221720",
+    "image": "Flickr30k/train/1280221720.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An man in khaki shorts and a white t-shirt is lifting a toddler onto the lap of a Jelly Belly"
+      }
+    ]
+  },
+  {
+    "question_id": "4411115360",
+    "image": "Flickr30k/train/4411115360.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A young man is standing in front of a group holding a few papers"
+      }
+    ]
+  },
+  {
+    "question_id": "4645242031",
+    "image": "Flickr30k/train/4645242031.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "This is a scene of a production crew outside in a street near a deli"
+      }
+    ]
+  },
+  {
+    "question_id": "2614799491",
+    "image": "Flickr30k/train/2614799491.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A young lady puts her toes in a lake in a forest"
+      }
+    ]
+  },
+  {
+    "question_id": "4440502203",
+    "image": "Flickr30k/train/4440502203.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A young man wearing a backpack walks down a paved path among barren trees"
+      }
+    ]
+  },
+  {
+    "question_id": "4512694448",
+    "image": "Flickr30k/train/4512694448.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman selling hats outside"
+      }
+    ]
+  },
+  {
+    "question_id": "209803062",
+    "image": "Flickr30k/train/209803062.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman crouches down with a tennis racket in both hands"
+      }
+    ]
+  },
+  {
+    "question_id": "229954612",
+    "image": "Flickr30k/train/229954612.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "People walk on a small bridge over a lake"
+      }
+    ]
+  },
+  {
+    "question_id": "2865736256",
+    "image": "Flickr30k/train/2865736256.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A couple are paying their fare at the front of a bus"
+      }
+    ]
+  },
+  {
+    "question_id": "5921620999",
+    "image": "Flickr30k/train/5921620999.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Long line of people waiting to get into The Magpie Cafe"
+      }
+    ]
+  },
+  {
+    "question_id": "3243020805",
+    "image": "Flickr30k/train/3243020805.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The little boy swings a large white stick"
+      }
+    ]
+  },
+  {
+    "question_id": "3217583507",
+    "image": "Flickr30k/train/3217583507.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A group of men standing around with a woman in Japan"
+      }
+    ]
+  },
+  {
+    "question_id": "3550348169",
+    "image": "Flickr30k/train/3550348169.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man takes off his pants at the top of a hill overlooking the city"
+      }
+    ]
+  },
+  {
+    "question_id": "1873655403",
+    "image": "Flickr30k/train/1873655403.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Three male construction workers are examining something in a field, two of them are holding shovels"
+      }
+    ]
+  },
+  {
+    "question_id": "214166720",
+    "image": "Flickr30k/train/214166720.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A boy in an olive shirt is showing the bottom side of a blue stuffed animal"
+      }
+    ]
+  },
+  {
+    "question_id": "4814308155",
+    "image": "Flickr30k/train/4814308155.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A group works in the background of a stadium at a small theater"
+      }
+    ]
+  },
+  {
+    "question_id": "4912214346",
+    "image": "Flickr30k/train/4912214346.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A unique couple showing affection in public next to a couple of bikes"
+      }
+    ]
+  },
+  {
+    "question_id": "6781418332",
+    "image": "Flickr30k/train/6781418332.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A skier dressed in red and black is skiing down the side of a steep mountain"
+      }
+    ]
+  },
+  {
+    "question_id": "7277071054",
+    "image": "Flickr30k/train/7277071054.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Onlookers mouths are agape at a breakdancer in a contorted pose"
+      }
+    ]
+  },
+  {
+    "question_id": "3117576851",
+    "image": "Flickr30k/train/3117576851.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman in pink is holding a plate of food"
+      }
+    ]
+  },
+  {
+    "question_id": "5701786491",
+    "image": "Flickr30k/train/5701786491.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A little girl with long blond-hair in a ponytail wearing a black and white polka dotted dress with pink trim and rabbit ears sits in a red chair playing the Speed Up video game"
+      }
+    ]
+  },
+  {
+    "question_id": "4658316753",
+    "image": "Flickr30k/train/4658316753.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman in a beautiful resort laying a swimming pool on a gorgeous day"
+      }
+    ]
+  },
+  {
+    "question_id": "2400958566",
+    "image": "Flickr30k/train/2400958566.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman is backpacking through a stream in front of a waterfall"
+      }
+    ]
+  },
+  {
+    "question_id": "3714551959",
+    "image": "Flickr30k/train/3714551959.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man dressed in green snowboarding on a bench"
+      }
+    ]
+  },
+  {
+    "question_id": "4670658067",
+    "image": "Flickr30k/train/4670658067.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man in a checkered shirt and belted slacks stands and holds on to a blue partition"
+      }
+    ]
+  },
+  {
+    "question_id": "818340833",
+    "image": "Flickr30k/train/818340833.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A shaggy dog carries a stick through a grassy field"
+      }
+    ]
+  },
+  {
+    "question_id": "488545333",
+    "image": "Flickr30k/train/488545333.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Guys and girls in a cramped place with drinks in hand"
+      }
+    ]
+  },
+  {
+    "question_id": "3043908909",
+    "image": "Flickr30k/train/3043908909.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a woman is being videotaped whilst giving a presentation to a group of people"
+      }
+    ]
+  },
+  {
+    "question_id": "7277131866",
+    "image": "Flickr30k/train/7277131866.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man in glasses working a food processor and standing behind eggs, flour, oranges and butter"
+      }
+    ]
+  },
+  {
+    "question_id": "2701042060",
+    "image": "Flickr30k/train/2701042060.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two dogs are playing near water next to a deflated basketball"
+      }
+    ]
+  },
+  {
+    "question_id": "223299137",
+    "image": "Flickr30k/train/223299137.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A beautiful sunset with three people in a boat on the lake"
+      }
+    ]
+  },
+  {
+    "question_id": "89332423",
+    "image": "Flickr30k/train/89332423.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man holds a large fish on a boat"
+      }
+    ]
+  },
+  {
+    "question_id": "2377496811",
+    "image": "Flickr30k/train/2377496811.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A crowd of people looking at two guys on motorcycles"
+      }
+    ]
+  },
+  {
+    "question_id": "7050563061",
+    "image": "Flickr30k/train/7050563061.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Female distance runner participating in a race"
+      }
+    ]
+  },
+  {
+    "question_id": "359800617",
+    "image": "Flickr30k/train/359800617.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A mother consoling her child"
+      }
+    ]
+  },
+  {
+    "question_id": "3030953639",
+    "image": "Flickr30k/train/3030953639.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "people enjoy playing dress up for a special event"
+      }
+    ]
+  },
+  {
+    "question_id": "2824922268",
+    "image": "Flickr30k/train/2824922268.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A dog tries to drink water from a sprinkler"
+      }
+    ]
+  },
+  {
+    "question_id": "3172334780",
+    "image": "Flickr30k/train/3172334780.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A group of girls dancing and having fun"
+      }
+    ]
+  },
+  {
+    "question_id": "2709044515",
+    "image": "Flickr30k/train/2709044515.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man with a mustache and beard is holding a frying pan that has flames rising from it"
+      }
+    ]
+  },
+  {
+    "question_id": "2724761798",
+    "image": "Flickr30k/train/2724761798.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two women drink coffee and chat while sitting on a blanket near a rocky shore"
+      }
+    ]
+  },
+  {
+    "question_id": "917574521",
+    "image": "Flickr30k/train/917574521.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "One young girl pushing a toy while her twin sister looks on"
+      }
+    ]
+  },
+  {
+    "question_id": "3595216998",
+    "image": "Flickr30k/train/3595216998.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a small black dog jumps over a bar"
+      }
+    ]
+  },
+  {
+    "question_id": "4735812382",
+    "image": "Flickr30k/train/4735812382.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman wearing a wedding gown and holding a flower is standing on the brick sidewalk"
+      }
+    ]
+  },
+  {
+    "question_id": "534056823",
+    "image": "Flickr30k/train/534056823.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A girl posing next to a big statue with a big nose"
+      }
+    ]
+  },
+  {
+    "question_id": "4697180780",
+    "image": "Flickr30k/train/4697180780.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man with a large camera is taking photographs"
+      }
+    ]
+  },
+  {
+    "question_id": "4540798718",
+    "image": "Flickr30k/train/4540798718.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man ganders at local crosswalk"
+      }
+    ]
+  },
+  {
+    "question_id": "2902599503",
+    "image": "Flickr30k/train/2902599503.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A crowded city street in Asia"
+      }
+    ]
+  },
+  {
+    "question_id": "2633082074",
+    "image": "Flickr30k/train/2633082074.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a young girl climbs a tree"
+      }
+    ]
+  },
+  {
+    "question_id": "467960888",
+    "image": "Flickr30k/train/467960888.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Balck dog is running on clean sand beach, very close to surf"
+      }
+    ]
+  },
+  {
+    "question_id": "548751378",
+    "image": "Flickr30k/train/548751378.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A child without a shirt running in the dirt"
+      }
+    ]
+  },
+  {
+    "question_id": "2705099283",
+    "image": "Flickr30k/train/2705099283.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Group of people clapping in a circle"
+      }
+    ]
+  },
+  {
+    "question_id": "3054200086",
+    "image": "Flickr30k/train/3054200086.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A hockey player makes a shot"
+      }
+    ]
+  },
+  {
+    "question_id": "2302336943",
+    "image": "Flickr30k/train/2302336943.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A person in a fur collared coat is walking past a statue"
+      }
+    ]
+  },
+  {
+    "question_id": "6315316933",
+    "image": "Flickr30k/train/6315316933.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Triathletes are rounding a corner during the cycling leg of the triathlon"
+      }
+    ]
+  },
+  {
+    "question_id": "263850317",
+    "image": "Flickr30k/train/263850317.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman wearing black boots and a skirt walks down the sidewalk"
+      }
+    ]
+  },
+  {
+    "question_id": "4824738139",
+    "image": "Flickr30k/train/4824738139.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A fighter jet plane is landed outside Notre Dame cathedral at night"
+      }
+    ]
+  },
+  {
+    "question_id": "294241289",
+    "image": "Flickr30k/train/294241289.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man wearing a hat is cleaning a pool with a large net"
+      }
+    ]
+  },
+  {
+    "question_id": "47082665",
+    "image": "Flickr30k/train/47082665.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man with a white hat and a large knife prepares food from a slaughtered animal"
+      }
+    ]
+  },
+  {
+    "question_id": "3843254402",
+    "image": "Flickr30k/train/3843254402.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man in a striped shirt is standing outside wetting down a street or pathway"
+      }
+    ]
+  },
+  {
+    "question_id": "2914022011",
+    "image": "Flickr30k/train/2914022011.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man reads a book at the corner of a building and you can see the photographer 's shadow in the foreground"
+      }
+    ]
+  },
+  {
+    "question_id": "2326133103",
+    "image": "Flickr30k/train/2326133103.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "There are 2 children wearing skirts and an adult wearing a red coat at an art display"
+      }
+    ]
+  },
+  {
+    "question_id": "3054882305",
+    "image": "Flickr30k/train/3054882305.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Three females pose for the camera in a busy street"
+      }
+    ]
+  },
+  {
+    "question_id": "3600221224",
+    "image": "Flickr30k/train/3600221224.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The brown dog is walking along the dirt path with beautiful mountains behind him"
+      }
+    ]
+  },
+  {
+    "question_id": "4161829222",
+    "image": "Flickr30k/train/4161829222.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A guy who got out of his car with trees around"
+      }
+    ]
+  },
+  {
+    "question_id": "2636514498",
+    "image": "Flickr30k/train/2636514498.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A toddler plays on a playground"
+      }
+    ]
+  },
+  {
+    "question_id": "508264241",
+    "image": "Flickr30k/train/508264241.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A golfer wearing black pants and a black shirt swings at a golf ball lying on short cut green grass while three people look on"
+      }
+    ]
+  },
+  {
+    "question_id": "1681253990",
+    "image": "Flickr30k/train/1681253990.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman working on a painting of a young woman on a wall with tan skin"
+      }
+    ]
+  },
+  {
+    "question_id": "3251976937",
+    "image": "Flickr30k/train/3251976937.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The brown dog running in the snow is carrying a large stick, also covered with snow"
+      }
+    ]
+  },
+  {
+    "question_id": "7149253081",
+    "image": "Flickr30k/train/7149253081.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Three men are racing and jumping hurdles"
+      }
+    ]
+  },
+  {
+    "question_id": "3098714492",
+    "image": "Flickr30k/train/3098714492.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A bride and two bridesmaids stand beside a groom and four groomsmen"
+      }
+    ]
+  },
+  {
+    "question_id": "101001624",
+    "image": "Flickr30k/train/101001624.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The \" white out \" conditions of snow on the ground seem to almost obliverate the details of a man dressed for the cold weather in a heavy jacket and red hat riding a bicycle in a suburban neighborhood"
+      }
+    ]
+  },
+  {
+    "question_id": "2372820502",
+    "image": "Flickr30k/train/2372820502.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "people, outside, throwing stuff over the top of them"
+      }
+    ]
+  },
+  {
+    "question_id": "825918657",
+    "image": "Flickr30k/train/825918657.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a dog with a Frisbee in its mouth, jumps over a man"
+      }
+    ]
+  },
+  {
+    "question_id": "710878348",
+    "image": "Flickr30k/train/710878348.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A boy with swimming trunks and goggles jumping on the sand by the beach"
+      }
+    ]
+  },
+  {
+    "question_id": "3158933877",
+    "image": "Flickr30k/train/3158933877.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An older man dressed in a suit is standing behind a gold-fringed podium in front of a microphone"
+      }
+    ]
+  },
+  {
+    "question_id": "3640104986",
+    "image": "Flickr30k/train/3640104986.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A religious float is surrounded by people at a street festival"
+      }
+    ]
+  },
+  {
+    "question_id": "121800200",
+    "image": "Flickr30k/train/121800200.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A group of rock climbers climb a rock wall in a forest"
+      }
+    ]
+  },
+  {
+    "question_id": "5737431445",
+    "image": "Flickr30k/train/5737431445.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two dancers, dress-ed up, perform a dance"
+      }
+    ]
+  },
+  {
+    "question_id": "4876652032",
+    "image": "Flickr30k/train/4876652032.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman taking a photograph of herself and another woman"
+      }
+    ]
+  },
+  {
+    "question_id": "2966269757",
+    "image": "Flickr30k/train/2966269757.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a little toddler is playing with a small ball on the grass"
+      }
+    ]
+  },
+  {
+    "question_id": "54501196",
+    "image": "Flickr30k/train/54501196.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A backpacker points to the snowcapped mountains as he stands on a rocky plain"
+      }
+    ]
+  },
+  {
+    "question_id": "316281113",
+    "image": "Flickr30k/train/316281113.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two men are outside behind a building getting drinks"
+      }
+    ]
+  },
+  {
+    "question_id": "146903144",
+    "image": "Flickr30k/train/146903144.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Aid big guy wearing an orange jumpsuit is talking to a skinny lady who 's dressed up with a long skirt is standing on the freeway looking at the red Motorcycle that crash"
+      }
+    ]
+  },
+  {
+    "question_id": "2639766602",
+    "image": "Flickr30k/train/2639766602.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two men in orange uniforms walking down the street"
+      }
+    ]
+  },
+  {
+    "question_id": "6886763182",
+    "image": "Flickr30k/train/6886763182.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man, dressed in studded garb, working a keyboard and speaking into a microphone at a music event"
+      }
+    ]
+  },
+  {
+    "question_id": "2981162237",
+    "image": "Flickr30k/train/2981162237.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two men in hard hats, business suits, and orange vests walking through a facility 's yard"
+      }
+    ]
+  },
+  {
+    "question_id": "2868798",
+    "image": "Flickr30k/train/2868798.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A young lady in a striped shirt is waiting for the young lady with blond-hair who is writing"
+      }
+    ]
+  },
+  {
+    "question_id": "4603100449",
+    "image": "Flickr30k/train/4603100449.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A small brunette woman looks unhappy as she talks to a tall blond girl, wearing zebra stripes, as they walk down the sidewalk"
+      }
+    ]
+  },
+  {
+    "question_id": "3737590434",
+    "image": "Flickr30k/train/3737590434.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two men standing on a rock at the edge of the ocean"
+      }
+    ]
+  },
+  {
+    "question_id": "85676478",
+    "image": "Flickr30k/train/85676478.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man turning around and smiling while eating"
+      }
+    ]
+  },
+  {
+    "question_id": "3330680118",
+    "image": "Flickr30k/train/3330680118.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A child in blue sitting on a sled in the snow"
+      }
+    ]
+  },
+  {
+    "question_id": "2353102255",
+    "image": "Flickr30k/train/2353102255.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two black dogs play on carpet"
+      }
+    ]
+  },
+  {
+    "question_id": "4097300324",
+    "image": "Flickr30k/train/4097300324.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "One person is observing two people who are sitting on a brick bench looking through items taken from a yellow bucket"
+      }
+    ]
+  },
+  {
+    "question_id": "4837491077",
+    "image": "Flickr30k/train/4837491077.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man wearing headphones and a pinkish shirt looking at his notebook"
+      }
+    ]
+  },
+  {
+    "question_id": "464670352",
+    "image": "Flickr30k/train/464670352.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man with dark hair and a light tan jacket is standing under a umbrella at a booth with a sewing machine"
+      }
+    ]
+  },
+  {
+    "question_id": "1409001204",
+    "image": "Flickr30k/train/1409001204.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man wearing a black shirt, jeans and a cap is outside jumping in the air, causing the liquid in his cup to splash"
+      }
+    ]
+  },
+  {
+    "question_id": "4108479912",
+    "image": "Flickr30k/train/4108479912.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An African American man wearing a gray cap and glasses is drawing a portrait of someone from a picture on his lap"
+      }
+    ]
+  },
+  {
+    "question_id": "5361355399",
+    "image": "Flickr30k/train/5361355399.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "View of bicyclists from behind during a race"
+      }
+    ]
+  },
+  {
+    "question_id": "243711191",
+    "image": "Flickr30k/train/243711191.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Sweeping the street with a red broom"
+      }
+    ]
+  },
+  {
+    "question_id": "4730941218",
+    "image": "Flickr30k/train/4730941218.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "People sit on the pier at the edge of the water"
+      }
+    ]
+  },
+  {
+    "question_id": "3013203854",
+    "image": "Flickr30k/train/3013203854.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two businessmen looking up in the middle of the street"
+      }
+    ]
+  },
+  {
+    "question_id": "2594042571",
+    "image": "Flickr30k/train/2594042571.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A little boy in a tan hat on the ground of a play area"
+      }
+    ]
+  },
+  {
+    "question_id": "3662406028",
+    "image": "Flickr30k/train/3662406028.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two men in top hats and tuxedos are walking past a dry cleaning store and a casual man who is looking at them"
+      }
+    ]
+  },
+  {
+    "question_id": "619169586",
+    "image": "Flickr30k/train/619169586.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman posing near a cliff"
+      }
+    ]
+  },
+  {
+    "question_id": "4069607034",
+    "image": "Flickr30k/train/4069607034.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Four kids wearing matching clothes gather around a taller man"
+      }
+    ]
+  },
+  {
+    "question_id": "3473179453",
+    "image": "Flickr30k/train/3473179453.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "There is a group of seven people posing for a picture"
+      }
+    ]
+  },
+  {
+    "question_id": "7281664064",
+    "image": "Flickr30k/train/7281664064.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman swings a racquet over her head as another woman with a racquet watches in the background near a wooded area"
+      }
+    ]
+  },
+  {
+    "question_id": "2444821454",
+    "image": "Flickr30k/train/2444821454.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a black and white dog jumping in the grass after a Frisbee"
+      }
+    ]
+  },
+  {
+    "question_id": "3018255724",
+    "image": "Flickr30k/train/3018255724.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The maroon team faces off against the yellow team at the line of scrimmage in a youth football game"
+      }
+    ]
+  },
+  {
+    "question_id": "2511787709",
+    "image": "Flickr30k/train/2511787709.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A young woman wearing sunglasses and a blue shirt is holding a white sheet while a little girl in pigtails writes on it with a marker"
+      }
+    ]
+  },
+  {
+    "question_id": "2597452118",
+    "image": "Flickr30k/train/2597452118.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man holds a Turkish flag out of the window of a car"
+      }
+    ]
+  },
+  {
+    "question_id": "4808499283",
+    "image": "Flickr30k/train/4808499283.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A tall guy wearing a fedora hat, gray button shirt, black pants and messenger bag is walking on the sidewalk as he texts"
+      }
+    ]
+  },
+  {
+    "question_id": "7916394844",
+    "image": "Flickr30k/train/7916394844.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two fences in full gear are practicing sparring"
+      }
+    ]
+  },
+  {
+    "question_id": "5821129557",
+    "image": "Flickr30k/train/5821129557.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Its the little boy 's birthday today"
+      }
+    ]
+  },
+  {
+    "question_id": "7787559618",
+    "image": "Flickr30k/train/7787559618.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two woman with headdress talking in the foreground with two men in a different kind of headdress in the background"
+      }
+    ]
+  },
+  {
+    "question_id": "3580604460",
+    "image": "Flickr30k/train/3580604460.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A child wearing protective goggles fires a small gun"
+      }
+    ]
+  },
+  {
+    "question_id": "4809880189",
+    "image": "Flickr30k/train/4809880189.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A musical band made up of mostly wind instruments"
+      }
+    ]
+  },
+  {
+    "question_id": "3404978479",
+    "image": "Flickr30k/train/3404978479.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a redheaded girl is siting on a seesaw in the garden"
+      }
+    ]
+  },
+  {
+    "question_id": "4798302385",
+    "image": "Flickr30k/train/4798302385.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Three women are walking on a street"
+      }
+    ]
+  },
+  {
+    "question_id": "4926115712",
+    "image": "Flickr30k/train/4926115712.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man in a white jacket standing in front of an older woman in a white jacket playing crochet"
+      }
+    ]
+  },
+  {
+    "question_id": "2895700779",
+    "image": "Flickr30k/train/2895700779.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman with bright red-hair and red eyebrows talks to someone outside"
+      }
+    ]
+  },
+  {
+    "question_id": "1328411383",
+    "image": "Flickr30k/train/1328411383.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a man and a woman walk in the park dressed for hot weather"
+      }
+    ]
+  },
+  {
+    "question_id": "2899783188",
+    "image": "Flickr30k/train/2899783188.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman wearing a red and white striped shirt outside, surrounded by trees"
+      }
+    ]
+  },
+  {
+    "question_id": "4024023598",
+    "image": "Flickr30k/train/4024023598.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man dressed as a pirate talks to a boy in front of a crowd"
+      }
+    ]
+  },
+  {
+    "question_id": "2821374709",
+    "image": "Flickr30k/train/2821374709.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman wearing a red shirt and cheese hat cutting cheese"
+      }
+    ]
+  },
+  {
+    "question_id": "2449552677",
+    "image": "Flickr30k/train/2449552677.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A person in a wheelchair is on a sidewalk"
+      }
+    ]
+  },
+  {
+    "question_id": "506485519",
+    "image": "Flickr30k/train/506485519.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man and a woman wearing backpacks standing in front of a large rock in a heavily treed area"
+      }
+    ]
+  },
+  {
+    "question_id": "3313620862",
+    "image": "Flickr30k/train/3313620862.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A crowd watching a skateboarder"
+      }
+    ]
+  },
+  {
+    "question_id": "4274395288",
+    "image": "Flickr30k/train/4274395288.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A sky-view of men digging a hole through concrete"
+      }
+    ]
+  },
+  {
+    "question_id": "6458025621",
+    "image": "Flickr30k/train/6458025621.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man is riding a BMX bike with a forest in the background"
+      }
+    ]
+  },
+  {
+    "question_id": "3582920844",
+    "image": "Flickr30k/train/3582920844.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A person in the water"
+      }
+    ]
+  },
+  {
+    "question_id": "3354039544",
+    "image": "Flickr30k/train/3354039544.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A child in blue holds a rope while three other children watch"
+      }
+    ]
+  },
+  {
+    "question_id": "7162685234",
+    "image": "Flickr30k/train/7162685234.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "two brothers playing in the sand after swimming in the ocean"
+      }
+    ]
+  },
+  {
+    "question_id": "2537197415",
+    "image": "Flickr30k/train/2537197415.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A baby at the end of a slip and slide at a party"
+      }
+    ]
+  },
+  {
+    "question_id": "2446601467",
+    "image": "Flickr30k/train/2446601467.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A small child is standing in his blue and aqua playpen and all you see if from his eyes up"
+      }
+    ]
+  },
+  {
+    "question_id": "62597667",
+    "image": "Flickr30k/train/62597667.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A group of friends lay sprawled out on the floor enjoying their time together"
+      }
+    ]
+  },
+  {
+    "question_id": "7697342662",
+    "image": "Flickr30k/train/7697342662.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two men in the foreground of a construction project are using trowels to smooth down dirt, while a man in the background is using some unidentifiable tool on the ground in front of him"
+      }
+    ]
+  },
+  {
+    "question_id": "4301986594",
+    "image": "Flickr30k/train/4301986594.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man is holding a souvenir that says \" I 'm a photographer not a terrorist \" at what appears to be a rally somewhere in Europe"
+      }
+    ]
+  },
+  {
+    "question_id": "432639190",
+    "image": "Flickr30k/train/432639190.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An old Indian woman who looks to be sitting on the floor in her home, enjoying a phone call"
+      }
+    ]
+  },
+  {
+    "question_id": "4818381346",
+    "image": "Flickr30k/train/4818381346.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two children in sunhats relaxing by the railing of a boat out to sea"
+      }
+    ]
+  },
+  {
+    "question_id": "4813011851",
+    "image": "Flickr30k/train/4813011851.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Person in motorcycle helmet physically engaged with a man on the street"
+      }
+    ]
+  },
+  {
+    "question_id": "3517201125",
+    "image": "Flickr30k/train/3517201125.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A brunette contortionist practices with other contortionists on a blue mat"
+      }
+    ]
+  },
+  {
+    "question_id": "3240470193",
+    "image": "Flickr30k/train/3240470193.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A African teacher, smiling, while working with baby on back"
+      }
+    ]
+  },
+  {
+    "question_id": "4845541718",
+    "image": "Flickr30k/train/4845541718.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "There are two people talking in a market filled with many fruits and foods"
+      }
+    ]
+  },
+  {
+    "question_id": "3122579598",
+    "image": "Flickr30k/train/3122579598.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two kids playing with a dog"
+      }
+    ]
+  },
+  {
+    "question_id": "4986907781",
+    "image": "Flickr30k/train/4986907781.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A person is being lifted out of the water with an old lifter"
+      }
+    ]
+  },
+  {
+    "question_id": "3234890865",
+    "image": "Flickr30k/train/3234890865.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Inline skater taking a jump"
+      }
+    ]
+  },
+  {
+    "question_id": "7002927825",
+    "image": "Flickr30k/train/7002927825.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man in suspenders juggles red balls"
+      }
+    ]
+  },
+  {
+    "question_id": "86120876",
+    "image": "Flickr30k/train/86120876.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man with a cap and jeans is washing the window not on ground level"
+      }
+    ]
+  },
+  {
+    "question_id": "346950049",
+    "image": "Flickr30k/train/346950049.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man in a white shirt pulls a line out of the water"
+      }
+    ]
+  },
+  {
+    "question_id": "1795151944",
+    "image": "Flickr30k/train/1795151944.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Six huskies are pulling a three wheeled vehicle through the grass"
+      }
+    ]
+  },
+  {
+    "question_id": "1363343745",
+    "image": "Flickr30k/train/1363343745.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Three adults and a child inspect a wave rider at the water 's edge"
+      }
+    ]
+  },
+  {
+    "question_id": "7814014742",
+    "image": "Flickr30k/train/7814014742.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Three people are riding motocross bikes along a dirt path"
+      }
+    ]
+  },
+  {
+    "question_id": "1301140633",
+    "image": "Flickr30k/train/1301140633.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Blond child with dirty face holding yellow bottle with red cap, plants in background"
+      }
+    ]
+  },
+  {
+    "question_id": "4535251327",
+    "image": "Flickr30k/train/4535251327.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man in an orthodox Christian church is praying by a sepulcher"
+      }
+    ]
+  },
+  {
+    "question_id": "2204677106",
+    "image": "Flickr30k/train/2204677106.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man in a hat is pretending to choke a girl"
+      }
+    ]
+  },
+  {
+    "question_id": "1196746186",
+    "image": "Flickr30k/train/1196746186.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A person is walking along the beach, making footprints while holding their shoes"
+      }
+    ]
+  },
+  {
+    "question_id": "7094822129",
+    "image": "Flickr30k/train/7094822129.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A young girl in a bikini looks at the water breaking upon the shore"
+      }
+    ]
+  },
+  {
+    "question_id": "908636680",
+    "image": "Flickr30k/train/908636680.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Several people having fun and toasting marshmallows around a campfire"
+      }
+    ]
+  },
+  {
+    "question_id": "2705922624",
+    "image": "Flickr30k/train/2705922624.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A group of children gather together to pose for a picture"
+      }
+    ]
+  },
+  {
+    "question_id": "4787069549",
+    "image": "Flickr30k/train/4787069549.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man stands outside his home by some yellow boxes"
+      }
+    ]
+  },
+  {
+    "question_id": "3111261053",
+    "image": "Flickr30k/train/3111261053.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Three people eating in an upscale restaurant"
+      }
+    ]
+  },
+  {
+    "question_id": "4826097102",
+    "image": "Flickr30k/train/4826097102.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An airplane is flying low over a field"
+      }
+    ]
+  },
+  {
+    "question_id": "309049466",
+    "image": "Flickr30k/train/309049466.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An orange dog fetching a Frisbee in the snow"
+      }
+    ]
+  },
+  {
+    "question_id": "3249865395",
+    "image": "Flickr30k/train/3249865395.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Five people on a sidewalk"
+      }
+    ]
+  },
+  {
+    "question_id": "3524671328",
+    "image": "Flickr30k/train/3524671328.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man wearing a tricorn hat and tall black boots sits on a bale of hay while looking at a woman sitting next to him who is wearing an old-fashioned dress"
+      }
+    ]
+  },
+  {
+    "question_id": "1509274237",
+    "image": "Flickr30k/train/1509274237.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman in a long white dress and white boots is walking along a stone structure with white stone columns"
+      }
+    ]
+  },
+  {
+    "question_id": "4360907086",
+    "image": "Flickr30k/train/4360907086.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An athlete throws the javelin"
+      }
+    ]
+  },
+  {
+    "question_id": "3358558292",
+    "image": "Flickr30k/train/3358558292.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "five teenagers cheering in a living room"
+      }
+    ]
+  },
+  {
+    "question_id": "3687995245",
+    "image": "Flickr30k/train/3687995245.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Woman in a blue shirt and sunglasses dancing"
+      }
+    ]
+  },
+  {
+    "question_id": "3340857141",
+    "image": "Flickr30k/train/3340857141.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A brown dog is lowering his head near a smaller white dog outdoors"
+      }
+    ]
+  },
+  {
+    "question_id": "3099923914",
+    "image": "Flickr30k/train/3099923914.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A group of people sit at a table in front of a large building"
+      }
+    ]
+  },
+  {
+    "question_id": "4346765529",
+    "image": "Flickr30k/train/4346765529.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two men are playing baseball in a parking lot"
+      }
+    ]
+  },
+  {
+    "question_id": "8063007",
+    "image": "Flickr30k/train/8063007.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Sonic employees talking about work"
+      }
+    ]
+  },
+  {
+    "question_id": "3293751640",
+    "image": "Flickr30k/train/3293751640.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Young man with cap and buttoned coat stands before building"
+      }
+    ]
+  },
+  {
+    "question_id": "3611925069",
+    "image": "Flickr30k/train/3611925069.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A boy and a girl practicing karate in the park"
+      }
+    ]
+  },
+  {
+    "question_id": "5482951453",
+    "image": "Flickr30k/train/5482951453.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Some workers work in a shop"
+      }
+    ]
+  },
+  {
+    "question_id": "7277924014",
+    "image": "Flickr30k/train/7277924014.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two men with blue soccer uniforms practice soccer"
+      }
+    ]
+  },
+  {
+    "question_id": "3503471307",
+    "image": "Flickr30k/train/3503471307.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A young man is pulling tricks on his bike in front of a warehouse"
+      }
+    ]
+  },
+  {
+    "question_id": "6283492657",
+    "image": "Flickr30k/train/6283492657.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A pretty woman dancing in a fountain"
+      }
+    ]
+  },
+  {
+    "question_id": "1470536919",
+    "image": "Flickr30k/train/1470536919.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A little black dog is running beside a large brown and white dog with a large rope in its mouth"
+      }
+    ]
+  },
+  {
+    "question_id": "4355004220",
+    "image": "Flickr30k/train/4355004220.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man with wine near a Christmas tree"
+      }
+    ]
+  },
+  {
+    "question_id": "30061114",
+    "image": "Flickr30k/train/30061114.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a guy sitting in a chair with a mug on the table next to him"
+      }
+    ]
+  },
+  {
+    "question_id": "6078212486",
+    "image": "Flickr30k/train/6078212486.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two art students are making something out of clay"
+      }
+    ]
+  },
+  {
+    "question_id": "3726019124",
+    "image": "Flickr30k/train/3726019124.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A kid is riding a bike in an open field"
+      }
+    ]
+  },
+  {
+    "question_id": "3515378674",
+    "image": "Flickr30k/train/3515378674.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "One man drinking an alcoholic beverage"
+      }
+    ]
+  },
+  {
+    "question_id": "2416964653",
+    "image": "Flickr30k/train/2416964653.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two little girls with no facial expressions stand close to each other in a city"
+      }
+    ]
+  },
+  {
+    "question_id": "4689169924",
+    "image": "Flickr30k/train/4689169924.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man smoking a cigarette and wearing a NY baseball cap is looking down at a camera"
+      }
+    ]
+  },
+  {
+    "question_id": "7309432042",
+    "image": "Flickr30k/train/7309432042.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A soccer goalie jumping up to save the ball from going in the net"
+      }
+    ]
+  },
+  {
+    "question_id": "2906755876",
+    "image": "Flickr30k/train/2906755876.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman in a pink shirt and blue cap is eating with a young boy at a cafe"
+      }
+    ]
+  },
+  {
+    "question_id": "5142968059",
+    "image": "Flickr30k/train/5142968059.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A male musician dressed in black with a guitar pick in his mouth performs during a concert playing the guitar looking out at the crown with a back drop of a single stage light and Jumbo screens"
+      }
+    ]
+  },
+  {
+    "question_id": "4912471031",
+    "image": "Flickr30k/train/4912471031.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A figure skating wearing a black dress is performing on an ice rink"
+      }
+    ]
+  },
+  {
+    "question_id": "2390400553",
+    "image": "Flickr30k/train/2390400553.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man on a scaffold hanging by a rope reaches out to a ledge or window"
+      }
+    ]
+  },
+  {
+    "question_id": "2491572971",
+    "image": "Flickr30k/train/2491572971.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "People standing around a city street while a woman cleans the street"
+      }
+    ]
+  },
+  {
+    "question_id": "531152619",
+    "image": "Flickr30k/train/531152619.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A shaggy dog bites the cheek of a short-haired dog"
+      }
+    ]
+  },
+  {
+    "question_id": "2273650537",
+    "image": "Flickr30k/train/2273650537.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man walking out of a store talking on a cellphone"
+      }
+    ]
+  },
+  {
+    "question_id": "6678040861",
+    "image": "Flickr30k/train/6678040861.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A beautiful photograph of a lady preparing an interesting food"
+      }
+    ]
+  },
+  {
+    "question_id": "154656621",
+    "image": "Flickr30k/train/154656621.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "three men posing for a picture"
+      }
+    ]
+  },
+  {
+    "question_id": "2416297261",
+    "image": "Flickr30k/train/2416297261.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A couple is having lunch along with wine in a bar-style restaurant"
+      }
+    ]
+  },
+  {
+    "question_id": "2880874989",
+    "image": "Flickr30k/train/2880874989.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A little kid in a black shirt and striped pants is playing with the controls on a stove"
+      }
+    ]
+  },
+  {
+    "question_id": "4878257186",
+    "image": "Flickr30k/train/4878257186.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man in a blue jacket with white pants stands outside of a red brick building near another man holding two yellow bags"
+      }
+    ]
+  },
+  {
+    "question_id": "4934537467",
+    "image": "Flickr30k/train/4934537467.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man hoisting goods on a small car"
+      }
+    ]
+  },
+  {
+    "question_id": "3612825666",
+    "image": "Flickr30k/train/3612825666.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man grinding down a handrail"
+      }
+    ]
+  },
+  {
+    "question_id": "4565044083",
+    "image": "Flickr30k/train/4565044083.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A girl in a magenta shirt uses her cellphone while sitting near to two other people"
+      }
+    ]
+  },
+  {
+    "question_id": "179009558",
+    "image": "Flickr30k/train/179009558.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A child is sitting on a bike next to her dog"
+      }
+    ]
+  },
+  {
+    "question_id": "281658181",
+    "image": "Flickr30k/train/281658181.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman in a blue athletic outfit is completing a high jump while two men photograph her and one man is watching from behind a fence"
+      }
+    ]
+  },
+  {
+    "question_id": "381239475",
+    "image": "Flickr30k/train/381239475.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a black dog swims through the water with a tennis ball in its mouth"
+      }
+    ]
+  },
+  {
+    "question_id": "461139067",
+    "image": "Flickr30k/train/461139067.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man is reaching for a pink and black lamp"
+      }
+    ]
+  },
+  {
+    "question_id": "2802464569",
+    "image": "Flickr30k/train/2802464569.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man is standing beside a black folding chair"
+      }
+    ]
+  },
+  {
+    "question_id": "2838085973",
+    "image": "Flickr30k/train/2838085973.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man wearing a white uniform is playing football"
+      }
+    ]
+  },
+  {
+    "question_id": "562928217",
+    "image": "Flickr30k/train/562928217.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two dogs jumping for a ball, with a third carrying a Frisbee"
+      }
+    ]
+  },
+  {
+    "question_id": "1077546505",
+    "image": "Flickr30k/train/1077546505.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A boy in blue shorts slides down a slide into a pool"
+      }
+    ]
+  },
+  {
+    "question_id": "3983222282",
+    "image": "Flickr30k/train/3983222282.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "man in purple shirt surrounded by others"
+      }
+    ]
+  },
+  {
+    "question_id": "4060562740",
+    "image": "Flickr30k/train/4060562740.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man in a complicated costume with a red mask is holding a torch in front of a crowd of people, many of whom have cameras"
+      }
+    ]
+  },
+  {
+    "question_id": "4644618443",
+    "image": "Flickr30k/train/4644618443.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Man and woman sitting in front of building on cloudy day"
+      }
+    ]
+  },
+  {
+    "question_id": "5483599902",
+    "image": "Flickr30k/train/5483599902.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An older Hispanic man is standing beside a pot of bread"
+      }
+    ]
+  },
+  {
+    "question_id": "468102269",
+    "image": "Flickr30k/train/468102269.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The woman on the right is wearing a red scarf"
+      }
+    ]
+  },
+  {
+    "question_id": "3537400880",
+    "image": "Flickr30k/train/3537400880.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a young woman is jumping on a trampoline"
+      }
+    ]
+  },
+  {
+    "question_id": "3644941648",
+    "image": "Flickr30k/train/3644941648.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man is bouncing on a trampoline next to tall buildings and a church"
+      }
+    ]
+  },
+  {
+    "question_id": "1092437557",
+    "image": "Flickr30k/train/1092437557.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Woman is enjoying herself being outdoors biking in a forrest preserve"
+      }
+    ]
+  },
+  {
+    "question_id": "2287499786",
+    "image": "Flickr30k/train/2287499786.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man in black sunglasses holds two lit torches in silver holders"
+      }
+    ]
+  },
+  {
+    "question_id": "20486069",
+    "image": "Flickr30k/train/20486069.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A lady is pointing at something while laughing"
+      }
+    ]
+  },
+  {
+    "question_id": "1288909046",
+    "image": "Flickr30k/train/1288909046.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A brown dog leaps into a swimming pool"
+      }
+    ]
+  },
+  {
+    "question_id": "4901256030",
+    "image": "Flickr30k/train/4901256030.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "elderly asian man and woman sit on the ground with there baskets"
+      }
+    ]
+  },
+  {
+    "question_id": "2554531876",
+    "image": "Flickr30k/train/2554531876.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A motorcycle races"
+      }
+    ]
+  },
+  {
+    "question_id": "495549518",
+    "image": "Flickr30k/train/495549518.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Man in black shirt and jeans standing with eyes closed"
+      }
+    ]
+  },
+  {
+    "question_id": "2115620856",
+    "image": "Flickr30k/train/2115620856.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A car is driving towards a green mountain"
+      }
+    ]
+  },
+  {
+    "question_id": "3241298741",
+    "image": "Flickr30k/train/3241298741.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man is down on one knee playing the guitar at a show"
+      }
+    ]
+  },
+  {
+    "question_id": "126238618",
+    "image": "Flickr30k/train/126238618.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Man dressed in coat, scarf, and hat painting a picture of a building on an easel in the streets"
+      }
+    ]
+  },
+  {
+    "question_id": "3607969989",
+    "image": "Flickr30k/train/3607969989.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man is skateboarding on asphalt while the sun beams over a wall"
+      }
+    ]
+  },
+  {
+    "question_id": "4733026482",
+    "image": "Flickr30k/train/4733026482.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "People protesting for a cause in the early morning"
+      }
+    ]
+  },
+  {
+    "question_id": "4282367460",
+    "image": "Flickr30k/train/4282367460.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A group of runners are entering the finish line from a race over a blue mat"
+      }
+    ]
+  },
+  {
+    "question_id": "4672474238",
+    "image": "Flickr30k/train/4672474238.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A group of Palestine men protesting on a street"
+      }
+    ]
+  },
+  {
+    "question_id": "521529438",
+    "image": "Flickr30k/train/521529438.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two young boys practice Kick-boxing"
+      }
+    ]
+  },
+  {
+    "question_id": "6186146093",
+    "image": "Flickr30k/train/6186146093.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two people outside examining a bicycle tire"
+      }
+    ]
+  },
+  {
+    "question_id": "2600967348",
+    "image": "Flickr30k/train/2600967348.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman carrying a little baby girl through a park"
+      }
+    ]
+  },
+  {
+    "question_id": "3350185126",
+    "image": "Flickr30k/train/3350185126.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Sparks are flying while guys work on railroad tracks"
+      }
+    ]
+  },
+  {
+    "question_id": "3183528123",
+    "image": "Flickr30k/train/3183528123.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man is carrying a plate of food at a street vendor"
+      }
+    ]
+  },
+  {
+    "question_id": "2304938797",
+    "image": "Flickr30k/train/2304938797.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman leading three children in the woods"
+      }
+    ]
+  },
+  {
+    "question_id": "4481348193",
+    "image": "Flickr30k/train/4481348193.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The large round sculpture is surrounded by a brick plaza"
+      }
+    ]
+  },
+  {
+    "question_id": "3252065328",
+    "image": "Flickr30k/train/3252065328.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two women in orange jump up to block a volleyball shot at a volleyball match"
+      }
+    ]
+  },
+  {
+    "question_id": "3162105826",
+    "image": "Flickr30k/train/3162105826.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "In the kitchen two little girls are playing tag"
+      }
+    ]
+  },
+  {
+    "question_id": "5210430501",
+    "image": "Flickr30k/train/5210430501.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A skateboarder wearing blue jean and a gray shirt performs a stunt along a graffiti colored wall"
+      }
+    ]
+  },
+  {
+    "question_id": "2382611526",
+    "image": "Flickr30k/train/2382611526.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two children walking up an enormous staircase"
+      }
+    ]
+  },
+  {
+    "question_id": "1123486015",
+    "image": "Flickr30k/train/1123486015.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A young man on a dock fishing near a flag from France"
+      }
+    ]
+  },
+  {
+    "question_id": "4548216727",
+    "image": "Flickr30k/train/4548216727.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman is standing next to a car with her hand in a bag"
+      }
+    ]
+  },
+  {
+    "question_id": "4633283026",
+    "image": "Flickr30k/train/4633283026.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A group of people competing in some sort of running event"
+      }
+    ]
+  },
+  {
+    "question_id": "7295359360",
+    "image": "Flickr30k/train/7295359360.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A baseball man playing baseball swings and hits a baseball, while the 4 other men look on"
+      }
+    ]
+  },
+  {
+    "question_id": "156204899",
+    "image": "Flickr30k/train/156204899.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two scuba divers underwater wearing white shirts and scuba equipment along with fins on their feet"
+      }
+    ]
+  },
+  {
+    "question_id": "2698197294",
+    "image": "Flickr30k/train/2698197294.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "This dog is running through water on a beach"
+      }
+    ]
+  },
+  {
+    "question_id": "3615239961",
+    "image": "Flickr30k/train/3615239961.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man sits on the edge of a wooden bench with two fishing poles behind him"
+      }
+    ]
+  },
+  {
+    "question_id": "7105973793",
+    "image": "Flickr30k/train/7105973793.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A female with brown hair dressed in all black walks aboard a boat with blue decor"
+      }
+    ]
+  },
+  {
+    "question_id": "4630355820",
+    "image": "Flickr30k/train/4630355820.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Four women (one with bright pink hair and clothes) look at something"
+      }
+    ]
+  },
+  {
+    "question_id": "2661294481",
+    "image": "Flickr30k/train/2661294481.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A crowd begins to march in a small downtown setting"
+      }
+    ]
+  },
+  {
+    "question_id": "2561190409",
+    "image": "Flickr30k/train/2561190409.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman wearing a pink blouse shows another woman a pair of white pants at a market"
+      }
+    ]
+  },
+  {
+    "question_id": "4796004241",
+    "image": "Flickr30k/train/4796004241.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man and a woman in a white dress taking photographs on the street"
+      }
+    ]
+  },
+  {
+    "question_id": "4146485510",
+    "image": "Flickr30k/train/4146485510.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A young black man is getting his hair buzzed off"
+      }
+    ]
+  },
+  {
+    "question_id": "2324842075",
+    "image": "Flickr30k/train/2324842075.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man in a white shirt holds a microphone"
+      }
+    ]
+  },
+  {
+    "question_id": "2428094795",
+    "image": "Flickr30k/train/2428094795.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Little kid in blue coat and hat riding a tricycle"
+      }
+    ]
+  },
+  {
+    "question_id": "108898978",
+    "image": "Flickr30k/train/108898978.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Skiiers walking up the hill through a forest"
+      }
+    ]
+  },
+  {
+    "question_id": "4772306571",
+    "image": "Flickr30k/train/4772306571.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman with tattoos and \" punk \" style clothing retrieves her bicycle on a busy street in a commercial district"
+      }
+    ]
+  },
+  {
+    "question_id": "3595398879",
+    "image": "Flickr30k/train/3595398879.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A young boy in a baseball cap jumps into the arms of a man wearing a blue shirt"
+      }
+    ]
+  },
+  {
+    "question_id": "262642489",
+    "image": "Flickr30k/train/262642489.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Closeup image of a dog swimming"
+      }
+    ]
+  },
+  {
+    "question_id": "4494075018",
+    "image": "Flickr30k/train/4494075018.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man walking in front of a body of water with a boat in it"
+      }
+    ]
+  },
+  {
+    "question_id": "424268604",
+    "image": "Flickr30k/train/424268604.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man is standing behind a mechanism"
+      }
+    ]
+  },
+  {
+    "question_id": "2355763034",
+    "image": "Flickr30k/train/2355763034.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A girl in a band is playing the flute"
+      }
+    ]
+  },
+  {
+    "question_id": "5171155099",
+    "image": "Flickr30k/train/5171155099.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man wearing a military uniform riding a white horse down the street as spectators watch from behind barricades"
+      }
+    ]
+  },
+  {
+    "question_id": "2503250992",
+    "image": "Flickr30k/train/2503250992.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man wearing a white shirt is cooking food on a small grill"
+      }
+    ]
+  },
+  {
+    "question_id": "40670061",
+    "image": "Flickr30k/train/40670061.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A young man and woman dressed in green aprons and black caps look at the dirty kitchen"
+      }
+    ]
+  },
+  {
+    "question_id": "3304763517",
+    "image": "Flickr30k/train/3304763517.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A child with a green shirt is holding a red ball against its mouth"
+      }
+    ]
+  },
+  {
+    "question_id": "4145726727",
+    "image": "Flickr30k/train/4145726727.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The black boy in the gray t-shirt is shaking his hands"
+      }
+    ]
+  },
+  {
+    "question_id": "3826417429",
+    "image": "Flickr30k/train/3826417429.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two backpackers look at scenic mountains"
+      }
+    ]
+  },
+  {
+    "question_id": "2623247254",
+    "image": "Flickr30k/train/2623247254.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a young blond man sitting at a table with a brick wall in the background"
+      }
+    ]
+  },
+  {
+    "question_id": "4719638239",
+    "image": "Flickr30k/train/4719638239.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A group of firemen in fire suits and oxygen tanks looking down into a manhole"
+      }
+    ]
+  },
+  {
+    "question_id": "3559429170",
+    "image": "Flickr30k/train/3559429170.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman doing a jump on a bike"
+      }
+    ]
+  },
+  {
+    "question_id": "13061918",
+    "image": "Flickr30k/train/13061918.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man riding a bike is chatting to a man wearing a blue uniform"
+      }
+    ]
+  },
+  {
+    "question_id": "4851552952",
+    "image": "Flickr30k/train/4851552952.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An adult is taking a photograph in a park filled with people"
+      }
+    ]
+  },
+  {
+    "question_id": "342289865",
+    "image": "Flickr30k/train/342289865.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "One of the three friends tried to describe what he saw using only his hands"
+      }
+    ]
+  },
+  {
+    "question_id": "1409064481",
+    "image": "Flickr30k/train/1409064481.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man of Native American businessman holding a glass of wine"
+      }
+    ]
+  },
+  {
+    "question_id": "2635248278",
+    "image": "Flickr30k/train/2635248278.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A gray-haired man is standing in the water with a yellow bucket"
+      }
+    ]
+  },
+  {
+    "question_id": "239279280",
+    "image": "Flickr30k/train/239279280.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Woman bungee jumping in the air"
+      }
+    ]
+  },
+  {
+    "question_id": "127685074",
+    "image": "Flickr30k/train/127685074.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two passengers on a train gaze out window to their left"
+      }
+    ]
+  },
+  {
+    "question_id": "3049617203",
+    "image": "Flickr30k/train/3049617203.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Someone in a checkered shirt is bicycling down a path"
+      }
+    ]
+  },
+  {
+    "question_id": "389643437",
+    "image": "Flickr30k/train/389643437.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A girl in a white cap eats a slice of fruit next to a girl in a blue cap who is eating chocolate"
+      }
+    ]
+  },
+  {
+    "question_id": "4760025493",
+    "image": "Flickr30k/train/4760025493.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two men play instruments on a sidewalk, in front of a wig shop, while a man in overalls watches"
+      }
+    ]
+  },
+  {
+    "question_id": "2385000670",
+    "image": "Flickr30k/train/2385000670.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Man sitting on a wire while crowd on the street looks"
+      }
+    ]
+  },
+  {
+    "question_id": "1877161207",
+    "image": "Flickr30k/train/1877161207.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Workers working in the mud and sand"
+      }
+    ]
+  },
+  {
+    "question_id": "311104290",
+    "image": "Flickr30k/train/311104290.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Young adults relaxing on a sofa and the floor"
+      }
+    ]
+  },
+  {
+    "question_id": "3335985175",
+    "image": "Flickr30k/train/3335985175.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A group of dancers are performing on the streets"
+      }
+    ]
+  },
+  {
+    "question_id": "2783430487",
+    "image": "Flickr30k/train/2783430487.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Woman wearing a long red garment and hat, holding a baby with a little girl next to her in front of a hut"
+      }
+    ]
+  },
+  {
+    "question_id": "3720124882",
+    "image": "Flickr30k/train/3720124882.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A person in a pink shirt carries a large bamboo framed screen"
+      }
+    ]
+  },
+  {
+    "question_id": "2676649969",
+    "image": "Flickr30k/train/2676649969.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An elderly woman is looking at the camera"
+      }
+    ]
+  },
+  {
+    "question_id": "4933973457",
+    "image": "Flickr30k/train/4933973457.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A family of four is standing and eating by a harbor"
+      }
+    ]
+  },
+  {
+    "question_id": "8178657114",
+    "image": "Flickr30k/train/8178657114.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Three young men wearing shorts or swimsuits are playing on a beach during a sunset"
+      }
+    ]
+  },
+  {
+    "question_id": "3386060324",
+    "image": "Flickr30k/train/3386060324.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A person doing a trick on a bike"
+      }
+    ]
+  },
+  {
+    "question_id": "4904276466",
+    "image": "Flickr30k/train/4904276466.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A tanned male surf instructor wearing a black long-sleeved rash guard and surf shift holding a board and teaching a young white redheaded female wearing a red rash guard and surf shirt"
+      }
+    ]
+  },
+  {
+    "question_id": "2911552402",
+    "image": "Flickr30k/train/2911552402.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A person does tricks on their bike"
+      }
+    ]
+  },
+  {
+    "question_id": "50030244",
+    "image": "Flickr30k/train/50030244.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The cats are lazily laying in the field of dry grass"
+      }
+    ]
+  },
+  {
+    "question_id": "2676648667",
+    "image": "Flickr30k/train/2676648667.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "This woman is sitting in a lawnchair on the sand"
+      }
+    ]
+  },
+  {
+    "question_id": "4779706264",
+    "image": "Flickr30k/train/4779706264.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Asian couple walking down street"
+      }
+    ]
+  },
+  {
+    "question_id": "4680409635",
+    "image": "Flickr30k/train/4680409635.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman embraces a man outdoors in a European square"
+      }
+    ]
+  },
+  {
+    "question_id": "1128874064",
+    "image": "Flickr30k/train/1128874064.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A young woman is making rugs in the rain forest"
+      }
+    ]
+  },
+  {
+    "question_id": "3139289763",
+    "image": "Flickr30k/train/3139289763.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A girl in a white sweater and blue jeans typing a paper on a laptop"
+      }
+    ]
+  },
+  {
+    "question_id": "283091793",
+    "image": "Flickr30k/train/283091793.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A police officer wearing a neon colored vest standing in the street"
+      }
+    ]
+  },
+  {
+    "question_id": "3461437556",
+    "image": "Flickr30k/train/3461437556.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Three dogs, one white and two brown, are running together on a field of grass"
+      }
+    ]
+  },
+  {
+    "question_id": "7666764962",
+    "image": "Flickr30k/train/7666764962.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A lady with a yellow blouse and glasses at a desk with a laptop computer"
+      }
+    ]
+  },
+  {
+    "question_id": "229954612",
+    "image": "Flickr30k/train/229954612.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "People on a bridge look at the water"
+      }
+    ]
+  },
+  {
+    "question_id": "6881643101",
+    "image": "Flickr30k/train/6881643101.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A snowboarder takes flight while performing a freestyle move"
+      }
+    ]
+  },
+  {
+    "question_id": "4871649486",
+    "image": "Flickr30k/train/4871649486.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "tourists look at merchandise on a street vendors display in England riffling through cards and maps"
+      }
+    ]
+  },
+  {
+    "question_id": "2972864304",
+    "image": "Flickr30k/train/2972864304.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A laughing little girl sits in a pile of leaves and tosses the leaves in the air"
+      }
+    ]
+  },
+  {
+    "question_id": "3490517179",
+    "image": "Flickr30k/train/3490517179.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Some african kids playing with a ball"
+      }
+    ]
+  },
+  {
+    "question_id": "2521788750",
+    "image": "Flickr30k/train/2521788750.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A cowboy is riding a bull on a rodeo and is having trouble staying upright"
+      }
+    ]
+  },
+  {
+    "question_id": "3152635763",
+    "image": "Flickr30k/train/3152635763.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a woman in black jumps in the air at the beach"
+      }
+    ]
+  },
+  {
+    "question_id": "4613186973",
+    "image": "Flickr30k/train/4613186973.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A small girl standing on a chair in a restaurant fiddles with a large machine"
+      }
+    ]
+  },
+  {
+    "question_id": "571130875",
+    "image": "Flickr30k/train/571130875.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Six females in formal attire stand as onlookers"
+      }
+    ]
+  },
+  {
+    "question_id": "4706791275",
+    "image": "Flickr30k/train/4706791275.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A little boy on a tiled kitchen floor holding a red swifter"
+      }
+    ]
+  },
+  {
+    "question_id": "3030728199",
+    "image": "Flickr30k/train/3030728199.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Swimmers having fun in the indoor pool"
+      }
+    ]
+  },
+  {
+    "question_id": "3364114507",
+    "image": "Flickr30k/train/3364114507.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The woman in the striped shirt is sipping a beverage while at work"
+      }
+    ]
+  },
+  {
+    "question_id": "3595643050",
+    "image": "Flickr30k/train/3595643050.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A dog catching a ball"
+      }
+    ]
+  },
+  {
+    "question_id": "5884235216",
+    "image": "Flickr30k/train/5884235216.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A ballerina on a city street with a dark gate in the background holding a balloon"
+      }
+    ]
+  },
+  {
+    "question_id": "115684808",
+    "image": "Flickr30k/train/115684808.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Three men are setting up a sledge on a snowy plain"
+      }
+    ]
+  },
+  {
+    "question_id": "4755808921",
+    "image": "Flickr30k/train/4755808921.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "People are walking near a sidewalk display that is in front of a shop"
+      }
+    ]
+  },
+  {
+    "question_id": "2395967330",
+    "image": "Flickr30k/train/2395967330.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A child playing on a red scooter"
+      }
+    ]
+  },
+  {
+    "question_id": "3454355269",
+    "image": "Flickr30k/train/3454355269.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Man in safety gear riding a bike on a rocky trail"
+      }
+    ]
+  },
+  {
+    "question_id": "2428959030",
+    "image": "Flickr30k/train/2428959030.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A boy rides his skateboard up an incline next to a fence"
+      }
+    ]
+  },
+  {
+    "question_id": "6228559981",
+    "image": "Flickr30k/train/6228559981.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A dark-haired boy wearing a green t-shirt plays in a water fountain while two other people watch him"
+      }
+    ]
+  },
+  {
+    "question_id": "6141695796",
+    "image": "Flickr30k/train/6141695796.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A chemistry student is eyeballing the contents as it sits on a weight scale"
+      }
+    ]
+  },
+  {
+    "question_id": "2585848069",
+    "image": "Flickr30k/train/2585848069.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A young girl in a pink and white dress is hugging a graduate"
+      }
+    ]
+  },
+  {
+    "question_id": "2723785828",
+    "image": "Flickr30k/train/2723785828.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two children with face paint sitting on the ground in front of a window"
+      }
+    ]
+  },
+  {
+    "question_id": "4833879670",
+    "image": "Flickr30k/train/4833879670.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "man playing guitar on a sidewalk"
+      }
+    ]
+  },
+  {
+    "question_id": "2736656254",
+    "image": "Flickr30k/train/2736656254.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A young girl sits in an aquarium by a tank holding dolphins while drinking from a cup"
+      }
+    ]
+  },
+  {
+    "question_id": "4711637472",
+    "image": "Flickr30k/train/4711637472.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two women sitting on some stairs and talking"
+      }
+    ]
+  },
+  {
+    "question_id": "2516317118",
+    "image": "Flickr30k/train/2516317118.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A small child is playing with cut-outs of the letter \" P. \""
+      }
+    ]
+  },
+  {
+    "question_id": "2774362575",
+    "image": "Flickr30k/train/2774362575.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The rottweiller is laying with its head and paws on the first step of the green carpeted stair"
+      }
+    ]
+  },
+  {
+    "question_id": "2619267133",
+    "image": "Flickr30k/train/2619267133.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A young boy in a cowboy hat rides a large horse"
+      }
+    ]
+  },
+  {
+    "question_id": "4582987099",
+    "image": "Flickr30k/train/4582987099.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A small boy sits on his fathers shoulders while holding balloons"
+      }
+    ]
+  },
+  {
+    "question_id": "4469153514",
+    "image": "Flickr30k/train/4469153514.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Kids on a set of red monkey bars"
+      }
+    ]
+  },
+  {
+    "question_id": "3182495095",
+    "image": "Flickr30k/train/3182495095.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man in a banana custom is carrying four children on his back"
+      }
+    ]
+  },
+  {
+    "question_id": "3127793607",
+    "image": "Flickr30k/train/3127793607.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two young boys in pants and a shirt walk along a dirt road"
+      }
+    ]
+  },
+  {
+    "question_id": "2059930850",
+    "image": "Flickr30k/train/2059930850.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A young child is carrying a toy in the store"
+      }
+    ]
+  },
+  {
+    "question_id": "4737084949",
+    "image": "Flickr30k/train/4737084949.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A lady with a beaded headband is looking at clothing that a man in a purple turban is holding"
+      }
+    ]
+  },
+  {
+    "question_id": "468618961",
+    "image": "Flickr30k/train/468618961.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A group of people walking down a street outside of an arena"
+      }
+    ]
+  },
+  {
+    "question_id": "29337734",
+    "image": "Flickr30k/train/29337734.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man and lady standing on a seesaw at a park"
+      }
+    ]
+  },
+  {
+    "question_id": "8664920",
+    "image": "Flickr30k/train/8664920.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Closeup of a male 's hands steaming milk"
+      }
+    ]
+  },
+  {
+    "question_id": "3111502208",
+    "image": "Flickr30k/train/3111502208.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two girls are battling it out in a roller derby race with other competitors and the referee behind them"
+      }
+    ]
+  },
+  {
+    "question_id": "2494822758",
+    "image": "Flickr30k/train/2494822758.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man in a blue shirt, holding a bottle, standing over a grill"
+      }
+    ]
+  },
+  {
+    "question_id": "5088155",
+    "image": "Flickr30k/train/5088155.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "People working on flowers at a flower stand"
+      }
+    ]
+  },
+  {
+    "question_id": "2934821357",
+    "image": "Flickr30k/train/2934821357.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A clown with a red nose blows a bubble"
+      }
+    ]
+  },
+  {
+    "question_id": "7981321611",
+    "image": "Flickr30k/train/7981321611.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "a baseball player in mid-swing"
+      }
+    ]
+  },
+  {
+    "question_id": "3971893411",
+    "image": "Flickr30k/train/3971893411.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Group of people mining for ore"
+      }
+    ]
+  },
+  {
+    "question_id": "378434971",
+    "image": "Flickr30k/train/378434971.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A bulldozer works to demolish a decrepit building ; in the background, another brick building waits for its demise, its face covered with a grid of blackened window-holes"
+      }
+    ]
+  },
+  {
+    "question_id": "359291972",
+    "image": "Flickr30k/train/359291972.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man walks on a ropes course in a helmet"
+      }
+    ]
+  },
+  {
+    "question_id": "3708177171",
+    "image": "Flickr30k/train/3708177171.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A youth with brown hair is doing an ollie over a bench with his skateboard"
+      }
+    ]
+  },
+  {
+    "question_id": "532914728",
+    "image": "Flickr30k/train/532914728.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A small boy is riding a water slide"
+      }
+    ]
+  },
+  {
+    "question_id": "2713382349",
+    "image": "Flickr30k/train/2713382349.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "People are getting exercise for the day"
+      }
+    ]
+  },
+  {
+    "question_id": "7288559976",
+    "image": "Flickr30k/train/7288559976.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Athletes who are wearing numbered outfits are preparing to enter the water for a sporting event"
+      }
+    ]
+  },
+  {
+    "question_id": "2929272606",
+    "image": "Flickr30k/train/2929272606.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A young girl is standing on the shore and pointing to the ocean"
+      }
+    ]
+  },
+  {
+    "question_id": "2924307251",
+    "image": "Flickr30k/train/2924307251.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man running in a marathon with the number 9344 on his shirt"
+      }
+    ]
+  },
+  {
+    "question_id": "4868221460",
+    "image": "Flickr30k/train/4868221460.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A boy wearing sunglasses on his forehead and a woman wearing sunglasses on her eyes are staring"
+      }
+    ]
+  },
+  {
+    "question_id": "4816499691",
+    "image": "Flickr30k/train/4816499691.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A group of women dressed in white are dancing in the street"
+      }
+    ]
+  },
+  {
+    "question_id": "4769586761",
+    "image": "Flickr30k/train/4769586761.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A little boy is playing with a blue wheel on a swing set"
+      }
+    ]
+  },
+  {
+    "question_id": "212863746",
+    "image": "Flickr30k/train/212863746.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two women are getting their pictures taken with a man in his underwear"
+      }
+    ]
+  },
+  {
+    "question_id": "95734035",
+    "image": "Flickr30k/train/95734035.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "two men on bicycles on the side of a snowpacked road in the country"
+      }
+    ]
+  },
+  {
+    "question_id": "3219475925",
+    "image": "Flickr30k/train/3219475925.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An older man having his beard shaved by a younger man in front of a crowd of people in a lecture hall"
+      }
+    ]
+  },
+  {
+    "question_id": "2752919987",
+    "image": "Flickr30k/train/2752919987.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The man and woman are hugging and kissing near musicians performing"
+      }
+    ]
+  },
+  {
+    "question_id": "7671653534",
+    "image": "Flickr30k/train/7671653534.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "There is a bike race in London during 2012, there is a purple banner saying such, the bikers are on the left of the picture and the crowd watching and photographing the bikers is on the right-hand side"
+      }
+    ]
+  },
+  {
+    "question_id": "2896237618",
+    "image": "Flickr30k/train/2896237618.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman wearing gray pants, a white blouse and a black vest is jumping with one hand in the air as she goes through an indoor stadium"
+      }
+    ]
+  },
+  {
+    "question_id": "7065455241",
+    "image": "Flickr30k/train/7065455241.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two motorcycle racers are neck and neck coming around a turn"
+      }
+    ]
+  },
+  {
+    "question_id": "342872408",
+    "image": "Flickr30k/train/342872408.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Man with widows peak reaching up rock face"
+      }
+    ]
+  },
+  {
+    "question_id": "3631839768",
+    "image": "Flickr30k/train/3631839768.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A young person feeds a small animal with a bottle"
+      }
+    ]
+  },
+  {
+    "question_id": "3146232740",
+    "image": "Flickr30k/train/3146232740.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A dog is fetching a stick out of very clear water"
+      }
+    ]
+  },
+  {
+    "question_id": "2335150014",
+    "image": "Flickr30k/train/2335150014.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two men are looking at a vendor 's booth which has bamboo shoots leaning on it"
+      }
+    ]
+  },
+  {
+    "question_id": "327997381",
+    "image": "Flickr30k/train/327997381.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman is getting her hair done at a salon"
+      }
+    ]
+  },
+  {
+    "question_id": "5893980467",
+    "image": "Flickr30k/train/5893980467.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two children are playing next to a fountain that is getting them wet"
+      }
+    ]
+  },
+  {
+    "question_id": "2525898056",
+    "image": "Flickr30k/train/2525898056.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A young girl is getting ready to hit a softball"
+      }
+    ]
+  },
+  {
+    "question_id": "4837051771",
+    "image": "Flickr30k/train/4837051771.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man selling ice cream out of a cart to a small child on the street"
+      }
+    ]
+  },
+  {
+    "question_id": "4271560578",
+    "image": "Flickr30k/train/4271560578.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man on a bicycle, wearing an all black outfit, looks as though he 's hanging in midair over a bridge"
+      }
+    ]
+  },
+  {
+    "question_id": "3421477759",
+    "image": "Flickr30k/train/3421477759.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A person is standing on a telephone pole while a large group of people watch"
+      }
+    ]
+  },
+  {
+    "question_id": "2623486961",
+    "image": "Flickr30k/train/2623486961.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Road workers among piles of debris"
+      }
+    ]
+  },
+  {
+    "question_id": "2774041957",
+    "image": "Flickr30k/train/2774041957.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A little black boy with an orange tank top and shorts jumped to the sand below"
+      }
+    ]
+  },
+  {
+    "question_id": "4035351596",
+    "image": "Flickr30k/train/4035351596.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman leans beside a white stair railing"
+      }
+    ]
+  },
+  {
+    "question_id": "5103930077",
+    "image": "Flickr30k/train/5103930077.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An older woman smiling as she holds a young girl with a gleeful smile and a dirty face"
+      }
+    ]
+  },
+  {
+    "question_id": "4620455202",
+    "image": "Flickr30k/train/4620455202.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman is pouring a drink on a hilltop"
+      }
+    ]
+  },
+  {
+    "question_id": "151853983",
+    "image": "Flickr30k/train/151853983.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A worker with face protection is using a machine"
+      }
+    ]
+  },
+  {
+    "question_id": "6563243819",
+    "image": "Flickr30k/train/6563243819.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A church choir is performing a Christmas carol while a projector in the background displays the lyrics"
+      }
+    ]
+  },
+  {
+    "question_id": "3210705660",
+    "image": "Flickr30k/train/3210705660.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Three school-aged children in uniforms jumping rope"
+      }
+    ]
+  },
+  {
+    "question_id": "3388569156",
+    "image": "Flickr30k/train/3388569156.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "There is a person playing a guitar"
+      }
+    ]
+  },
+  {
+    "question_id": "3143032614",
+    "image": "Flickr30k/train/3143032614.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A group of people looking around in a dirt or stone shaded area"
+      }
+    ]
+  },
+  {
+    "question_id": "4648447880",
+    "image": "Flickr30k/train/4648447880.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two people host a concert series"
+      }
+    ]
+  },
+  {
+    "question_id": "506808265",
+    "image": "Flickr30k/train/506808265.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Red-haired lady acts like a DJ"
+      }
+    ]
+  },
+  {
+    "question_id": "4804569802",
+    "image": "Flickr30k/train/4804569802.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A young man wearing jeans is walking down a sidewalk with a stack of papers on his head"
+      }
+    ]
+  },
+  {
+    "question_id": "816149457",
+    "image": "Flickr30k/train/816149457.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A blond girl in a white dress laughs as a young man holds her arm in the air"
+      }
+    ]
+  },
+  {
+    "question_id": "4760475302",
+    "image": "Flickr30k/train/4760475302.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two watercrafts, one red and one white, are making a big splash in the water"
+      }
+    ]
+  },
+  {
+    "question_id": "3572152466",
+    "image": "Flickr30k/train/3572152466.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Child in athletic clothing climbing a tree"
+      }
+    ]
+  },
+  {
+    "question_id": "470903027",
+    "image": "Flickr30k/train/470903027.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man sitting cross-legged in a field"
+      }
+    ]
+  },
+  {
+    "question_id": "3546474710",
+    "image": "Flickr30k/train/3546474710.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An old bald man in the spotlight playing the guitar"
+      }
+    ]
+  },
+  {
+    "question_id": "4556128862",
+    "image": "Flickr30k/train/4556128862.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man is signing a guitar, whose owner is smiling and has a hat with lights attached to it"
+      }
+    ]
+  },
+  {
+    "question_id": "4411155296",
+    "image": "Flickr30k/train/4411155296.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man in a classroom shows a folder to students"
+      }
+    ]
+  },
+  {
+    "question_id": "2642993866",
+    "image": "Flickr30k/train/2642993866.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A blond little boy painting"
+      }
+    ]
+  },
+  {
+    "question_id": "4255821890",
+    "image": "Flickr30k/train/4255821890.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A laughing baby in a yellow jumper with toy"
+      }
+    ]
+  },
+  {
+    "question_id": "2612171591",
+    "image": "Flickr30k/train/2612171591.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman in a pink shirt painting the american flag currently working on the stars part of the flag"
+      }
+    ]
+  },
+  {
+    "question_id": "4819038555",
+    "image": "Flickr30k/train/4819038555.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A group of people demonstrating"
+      }
+    ]
+  },
+  {
+    "question_id": "5727359138",
+    "image": "Flickr30k/train/5727359138.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman in a sky-blue shirt faces an older man wearing a navy cap"
+      }
+    ]
+  },
+  {
+    "question_id": "3497236690",
+    "image": "Flickr30k/train/3497236690.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man in a black jersey is standing in gym"
+      }
+    ]
+  },
+  {
+    "question_id": "221586389",
+    "image": "Flickr30k/train/221586389.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man in a blue jacket is standing in front of a small group of people"
+      }
+    ]
+  },
+  {
+    "question_id": "3367203998",
+    "image": "Flickr30k/train/3367203998.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A pitcher is getting ready to throw a ball during a baseball game"
+      }
+    ]
+  },
+  {
+    "question_id": "5114909951",
+    "image": "Flickr30k/train/5114909951.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two men are using a solar telescope to look at the sun"
+      }
+    ]
+  },
+  {
+    "question_id": "8146089465",
+    "image": "Flickr30k/train/8146089465.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two women dressed in black pants and white tops positioned identically with a black backdrop"
+      }
+    ]
+  },
+  {
+    "question_id": "42256309",
+    "image": "Flickr30k/train/42256309.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two workers in reflective vests walk in front of a wall painted with the image of a mannequin in a reflective vest with rubber boots and a trowel"
+      }
+    ]
+  },
+  {
+    "question_id": "3104490502",
+    "image": "Flickr30k/train/3104490502.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A bus stuck in heavy city traffic"
+      }
+    ]
+  },
+  {
+    "question_id": "4586247564",
+    "image": "Flickr30k/train/4586247564.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A middle-aged woman with a pink satchel purse walking along a breakwater in a European coastal town"
+      }
+    ]
+  },
+  {
+    "question_id": "358012011",
+    "image": "Flickr30k/train/358012011.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "People sitting at conference table laden with snacks"
+      }
+    ]
+  },
+  {
+    "question_id": "2479553749",
+    "image": "Flickr30k/train/2479553749.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A little boy is watching a merry-go-round"
+      }
+    ]
+  },
+  {
+    "question_id": "4899253248",
+    "image": "Flickr30k/train/4899253248.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Girl with pink goggles blowing bubbles underwater"
+      }
+    ]
+  },
+  {
+    "question_id": "2678315125",
+    "image": "Flickr30k/train/2678315125.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman in a blue top and hat is stretching or performing yoga on the beach"
+      }
+    ]
+  },
+  {
+    "question_id": "575737626",
+    "image": "Flickr30k/train/575737626.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Small blond child with a bright red shirt smiles while sitting inside a Lexmark box"
+      }
+    ]
+  },
+  {
+    "question_id": "4283472819",
+    "image": "Flickr30k/train/4283472819.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A person on skis is flying through the air near a brick building surrounded by snow"
+      }
+    ]
+  },
+  {
+    "question_id": "4809537190",
+    "image": "Flickr30k/train/4809537190.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A large number of people gathered at an event, eating under an umbrella"
+      }
+    ]
+  },
+  {
+    "question_id": "4787058215",
+    "image": "Flickr30k/train/4787058215.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The guitarist performs a rocking solo"
+      }
+    ]
+  },
+  {
+    "question_id": "3670907052",
+    "image": "Flickr30k/train/3670907052.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A dirt biker flies through the air"
+      }
+    ]
+  },
+  {
+    "question_id": "192486925",
+    "image": "Flickr30k/train/192486925.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two guys, in black shirts, smoking outside"
+      }
+    ]
+  },
+  {
+    "question_id": "3051125715",
+    "image": "Flickr30k/train/3051125715.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A wave splashes the rocks as seagulls fly by"
+      }
+    ]
+  },
+  {
+    "question_id": "345852737",
+    "image": "Flickr30k/train/345852737.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman exits Trader Joes with a cartful of bags"
+      }
+    ]
+  },
+  {
+    "question_id": "47770444",
+    "image": "Flickr30k/train/47770444.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two people on motorbikes are riding past construction"
+      }
+    ]
+  },
+  {
+    "question_id": "4545104306",
+    "image": "Flickr30k/train/4545104306.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two women are walking side by side down the street carrying shopping bags"
+      }
+    ]
+  },
+  {
+    "question_id": "3364026240",
+    "image": "Flickr30k/train/3364026240.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A mountain skier heads down a mountain"
+      }
+    ]
+  },
+  {
+    "question_id": "4705826208",
+    "image": "Flickr30k/train/4705826208.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "two people waiting on the corner"
+      }
+    ]
+  },
+  {
+    "question_id": "2412614152",
+    "image": "Flickr30k/train/2412614152.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A mother and child having a picnic on a big rock with blue utensils"
+      }
+    ]
+  },
+  {
+    "question_id": "4696109474",
+    "image": "Flickr30k/train/4696109474.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Five young adults speak to each other on a street at night in a city"
+      }
+    ]
+  },
+  {
+    "question_id": "52510204",
+    "image": "Flickr30k/train/52510204.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Young male eating a snack while working on a computer"
+      }
+    ]
+  },
+  {
+    "question_id": "7289004844",
+    "image": "Flickr30k/train/7289004844.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman is writing while sitting on cloth in a field near a windmill"
+      }
+    ]
+  },
+  {
+    "question_id": "4797654743",
+    "image": "Flickr30k/train/4797654743.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman is standing on a road"
+      }
+    ]
+  },
+  {
+    "question_id": "3079341641",
+    "image": "Flickr30k/train/3079341641.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two small girls running down a hallway"
+      }
+    ]
+  },
+  {
+    "question_id": "5605455443",
+    "image": "Flickr30k/train/5605455443.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "One man is taking another man down in a karate match"
+      }
+    ]
+  },
+  {
+    "question_id": "4938550261",
+    "image": "Flickr30k/train/4938550261.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A snowboarder grabbing the snowboard while in the air on a snowy mountain"
+      }
+    ]
+  },
+  {
+    "question_id": "4580085971",
+    "image": "Flickr30k/train/4580085971.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "There are four synchronized ballerinas completing their show"
+      }
+    ]
+  },
+  {
+    "question_id": "245307666",
+    "image": "Flickr30k/train/245307666.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A middle-aged male is holding a spotlight"
+      }
+    ]
+  },
+  {
+    "question_id": "2961320666",
+    "image": "Flickr30k/train/2961320666.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The child in the blue sweater is on a riding toy"
+      }
+    ]
+  },
+  {
+    "question_id": "5192912743",
+    "image": "Flickr30k/train/5192912743.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two children are both reaching for a soccer ball"
+      }
+    ]
+  },
+  {
+    "question_id": "1776981714",
+    "image": "Flickr30k/train/1776981714.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two women walking down the street"
+      }
+    ]
+  },
+  {
+    "question_id": "3749195206",
+    "image": "Flickr30k/train/3749195206.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A small child is fascinated by bath bubbles"
+      }
+    ]
+  },
+  {
+    "question_id": "1056198351",
+    "image": "Flickr30k/train/1056198351.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A child using an electric mixer in a bowl"
+      }
+    ]
+  },
+  {
+    "question_id": "4500680173",
+    "image": "Flickr30k/train/4500680173.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "An old Asian man walks the streets with a bag of goods"
+      }
+    ]
+  },
+  {
+    "question_id": "2745064354",
+    "image": "Flickr30k/train/2745064354.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A little girl in a pink dress is walking outside"
+      }
+    ]
+  },
+  {
+    "question_id": "3482474257",
+    "image": "Flickr30k/train/3482474257.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A young girl is preparing to blow on a dandelion in her hand"
+      }
+    ]
+  },
+  {
+    "question_id": "3820940921",
+    "image": "Flickr30k/train/3820940921.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two male dancers dressed in blue shirts and black pants perform a routine in front of six women sitting beside them"
+      }
+    ]
+  },
+  {
+    "question_id": "2335129954",
+    "image": "Flickr30k/train/2335129954.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A child is playing among a flock of birds in the park"
+      }
+    ]
+  },
+  {
+    "question_id": "3669069522",
+    "image": "Flickr30k/train/3669069522.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two men and a woman sitting on a bench"
+      }
+    ]
+  },
+  {
+    "question_id": "7287008496",
+    "image": "Flickr30k/train/7287008496.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A blond woman in sunglasses is using a shovel to dig in a garden"
+      }
+    ]
+  },
+  {
+    "question_id": "2527163162",
+    "image": "Flickr30k/train/2527163162.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A child is holding a rod while standing on a bridge near a grassy area"
+      }
+    ]
+  },
+  {
+    "question_id": "7754645524",
+    "image": "Flickr30k/train/7754645524.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A crowd of people outside the Olympic arena in Great Britain watching the Olympics on a portable screen"
+      }
+    ]
+  },
+  {
+    "question_id": "210593985",
+    "image": "Flickr30k/train/210593985.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A boy in a red shirt is climbing up a wooden play set"
+      }
+    ]
+  },
+  {
+    "question_id": "2936707421",
+    "image": "Flickr30k/train/2936707421.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A child soccer player runs for a ball near the goal"
+      }
+    ]
+  },
+  {
+    "question_id": "10956999",
+    "image": "Flickr30k/train/10956999.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "There are two people grilling food near a body of water"
+      }
+    ]
+  },
+  {
+    "question_id": "175826463",
+    "image": "Flickr30k/train/175826463.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man in a red shirt and blue hat making a sand sculpture"
+      }
+    ]
+  },
+  {
+    "question_id": "2382117842",
+    "image": "Flickr30k/train/2382117842.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A middle-aged woman cleans the windows on a boat"
+      }
+    ]
+  },
+  {
+    "question_id": "4890769146",
+    "image": "Flickr30k/train/4890769146.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Five people walking up a set of stairs led by a woman in a pink shirt and brown skirt"
+      }
+    ]
+  },
+  {
+    "question_id": "3747410574",
+    "image": "Flickr30k/train/3747410574.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Blond-hair boy jumping on a porch"
+      }
+    ]
+  },
+  {
+    "question_id": "6925158300",
+    "image": "Flickr30k/train/6925158300.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "There is a line of computers in a row and each one is occupied by a man"
+      }
+    ]
+  },
+  {
+    "question_id": "6907094435",
+    "image": "Flickr30k/train/6907094435.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man in a blue shirt and white helmet is standing on the roof"
+      }
+    ]
+  },
+  {
+    "question_id": "2952595538",
+    "image": "Flickr30k/train/2952595538.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A policeman is riding a vehicle through a building"
+      }
+    ]
+  },
+  {
+    "question_id": "3614595423",
+    "image": "Flickr30k/train/3614595423.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Children climb a tree"
+      }
+    ]
+  },
+  {
+    "question_id": "3590753142",
+    "image": "Flickr30k/train/3590753142.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Three people standing on boardwalk looking at buildings across the water"
+      }
+    ]
+  },
+  {
+    "question_id": "3429977605",
+    "image": "Flickr30k/train/3429977605.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man in a kitchen leaning over a table sharpening a knife"
+      }
+    ]
+  },
+  {
+    "question_id": "6437497301",
+    "image": "Flickr30k/train/6437497301.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Groups of swimmers congregate on and around a diving platform and several diving boards at an indoor pool with an ornate mural in the background"
+      }
+    ]
+  },
+  {
+    "question_id": "7168425380",
+    "image": "Flickr30k/train/7168425380.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A skinny boy is wet and in a boat with a other scraps of metal inside"
+      }
+    ]
+  },
+  {
+    "question_id": "2329299623",
+    "image": "Flickr30k/train/2329299623.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman saws a board with a man watching over her"
+      }
+    ]
+  },
+  {
+    "question_id": "5893485204",
+    "image": "Flickr30k/train/5893485204.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two baseball players try to move to the next base while a member of the opposing team tries to catch the ball"
+      }
+    ]
+  },
+  {
+    "question_id": "3508051251",
+    "image": "Flickr30k/train/3508051251.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The old man has a long white beard and a yellow and black hat"
+      }
+    ]
+  },
+  {
+    "question_id": "3242263536",
+    "image": "Flickr30k/train/3242263536.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A man on rollerblades is doing a trick"
+      }
+    ]
+  },
+  {
+    "question_id": "3208553539",
+    "image": "Flickr30k/train/3208553539.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Four musicians performing on the street"
+      }
+    ]
+  },
+  {
+    "question_id": "4602508987",
+    "image": "Flickr30k/train/4602508987.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two women are sitting, one is looking over her shoulder"
+      }
+    ]
+  },
+  {
+    "question_id": "527049391",
+    "image": "Flickr30k/train/527049391.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two men chatting in red armchairs"
+      }
+    ]
+  },
+  {
+    "question_id": "1488937076",
+    "image": "Flickr30k/train/1488937076.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Three large dogs running quickly next to a house"
+      }
+    ]
+  },
+  {
+    "question_id": "4742170215",
+    "image": "Flickr30k/train/4742170215.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A large group of people in shorts walk outside in front of a capitol building"
+      }
+    ]
+  },
+  {
+    "question_id": "96420612",
+    "image": "Flickr30k/train/96420612.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A shirtless man bodysurfs"
+      }
+    ]
+  },
+  {
+    "question_id": "2720190418",
+    "image": "Flickr30k/train/2720190418.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Two women are picking something from a garden and placing it in a blue pail"
+      }
+    ]
+  },
+  {
+    "question_id": "590445887",
+    "image": "Flickr30k/train/590445887.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "The girl with green hair and a green glove is swinging a hula hoop"
+      }
+    ]
+  },
+  {
+    "question_id": "620595746",
+    "image": "Flickr30k/train/620595746.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman in a batik dress walking on the beach"
+      }
+    ]
+  },
+  {
+    "question_id": "7460584428",
+    "image": "Flickr30k/train/7460584428.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A group of women congratulate each other through the use of high-fives"
+      }
+    ]
+  },
+  {
+    "question_id": "2410040397",
+    "image": "Flickr30k/train/2410040397.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A dog runs through the woods"
+      }
+    ]
+  },
+  {
+    "question_id": "3328646934",
+    "image": "Flickr30k/train/3328646934.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A woman is snowboarding down an incline while another woman stands behind"
+      }
+    ]
+  },
+  {
+    "question_id": "2973116262",
+    "image": "Flickr30k/train/2973116262.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A rodeo competition where the contest is roping calves"
+      }
+    ]
+  },
+  {
+    "question_id": "4705576434",
+    "image": "Flickr30k/train/4705576434.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A group of people outside a restaurant in an indoor shopping area"
+      }
+    ]
+  },
+  {
+    "question_id": "5363903246",
+    "image": "Flickr30k/train/5363903246.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A middle-aged man is playing the guitar on stage"
+      }
+    ]
+  },
+  {
+    "question_id": "6973150582",
+    "image": "Flickr30k/train/6973150582.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is happening in the image?\nGenerate a brief caption for the image."
+      },
+      {
+        "from": "gpt",
+        "value": "Children work on a project at school involving colors while one girl takes a picture of two her partners on her phone"
+      }
+    ]
+  }
+]

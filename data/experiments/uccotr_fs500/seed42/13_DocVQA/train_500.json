@@ -1,0 +1,7002 @@
+[
+  {
+    "question_id": "400",
+    "image": "DocVQA/spdocvqa_images/nhxj0037_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nTo whom this is addressed"
+      },
+      {
+        "from": "gpt",
+        "value": "Dr.K.S.Houghton"
+      }
+    ]
+  },
+  {
+    "question_id": "460",
+    "image": "DocVQA/spdocvqa_images/nhxj0037_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhere were the two magnesium containing  papers made at?"
+      },
+      {
+        "from": "gpt",
+        "value": "University of Maine"
+      }
+    ]
+  },
+  {
+    "question_id": "718",
+    "image": "DocVQA/spdocvqa_images/jxpj0226_7.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which year diet coke was introduced in United States?"
+      },
+      {
+        "from": "gpt",
+        "value": "1982"
+      }
+    ]
+  },
+  {
+    "question_id": "898",
+    "image": "DocVQA/spdocvqa_images/rxpj0226_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Telephone Number given?"
+      },
+      {
+        "from": "gpt",
+        "value": "301/436-2373"
+      }
+    ]
+  },
+  {
+    "question_id": "1046",
+    "image": "DocVQA/spdocvqa_images/gnjf0226_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the full form of TPA?"
+      },
+      {
+        "from": "gpt",
+        "value": "Takeda Pharmaceuticals America, Inc."
+      }
+    ]
+  },
+  {
+    "question_id": "1231",
+    "image": "DocVQA/spdocvqa_images/qtjf0226_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many pages are there in total as part of this document?"
+      },
+      {
+        "from": "gpt",
+        "value": "7"
+      }
+    ]
+  },
+  {
+    "question_id": "1248",
+    "image": "DocVQA/spdocvqa_images/qtjf0226_7.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is responsible for sending  package to TCI/EU for review?"
+      },
+      {
+        "from": "gpt",
+        "value": "Mary Ramstack"
+      }
+    ]
+  },
+  {
+    "question_id": "1468",
+    "image": "DocVQA/spdocvqa_images/xpjf0226_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen was the second revision?"
+      },
+      {
+        "from": "gpt",
+        "value": "2011 April 26"
+      }
+    ]
+  },
+  {
+    "question_id": "1508",
+    "image": "DocVQA/spdocvqa_images/hlcn0226_6.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the subtitle for research foundation?"
+      },
+      {
+        "from": "gpt",
+        "value": "Research for the NFPA Mission"
+      }
+    ]
+  },
+  {
+    "question_id": "1660",
+    "image": "DocVQA/spdocvqa_images/tqjf0226_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the sender of this email?"
+      },
+      {
+        "from": "gpt",
+        "value": "TPNA News on behalf of tpna news"
+      }
+    ]
+  },
+  {
+    "question_id": "1916",
+    "image": "DocVQA/spdocvqa_images/nhcn0226_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen a outbreak of a new pest occurs, what do growers look to?"
+      },
+      {
+        "from": "gpt",
+        "value": "Chlorpyrifos as a proven first-line of defense"
+      }
+    ]
+  },
+  {
+    "question_id": "2092",
+    "image": "DocVQA/spdocvqa_images/lhjh0227_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nOn what date is the dinner?"
+      },
+      {
+        "from": "gpt",
+        "value": "January eighth Nineteen hundred and sixty-nine"
+      }
+    ]
+  },
+  {
+    "question_id": "2372",
+    "image": "DocVQA/spdocvqa_images/khnk0226_12.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Root Damage Rating for Diazinon by Side Injection method at postemergence time?"
+      },
+      {
+        "from": "gpt",
+        "value": "2.88"
+      }
+    ]
+  },
+  {
+    "question_id": "2376",
+    "image": "DocVQA/spdocvqa_images/khnk0226_12.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich chemical was particularly effective when Side Injected?"
+      },
+      {
+        "from": "gpt",
+        "value": "Temik"
+      }
+    ]
+  },
+  {
+    "question_id": "2436",
+    "image": "DocVQA/spdocvqa_images/ftxv0228_9.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwho is the editor of the upbeet magazine ?"
+      },
+      {
+        "from": "gpt",
+        "value": "Mr. Larry L. McGhee"
+      }
+    ]
+  },
+  {
+    "question_id": "2499",
+    "image": "DocVQA/spdocvqa_images/yznh0227_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the date of the letter?"
+      },
+      {
+        "from": "gpt",
+        "value": "APRIL 18, 1977"
+      }
+    ]
+  },
+  {
+    "question_id": "2523",
+    "image": "DocVQA/spdocvqa_images/lrvx0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the cabin after Bulk Sugar Bins ?"
+      },
+      {
+        "from": "gpt",
+        "value": "SUGAR WAREHOUSE"
+      }
+    ]
+  },
+  {
+    "question_id": "2705",
+    "image": "DocVQA/spdocvqa_images/tqnh0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the name written ?"
+      },
+      {
+        "from": "gpt",
+        "value": "Mrs Lloyd Sundrall"
+      }
+    ]
+  },
+  {
+    "question_id": "2752",
+    "image": "DocVQA/spdocvqa_images/zhph0227_9.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\non which date the water analysis is conducted ?"
+      },
+      {
+        "from": "gpt",
+        "value": "May 8, 1964"
+      }
+    ]
+  },
+  {
+    "question_id": "2792",
+    "image": "DocVQA/spdocvqa_images/gfmk0226_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nTo Whom is this memorandum addressed to?"
+      },
+      {
+        "from": "gpt",
+        "value": "J.L. Mark"
+      }
+    ]
+  },
+  {
+    "question_id": "3211",
+    "image": "DocVQA/spdocvqa_images/hgph0227_5.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\non which date fort morgan factory test was conducted?"
+      },
+      {
+        "from": "gpt",
+        "value": "FEBRUARY 14, 1962"
+      }
+    ]
+  },
+  {
+    "question_id": "3279",
+    "image": "DocVQA/spdocvqa_images/ynxh0227_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the date mentioned in the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "march 29, 1956"
+      }
+    ]
+  },
+  {
+    "question_id": "3307",
+    "image": "DocVQA/spdocvqa_images/kqph0227_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the reservation date mentioned in this letter?"
+      },
+      {
+        "from": "gpt",
+        "value": "Friday, September 20"
+      }
+    ]
+  },
+  {
+    "question_id": "3562",
+    "image": "DocVQA/spdocvqa_images/ynph0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs this a duplicate or original?"
+      },
+      {
+        "from": "gpt",
+        "value": "DUPLICATE"
+      }
+    ]
+  },
+  {
+    "question_id": "3573",
+    "image": "DocVQA/spdocvqa_images/jtlh0227_7.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the average percent emergence of Germain's Pellet seeds?"
+      },
+      {
+        "from": "gpt",
+        "value": "64.1"
+      }
+    ]
+  },
+  {
+    "question_id": "3707",
+    "image": "DocVQA/spdocvqa_images/lznh0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the name of the company?"
+      },
+      {
+        "from": "gpt",
+        "value": "The Great Western Foods Company"
+      }
+    ]
+  },
+  {
+    "question_id": "3747",
+    "image": "DocVQA/spdocvqa_images/npjh0227_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nnephew of Arthur h bunker"
+      },
+      {
+        "from": "gpt",
+        "value": "John Bunker"
+      }
+    ]
+  },
+  {
+    "question_id": "3896",
+    "image": "DocVQA/spdocvqa_images/npjh0227_7.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwho is the nephew of Arthur H. Bunker?"
+      },
+      {
+        "from": "gpt",
+        "value": "BUNKER"
+      }
+    ]
+  },
+  {
+    "question_id": "4190",
+    "image": "DocVQA/spdocvqa_images/fgjh0227_6.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich is the person mentioned as Cashier?"
+      },
+      {
+        "from": "gpt",
+        "value": "J. L. Bond"
+      }
+    ]
+  },
+  {
+    "question_id": "4234",
+    "image": "DocVQA/spdocvqa_images/pkjh0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is written in top of the document ?"
+      },
+      {
+        "from": "gpt",
+        "value": "FORM 011.370-100M-11.69 PADS 100"
+      }
+    ]
+  },
+  {
+    "question_id": "4377",
+    "image": "DocVQA/spdocvqa_images/klph0227_5.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the year of this document?"
+      },
+      {
+        "from": "gpt",
+        "value": "1975"
+      }
+    ]
+  },
+  {
+    "question_id": "4428",
+    "image": "DocVQA/spdocvqa_images/lzxh0227_8.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow frequently does cubic foot of sample to be determined?"
+      },
+      {
+        "from": "gpt",
+        "value": "at least once per campaign"
+      }
+    ]
+  },
+  {
+    "question_id": "4453",
+    "image": "DocVQA/spdocvqa_images/tlnh0227_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the name in the slip?"
+      },
+      {
+        "from": "gpt",
+        "value": "Mrs Don Schneider"
+      }
+    ]
+  },
+  {
+    "question_id": "4562",
+    "image": "DocVQA/spdocvqa_images/qngh0228_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the \"Process Control Director\"?"
+      },
+      {
+        "from": "gpt",
+        "value": "D. E. WILHELM"
+      }
+    ]
+  },
+  {
+    "question_id": "4647",
+    "image": "DocVQA/spdocvqa_images/gzmh0225_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the supplier?"
+      },
+      {
+        "from": "gpt",
+        "value": "Target Research Group"
+      }
+    ]
+  },
+  {
+    "question_id": "4710",
+    "image": "DocVQA/spdocvqa_images/hjbg0226_12.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the date in the draft?"
+      },
+      {
+        "from": "gpt",
+        "value": "31-Mar-09"
+      }
+    ]
+  },
+  {
+    "question_id": "4726",
+    "image": "DocVQA/spdocvqa_images/zqdj0224_10.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Estimated Total Cartons sold in Maine?"
+      },
+      {
+        "from": "gpt",
+        "value": "10,996,478"
+      }
+    ]
+  },
+  {
+    "question_id": "4759",
+    "image": "DocVQA/spdocvqa_images/hxcj0224_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Study ID?"
+      },
+      {
+        "from": "gpt",
+        "value": "#7"
+      }
+    ]
+  },
+  {
+    "question_id": "5231",
+    "image": "DocVQA/spdocvqa_images/yqjh0227_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nto where he came to join as a  president for 11 years service in washington ,D.C with u.s. government?"
+      },
+      {
+        "from": "gpt",
+        "value": "Great Western"
+      }
+    ]
+  },
+  {
+    "question_id": "5457",
+    "image": "DocVQA/spdocvqa_images/jngl0228_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many charges laid by Ontario ministry?"
+      },
+      {
+        "from": "gpt",
+        "value": "SEVEN"
+      }
+    ]
+  },
+  {
+    "question_id": "6280",
+    "image": "DocVQA/spdocvqa_images/ftcn0000_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the First Order Date?"
+      },
+      {
+        "from": "gpt",
+        "value": "3/30/98"
+      }
+    ]
+  },
+  {
+    "question_id": "6373",
+    "image": "DocVQA/spdocvqa_images/pfnv0001_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the circulation quantity?"
+      },
+      {
+        "from": "gpt",
+        "value": "40,000"
+      }
+    ]
+  },
+  {
+    "question_id": "6422",
+    "image": "DocVQA/spdocvqa_images/rynv0001_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Approval Deadline?"
+      },
+      {
+        "from": "gpt",
+        "value": "3/22/96"
+      }
+    ]
+  },
+  {
+    "question_id": "6435",
+    "image": "DocVQA/spdocvqa_images/ljmn0000_5.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many \"CARTON\" of \"Doral Light Box\"?"
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "question_id": "6546",
+    "image": "DocVQA/spdocvqa_images/kjvy0000_8.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the item description?"
+      },
+      {
+        "from": "gpt",
+        "value": "541085 win may b2g . 70 off Di"
+      }
+    ]
+  },
+  {
+    "question_id": "6604",
+    "image": "DocVQA/spdocvqa_images/tspy0000_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhere is the location of warehouse?"
+      },
+      {
+        "from": "gpt",
+        "value": "049 Liverpool"
+      }
+    ]
+  },
+  {
+    "question_id": "6718",
+    "image": "DocVQA/spdocvqa_images/jygp0000_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the ID mentioned in the report?"
+      },
+      {
+        "from": "gpt",
+        "value": "9084179076"
+      }
+    ]
+  },
+  {
+    "question_id": "6730",
+    "image": "DocVQA/spdocvqa_images/njjv0001_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is part of the Packaging technology?"
+      },
+      {
+        "from": "gpt",
+        "value": "Charles Peller"
+      }
+    ]
+  },
+  {
+    "question_id": "7158",
+    "image": "DocVQA/spdocvqa_images/ffmc0006_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the name of competition program?"
+      },
+      {
+        "from": "gpt",
+        "value": "INDEPENDENT CASE COMPETITION PROGRAM"
+      }
+    ]
+  },
+  {
+    "question_id": "7177",
+    "image": "DocVQA/spdocvqa_images/prbf0004_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the PPS program Number ?"
+      },
+      {
+        "from": "gpt",
+        "value": "601583"
+      }
+    ]
+  },
+  {
+    "question_id": "7208",
+    "image": "DocVQA/spdocvqa_images/zfcf0004_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Response Code mentioned?"
+      },
+      {
+        "from": "gpt",
+        "value": "AT8"
+      }
+    ]
+  },
+  {
+    "question_id": "7454",
+    "image": "DocVQA/spdocvqa_images/xzyc0003_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat kind of document is this?"
+      },
+      {
+        "from": "gpt",
+        "value": "procedure note"
+      }
+    ]
+  },
+  {
+    "question_id": "7484",
+    "image": "DocVQA/spdocvqa_images/glym0020_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the name of the company ?"
+      },
+      {
+        "from": "gpt",
+        "value": "RJ reynolds tobacco company"
+      }
+    ]
+  },
+  {
+    "question_id": "7492",
+    "image": "DocVQA/spdocvqa_images/qnhn0020_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the in-Home date?"
+      },
+      {
+        "from": "gpt",
+        "value": "JAN-NOV., 1998"
+      }
+    ]
+  },
+  {
+    "question_id": "7671",
+    "image": "DocVQA/spdocvqa_images/zmhn0020_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the page no mentioned in this document?"
+      },
+      {
+        "from": "gpt",
+        "value": "35"
+      }
+    ]
+  },
+  {
+    "question_id": "7732",
+    "image": "DocVQA/spdocvqa_images/fkxn0020_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat type of document is this?"
+      },
+      {
+        "from": "gpt",
+        "value": "Program Information"
+      }
+    ]
+  },
+  {
+    "question_id": "7846",
+    "image": "DocVQA/spdocvqa_images/klxn0020_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the date on the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "12/17/99"
+      }
+    ]
+  },
+  {
+    "question_id": "7898",
+    "image": "DocVQA/spdocvqa_images/mfhb0018_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Phone?"
+      },
+      {
+        "from": "gpt",
+        "value": "910-741-0673"
+      }
+    ]
+  },
+  {
+    "question_id": "8027",
+    "image": "DocVQA/spdocvqa_images/tsxf0019_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich division is mentioned?"
+      },
+      {
+        "from": "gpt",
+        "value": "regulatory toxicology"
+      }
+    ]
+  },
+  {
+    "question_id": "8067",
+    "image": "DocVQA/spdocvqa_images/sxwn0020_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the type of promotion?"
+      },
+      {
+        "from": "gpt",
+        "value": "retail program design"
+      }
+    ]
+  },
+  {
+    "question_id": "8131",
+    "image": "DocVQA/spdocvqa_images/grxh0023_11.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the invoice date?"
+      },
+      {
+        "from": "gpt",
+        "value": "01/25/94"
+      }
+    ]
+  },
+  {
+    "question_id": "8153",
+    "image": "DocVQA/spdocvqa_images/gfnm0020_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Circulation Quantity ?"
+      },
+      {
+        "from": "gpt",
+        "value": "2,000"
+      }
+    ]
+  },
+  {
+    "question_id": "8157",
+    "image": "DocVQA/spdocvqa_images/nyjm0020_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Information Code ?"
+      },
+      {
+        "from": "gpt",
+        "value": "ok"
+      }
+    ]
+  },
+  {
+    "question_id": "8217",
+    "image": "DocVQA/spdocvqa_images/ggjf0023_8.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Code of WINSTON LIGHT BOX ?"
+      },
+      {
+        "from": "gpt",
+        "value": "852"
+      }
+    ]
+  },
+  {
+    "question_id": "8275",
+    "image": "DocVQA/spdocvqa_images/hzym0020_14.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is written in the Supplier Number Field ?"
+      },
+      {
+        "from": "gpt",
+        "value": "All stores"
+      }
+    ]
+  },
+  {
+    "question_id": "8334",
+    "image": "DocVQA/spdocvqa_images/pljm0020_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is written in the Organization Field ?"
+      },
+      {
+        "from": "gpt",
+        "value": "r. j. reynolds"
+      }
+    ]
+  },
+  {
+    "question_id": "8818",
+    "image": "DocVQA/spdocvqa_images/kkjw0023_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is  the RJR Program #?"
+      },
+      {
+        "from": "gpt",
+        "value": "700425"
+      }
+    ]
+  },
+  {
+    "question_id": "8949",
+    "image": "DocVQA/spdocvqa_images/jzmm0020_7.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much is the order qty of 507113?"
+      },
+      {
+        "from": "gpt",
+        "value": "299"
+      }
+    ]
+  },
+  {
+    "question_id": "8963",
+    "image": "DocVQA/spdocvqa_images/srjm0020_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the START TIME mentioned in the report?"
+      },
+      {
+        "from": "gpt",
+        "value": "MAY-24-99 11:30"
+      }
+    ]
+  },
+  {
+    "question_id": "9168",
+    "image": "DocVQA/spdocvqa_images/mhjw0023_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the sender of this confirmation form?"
+      },
+      {
+        "from": "gpt",
+        "value": "Sherri Maynard"
+      }
+    ]
+  },
+  {
+    "question_id": "9270",
+    "image": "DocVQA/spdocvqa_images/fmjw0023_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the RJR Brand?"
+      },
+      {
+        "from": "gpt",
+        "value": "WINSTON"
+      }
+    ]
+  },
+  {
+    "question_id": "9331",
+    "image": "DocVQA/spdocvqa_images/jflw0023_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich Brand is mentioned in this document?"
+      },
+      {
+        "from": "gpt",
+        "value": "ECLIPSE"
+      }
+    ]
+  },
+  {
+    "question_id": "9419",
+    "image": "DocVQA/spdocvqa_images/gfjw0023_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the quantity given in the  distribution?"
+      },
+      {
+        "from": "gpt",
+        "value": "302,000"
+      }
+    ]
+  },
+  {
+    "question_id": "9508",
+    "image": "DocVQA/spdocvqa_images/gmcg0023_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIncluding this page how many pages are there ?"
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "question_id": "9510",
+    "image": "DocVQA/spdocvqa_images/jpvd0003_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwho is the buyer ?"
+      },
+      {
+        "from": "gpt",
+        "value": "Print Shop"
+      }
+    ]
+  },
+  {
+    "question_id": "9596",
+    "image": "DocVQA/spdocvqa_images/gywh0023_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the ship date ?"
+      },
+      {
+        "from": "gpt",
+        "value": "5/19/97"
+      }
+    ]
+  },
+  {
+    "question_id": "9677",
+    "image": "DocVQA/spdocvqa_images/ypjw0023_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen is the expiration date?"
+      },
+      {
+        "from": "gpt",
+        "value": "12/31/97"
+      }
+    ]
+  },
+  {
+    "question_id": "9686",
+    "image": "DocVQA/spdocvqa_images/qpjw0023_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the date written in this letter?"
+      },
+      {
+        "from": "gpt",
+        "value": "01/05/97"
+      }
+    ]
+  },
+  {
+    "question_id": "9901",
+    "image": "DocVQA/spdocvqa_images/ynlw0023_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho completed the request  form?"
+      },
+      {
+        "from": "gpt",
+        "value": "Paul Knouse"
+      }
+    ]
+  },
+  {
+    "question_id": "10007",
+    "image": "DocVQA/spdocvqa_images/shdg0024_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Completion Date?"
+      },
+      {
+        "from": "gpt",
+        "value": "NOVEMBER 2, 1998"
+      }
+    ]
+  },
+  {
+    "question_id": "10043",
+    "image": "DocVQA/spdocvqa_images/mpxg0023_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIf the retailer wants racks how much should he pay?"
+      },
+      {
+        "from": "gpt",
+        "value": "100%"
+      }
+    ]
+  },
+  {
+    "question_id": "10061",
+    "image": "DocVQA/spdocvqa_images/hzxn0052_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many Guests are mentioned?"
+      },
+      {
+        "from": "gpt",
+        "value": "26"
+      }
+    ]
+  },
+  {
+    "question_id": "10250",
+    "image": "DocVQA/spdocvqa_images/klvg0023_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Contract Effective Date ?"
+      },
+      {
+        "from": "gpt",
+        "value": "07/01/1998"
+      }
+    ]
+  },
+  {
+    "question_id": "10429",
+    "image": "DocVQA/spdocvqa_images/mrgg0024_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich companys name is given in the letterhead?"
+      },
+      {
+        "from": "gpt",
+        "value": "RJ Reynolds tobacco company"
+      }
+    ]
+  },
+  {
+    "question_id": "10434",
+    "image": "DocVQA/spdocvqa_images/mrgg0024_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho wrote this letter?"
+      },
+      {
+        "from": "gpt",
+        "value": "Jack Geeting"
+      }
+    ]
+  },
+  {
+    "question_id": "10716",
+    "image": "DocVQA/spdocvqa_images/lkmw0023_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Corporation Name ?"
+      },
+      {
+        "from": "gpt",
+        "value": "RANDALLS FOOD MARKETS"
+      }
+    ]
+  },
+  {
+    "question_id": "10731",
+    "image": "DocVQA/spdocvqa_images/lkmw0023_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which city is the Randalls Food Markets Corporation ?"
+      },
+      {
+        "from": "gpt",
+        "value": "HOUSTON"
+      }
+    ]
+  },
+  {
+    "question_id": "10792",
+    "image": "DocVQA/spdocvqa_images/lhhx0023_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho has completed the Tax reimbursement request?"
+      },
+      {
+        "from": "gpt",
+        "value": "G. H. Moulton"
+      }
+    ]
+  },
+  {
+    "question_id": "10918",
+    "image": "DocVQA/spdocvqa_images/rhhx0023_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the credit date ?"
+      },
+      {
+        "from": "gpt",
+        "value": "08/10/98"
+      }
+    ]
+  },
+  {
+    "question_id": "11047",
+    "image": "DocVQA/spdocvqa_images/fjnl0052_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the P.O box number?"
+      },
+      {
+        "from": "gpt",
+        "value": "1487"
+      }
+    ]
+  },
+  {
+    "question_id": "11520",
+    "image": "DocVQA/spdocvqa_images/txvg0065_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the information code mentioned ?"
+      },
+      {
+        "from": "gpt",
+        "value": "OK"
+      }
+    ]
+  },
+  {
+    "question_id": "11892",
+    "image": "DocVQA/spdocvqa_images/rhfv0068_10.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is scheduled to September 10, 1996?"
+      },
+      {
+        "from": "gpt",
+        "value": "Trial"
+      }
+    ]
+  },
+  {
+    "question_id": "11923",
+    "image": "DocVQA/spdocvqa_images/gqyl0052_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Fax #(no) given ?"
+      },
+      {
+        "from": "gpt",
+        "value": "910-741-5607"
+      }
+    ]
+  },
+  {
+    "question_id": "12042",
+    "image": "DocVQA/spdocvqa_images/hgbf0055_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Company Name in the Document?"
+      },
+      {
+        "from": "gpt",
+        "value": "P. H. GLATFELTER COMPANY"
+      }
+    ]
+  },
+  {
+    "question_id": "12060",
+    "image": "DocVQA/spdocvqa_images/gmng0065_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the \"RESULTS\" for \"Remote Station\" \"ROTHMANS BASILDON\"?"
+      },
+      {
+        "from": "gpt",
+        "value": "Completed 7200"
+      }
+    ]
+  },
+  {
+    "question_id": "12191",
+    "image": "DocVQA/spdocvqa_images/ynxf0065_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhere is John Q. Walker is working?"
+      },
+      {
+        "from": "gpt",
+        "value": "IBM"
+      }
+    ]
+  },
+  {
+    "question_id": "12226",
+    "image": "DocVQA/spdocvqa_images/rjpl0052_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the st.time given in the tx report ?"
+      },
+      {
+        "from": "gpt",
+        "value": "02/12 11:07"
+      }
+    ]
+  },
+  {
+    "question_id": "12273",
+    "image": "DocVQA/spdocvqa_images/xswv0068_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Phone No. for Scott Fisher?"
+      },
+      {
+        "from": "gpt",
+        "value": "800-554-9406"
+      }
+    ]
+  },
+  {
+    "question_id": "12436",
+    "image": "DocVQA/spdocvqa_images/mlmg0065_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is this Fax from?"
+      },
+      {
+        "from": "gpt",
+        "value": "Tom Chepiga"
+      }
+    ]
+  },
+  {
+    "question_id": "12698",
+    "image": "DocVQA/spdocvqa_images/llln0052_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Duration?"
+      },
+      {
+        "from": "gpt",
+        "value": "01'42"
+      }
+    ]
+  },
+  {
+    "question_id": "12968",
+    "image": "DocVQA/spdocvqa_images/frdg0065_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is Vapor Pressure?"
+      },
+      {
+        "from": "gpt",
+        "value": "1.964"
+      }
+    ]
+  },
+  {
+    "question_id": "13009",
+    "image": "DocVQA/spdocvqa_images/fllw0055_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the manufacturer?"
+      },
+      {
+        "from": "gpt",
+        "value": "MAXFORCE INSECT CONTROL SYSTEMS"
+      }
+    ]
+  },
+  {
+    "question_id": "13125",
+    "image": "DocVQA/spdocvqa_images/hxbm0052_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Procedure Note No?"
+      },
+      {
+        "from": "gpt",
+        "value": "00-46"
+      }
+    ]
+  },
+  {
+    "question_id": "13256",
+    "image": "DocVQA/spdocvqa_images/xhcg0072_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the draft date?"
+      },
+      {
+        "from": "gpt",
+        "value": "2/27/85"
+      }
+    ]
+  },
+  {
+    "question_id": "13338",
+    "image": "DocVQA/spdocvqa_images/mpkw0072_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is written in the Purchasing Field ?"
+      },
+      {
+        "from": "gpt",
+        "value": "GF, JH"
+      }
+    ]
+  },
+  {
+    "question_id": "13425",
+    "image": "DocVQA/spdocvqa_images/lmmh0077_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the Supplier ?"
+      },
+      {
+        "from": "gpt",
+        "value": "MARC"
+      }
+    ]
+  },
+  {
+    "question_id": "13612",
+    "image": "DocVQA/spdocvqa_images/gsgj0223_6.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the holding date 11 in dalmia housing finance ltd?"
+      },
+      {
+        "from": "gpt",
+        "value": "31-mar-09"
+      }
+    ]
+  },
+  {
+    "question_id": "13791",
+    "image": "DocVQA/spdocvqa_images/fsgj0223_61.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the name of the company?"
+      },
+      {
+        "from": "gpt",
+        "value": "gtc industries limited"
+      }
+    ]
+  },
+  {
+    "question_id": "13831",
+    "image": "DocVQA/spdocvqa_images/hmvj0223_7.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhich report is mentioned in the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "Auditors report"
+      }
+    ]
+  },
+  {
+    "question_id": "13918",
+    "image": "DocVQA/spdocvqa_images/jtgj0223_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much is the return% of RONW?"
+      },
+      {
+        "from": "gpt",
+        "value": "15.41"
+      }
+    ]
+  },
+  {
+    "question_id": "14088",
+    "image": "DocVQA/spdocvqa_images/fsgj0223_83.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the amount of basic and diluted earnings per equity share in the current year ?"
+      },
+      {
+        "from": "gpt",
+        "value": "4.65"
+      }
+    ]
+  },
+  {
+    "question_id": "14121",
+    "image": "DocVQA/spdocvqa_images/gnvj0223_13.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Maximum Amount Due for M/s Meenakshi Stores on 31.03.2000?"
+      },
+      {
+        "from": "gpt",
+        "value": "153097"
+      }
+    ]
+  },
+  {
+    "question_id": "14170",
+    "image": "DocVQA/spdocvqa_images/mnbx0223_11.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the No. of Directors present for date 26th May, 2006?"
+      },
+      {
+        "from": "gpt",
+        "value": "11"
+      }
+    ]
+  },
+  {
+    "question_id": "14254",
+    "image": "DocVQA/spdocvqa_images/nnbx0223_22.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho has the maximum percentage of the shares as on 31st March, 2008?"
+      },
+      {
+        "from": "gpt",
+        "value": "Tobacco Manufacturers (India) Limited"
+      }
+    ]
+  },
+  {
+    "question_id": "14255",
+    "image": "DocVQA/spdocvqa_images/msgj0223_85.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the Managing Director?"
+      },
+      {
+        "from": "gpt",
+        "value": "Mr. J. P. Khetan"
+      }
+    ]
+  },
+  {
+    "question_id": "14326",
+    "image": "DocVQA/spdocvqa_images/nnbx0223_155.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Total for Purchase of Goods/Services for 2007?"
+      },
+      {
+        "from": "gpt",
+        "value": "170.19"
+      }
+    ]
+  },
+  {
+    "question_id": "14396",
+    "image": "DocVQA/spdocvqa_images/pmvj0223_20.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the Quantity (in ltrs)for Diesel in the Current Year (09-10)?"
+      },
+      {
+        "from": "gpt",
+        "value": "28782"
+      }
+    ]
+  },
+  {
+    "question_id": "14469",
+    "image": "DocVQA/spdocvqa_images/mybx0223_34.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the name of the company?"
+      },
+      {
+        "from": "gpt",
+        "value": "GODFREY PHILLIPS INDIA LIMITED"
+      }
+    ]
+  },
+  {
+    "question_id": "14728",
+    "image": "DocVQA/spdocvqa_images/mybx0223_25.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwho is the president & managing director  of the company for a period of three years  ?"
+      },
+      {
+        "from": "gpt",
+        "value": "Mr. K.K. Modi"
+      }
+    ]
+  },
+  {
+    "question_id": "14819",
+    "image": "DocVQA/spdocvqa_images/mnbx0223_21.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the No. of Shares held by Life Insurance Corporation of India as on 31st March, 2007?"
+      },
+      {
+        "from": "gpt",
+        "value": "47,79,57,681"
+      }
+    ]
+  },
+  {
+    "question_id": "15431",
+    "image": "DocVQA/spdocvqa_images/hnvw0217_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich report is this"
+      },
+      {
+        "from": "gpt",
+        "value": "PROGRESS REPORT 6"
+      }
+    ]
+  },
+  {
+    "question_id": "15903",
+    "image": "DocVQA/spdocvqa_images/slpn0081_35.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the weight in Lbs. of core sample?"
+      },
+      {
+        "from": "gpt",
+        "value": "42"
+      }
+    ]
+  },
+  {
+    "question_id": "16107",
+    "image": "DocVQA/spdocvqa_images/qxvw0217_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Assignment Number?"
+      },
+      {
+        "from": "gpt",
+        "value": "03976"
+      }
+    ]
+  },
+  {
+    "question_id": "16148",
+    "image": "DocVQA/spdocvqa_images/nqnn0081_8.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the aggregate share of Plan III brand styles?"
+      },
+      {
+        "from": "gpt",
+        "value": "6.5%"
+      }
+    ]
+  },
+  {
+    "question_id": "16234",
+    "image": "DocVQA/spdocvqa_images/nflm0081_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen is the letter dated?"
+      },
+      {
+        "from": "gpt",
+        "value": "February 11, 1992"
+      }
+    ]
+  },
+  {
+    "question_id": "16302",
+    "image": "DocVQA/spdocvqa_images/nqnn0081_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Page Number for Subject \"Permanent Counter Displays\"?"
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "question_id": "16705",
+    "image": "DocVQA/spdocvqa_images/phcw0217_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Sender Fax Number ?"
+      },
+      {
+        "from": "gpt",
+        "value": "609-497-2304"
+      }
+    ]
+  },
+  {
+    "question_id": "16773",
+    "image": "DocVQA/spdocvqa_images/fsdw0217_15.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the date mentioned in the fax cover sheet?"
+      },
+      {
+        "from": "gpt",
+        "value": "January 11, 2005"
+      }
+    ]
+  },
+  {
+    "question_id": "17508",
+    "image": "DocVQA/spdocvqa_images/flkk0079_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Media?"
+      },
+      {
+        "from": "gpt",
+        "value": "Page 3"
+      }
+    ]
+  },
+  {
+    "question_id": "17707",
+    "image": "DocVQA/spdocvqa_images/zgbh0078_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhere is the program going to be held?"
+      },
+      {
+        "from": "gpt",
+        "value": "Seminar Room A"
+      }
+    ]
+  },
+  {
+    "question_id": "18527",
+    "image": "DocVQA/spdocvqa_images/jnvh0078_6.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Buyer Number ?"
+      },
+      {
+        "from": "gpt",
+        "value": "034"
+      }
+    ]
+  },
+  {
+    "question_id": "18570",
+    "image": "DocVQA/spdocvqa_images/fldw0081_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the sender of this Confirmation document?"
+      },
+      {
+        "from": "gpt",
+        "value": "Sherri Maynard, TBM"
+      }
+    ]
+  },
+  {
+    "question_id": "18710",
+    "image": "DocVQA/spdocvqa_images/ppmv0079_14.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat type of this Form?"
+      },
+      {
+        "from": "gpt",
+        "value": "Voucher Request Form"
+      }
+    ]
+  },
+  {
+    "question_id": "18793",
+    "image": "DocVQA/spdocvqa_images/ksyf0079_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is accountable individual?"
+      },
+      {
+        "from": "gpt",
+        "value": "J. S. Mitchell"
+      }
+    ]
+  },
+  {
+    "question_id": "19073",
+    "image": "DocVQA/spdocvqa_images/jfgv0079_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the material affected given in the document ?"
+      },
+      {
+        "from": "gpt",
+        "value": "loaded substrate"
+      }
+    ]
+  },
+  {
+    "question_id": "19408",
+    "image": "DocVQA/spdocvqa_images/lghx0227_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the amount of check mentioned in this document"
+      },
+      {
+        "from": "gpt",
+        "value": "$2,500.00"
+      }
+    ]
+  },
+  {
+    "question_id": "19477",
+    "image": "DocVQA/spdocvqa_images/frhx0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the amount of unexpected balance carried forward for the receipts in the year 1967/68 ?"
+      },
+      {
+        "from": "gpt",
+        "value": "$648.33"
+      }
+    ]
+  },
+  {
+    "question_id": "19517",
+    "image": "DocVQA/spdocvqa_images/xnlm0227_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the date mentioned in the given page ?"
+      },
+      {
+        "from": "gpt",
+        "value": "MONDAY APRIL 21, 1980"
+      }
+    ]
+  },
+  {
+    "question_id": "19519",
+    "image": "DocVQA/spdocvqa_images/xnlm0227_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the room given for guest registration and hospitality ?"
+      },
+      {
+        "from": "gpt",
+        "value": "Garden Room"
+      }
+    ]
+  },
+  {
+    "question_id": "19615",
+    "image": "DocVQA/spdocvqa_images/qlhx0227_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the Editor?"
+      },
+      {
+        "from": "gpt",
+        "value": "claire e. lyon"
+      }
+    ]
+  },
+  {
+    "question_id": "19805",
+    "image": "DocVQA/spdocvqa_images/hswm0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the name of the university mentioned ?"
+      },
+      {
+        "from": "gpt",
+        "value": "Vanderbilt University"
+      }
+    ]
+  },
+  {
+    "question_id": "19909",
+    "image": "DocVQA/spdocvqa_images/lzcj0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat % had anckylostoma?"
+      },
+      {
+        "from": "gpt",
+        "value": "12%"
+      }
+    ]
+  },
+  {
+    "question_id": "20097",
+    "image": "DocVQA/spdocvqa_images/lnkm0227_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the chairperson for the education programs?"
+      },
+      {
+        "from": "gpt",
+        "value": "WALTER LAWRENCE"
+      }
+    ]
+  },
+  {
+    "question_id": "20266",
+    "image": "DocVQA/spdocvqa_images/grhx0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the unexpended balance on 12/31/68 as shown in the report ?"
+      },
+      {
+        "from": "gpt",
+        "value": "$ 854.28"
+      }
+    ]
+  },
+  {
+    "question_id": "20646",
+    "image": "DocVQA/spdocvqa_images/skvj0223_10.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Balance Sheet Date ?"
+      },
+      {
+        "from": "gpt",
+        "value": "31-03-2003"
+      }
+    ]
+  },
+  {
+    "question_id": "20666",
+    "image": "DocVQA/spdocvqa_images/rnbx0223_117.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much Cash on hand in 2012 ?"
+      },
+      {
+        "from": "gpt",
+        "value": "2.62"
+      }
+    ]
+  },
+  {
+    "question_id": "20691",
+    "image": "DocVQA/spdocvqa_images/yhpm0081_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the name of the company mentioned ?"
+      },
+      {
+        "from": "gpt",
+        "value": "R.J. Reynolds Tobacco USA"
+      }
+    ]
+  },
+  {
+    "question_id": "20818",
+    "image": "DocVQA/spdocvqa_images/rnbx0223_93.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the designation of P. V. Dhobale?"
+      },
+      {
+        "from": "gpt",
+        "value": "Executive Director"
+      }
+    ]
+  },
+  {
+    "question_id": "20829",
+    "image": "DocVQA/spdocvqa_images/qqnn0081_192.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nin which page other exhibits is mentioned ?"
+      },
+      {
+        "from": "gpt",
+        "value": "166-170"
+      }
+    ]
+  },
+  {
+    "question_id": "20848",
+    "image": "DocVQA/spdocvqa_images/rnbx0223_5.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is journal's name printed on top of page?"
+      },
+      {
+        "from": "gpt",
+        "value": "itc limited - report and accounts 2012"
+      }
+    ]
+  },
+  {
+    "question_id": "20967",
+    "image": "DocVQA/spdocvqa_images/ftnp0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the name of his wife ?"
+      },
+      {
+        "from": "gpt",
+        "value": "Dora Lee Belding Kizer"
+      }
+    ]
+  },
+  {
+    "question_id": "21224",
+    "image": "DocVQA/spdocvqa_images/rfhv0228_17.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is balance on February 28, 1981?"
+      },
+      {
+        "from": "gpt",
+        "value": "$1,921.57"
+      }
+    ]
+  },
+  {
+    "question_id": "21238",
+    "image": "DocVQA/spdocvqa_images/xgcc0228_7.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the page number mentioned ?"
+      },
+      {
+        "from": "gpt",
+        "value": "6"
+      }
+    ]
+  },
+  {
+    "question_id": "21252",
+    "image": "DocVQA/spdocvqa_images/ktdw0228_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Title of the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "CURRICULUM VITAE"
+      }
+    ]
+  },
+  {
+    "question_id": "21389",
+    "image": "DocVQA/spdocvqa_images/hnnp0227_19.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the zip code of address ?"
+      },
+      {
+        "from": "gpt",
+        "value": "55901"
+      }
+    ]
+  },
+  {
+    "question_id": "21390",
+    "image": "DocVQA/spdocvqa_images/fpnp0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen was he licenced to practice in Virginia?"
+      },
+      {
+        "from": "gpt",
+        "value": "1925"
+      }
+    ]
+  },
+  {
+    "question_id": "21438",
+    "image": "DocVQA/spdocvqa_images/xygx0227_10.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Average selected for Group I?"
+      },
+      {
+        "from": "gpt",
+        "value": "100"
+      }
+    ]
+  },
+  {
+    "question_id": "21458",
+    "image": "DocVQA/spdocvqa_images/rghv0228_12.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwho is the FDLI chairman Ex - Officio"
+      },
+      {
+        "from": "gpt",
+        "value": "P.S. Parish"
+      }
+    ]
+  },
+  {
+    "question_id": "21523",
+    "image": "DocVQA/spdocvqa_images/qnxw0228_14.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Amount for Brewer Members?"
+      },
+      {
+        "from": "gpt",
+        "value": "$789,101"
+      }
+    ]
+  },
+  {
+    "question_id": "21539",
+    "image": "DocVQA/spdocvqa_images/qnxw0228_14.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat are the Total EXPENSES?"
+      },
+      {
+        "from": "gpt",
+        "value": "552,093"
+      }
+    ]
+  },
+  {
+    "question_id": "21540",
+    "image": "DocVQA/spdocvqa_images/hnnp0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the exact title ?"
+      },
+      {
+        "from": "gpt",
+        "value": "Doctoral Student"
+      }
+    ]
+  },
+  {
+    "question_id": "21661",
+    "image": "DocVQA/spdocvqa_images/hnnp0227_23.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nApplications must be received by?"
+      },
+      {
+        "from": "gpt",
+        "value": "May 17"
+      }
+    ]
+  },
+  {
+    "question_id": "21737",
+    "image": "DocVQA/spdocvqa_images/xrcy0227_95.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the amount given for retirement as mentioned in the given page ?"
+      },
+      {
+        "from": "gpt",
+        "value": "871.67"
+      }
+    ]
+  },
+  {
+    "question_id": "21797",
+    "image": "DocVQA/spdocvqa_images/hnnp0227_84.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\non which date application was received ?"
+      },
+      {
+        "from": "gpt",
+        "value": "Apr 29, 1976"
+      }
+    ]
+  },
+  {
+    "question_id": "21893",
+    "image": "DocVQA/spdocvqa_images/xrcy0227_7.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the description of work given in the page ?"
+      },
+      {
+        "from": "gpt",
+        "value": "xerox"
+      }
+    ]
+  },
+  {
+    "question_id": "21910",
+    "image": "DocVQA/spdocvqa_images/hnnp0227_17.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the home phone number mentioned in the given application ?"
+      },
+      {
+        "from": "gpt",
+        "value": "929-7086"
+      }
+    ]
+  },
+  {
+    "question_id": "21950",
+    "image": "DocVQA/spdocvqa_images/xrcy0227_9.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the No. of pages?"
+      },
+      {
+        "from": "gpt",
+        "value": "5"
+      }
+    ]
+  },
+  {
+    "question_id": "22062",
+    "image": "DocVQA/spdocvqa_images/fsxw0228_5.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the amount requested for first year?"
+      },
+      {
+        "from": "gpt",
+        "value": "$ 58,555"
+      }
+    ]
+  },
+  {
+    "question_id": "22286",
+    "image": "DocVQA/spdocvqa_images/nngv0228_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nOn which date can Joseph attend the meeting?"
+      },
+      {
+        "from": "gpt",
+        "value": "August 15"
+      }
+    ]
+  },
+  {
+    "question_id": "22346",
+    "image": "DocVQA/spdocvqa_images/zqcj0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the Executive Director of THE MEDICAL SOCIETY OF THE DISTRICT OF COLUMBIA?"
+      },
+      {
+        "from": "gpt",
+        "value": "F. P. Ferraraccio"
+      }
+    ]
+  },
+  {
+    "question_id": "22390",
+    "image": "DocVQA/spdocvqa_images/xrcy0227_32.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich month Expenses is showing ?"
+      },
+      {
+        "from": "gpt",
+        "value": "February Expenses"
+      }
+    ]
+  },
+  {
+    "question_id": "22421",
+    "image": "DocVQA/spdocvqa_images/hnnp0227_13.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Date of Birth of ROBIN ?"
+      },
+      {
+        "from": "gpt",
+        "value": "07-09-48"
+      }
+    ]
+  },
+  {
+    "question_id": "22506",
+    "image": "DocVQA/spdocvqa_images/ssyp0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Departure date mentioned in the  passport application?"
+      },
+      {
+        "from": "gpt",
+        "value": "6/15/78"
+      }
+    ]
+  },
+  {
+    "question_id": "22514",
+    "image": "DocVQA/spdocvqa_images/hnnp0227_36.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is written in the Exact Title Field ?"
+      },
+      {
+        "from": "gpt",
+        "value": "Graduate Student"
+      }
+    ]
+  },
+  {
+    "question_id": "22754",
+    "image": "DocVQA/spdocvqa_images/pyxw0228_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the foundation name mentioned in the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "Alcoholic Beverage Medical Research Foundation"
+      }
+    ]
+  },
+  {
+    "question_id": "22777",
+    "image": "DocVQA/spdocvqa_images/njnp0227_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many pieces of Original Designer Print from Metropolitan Opera Production  were available?"
+      },
+      {
+        "from": "gpt",
+        "value": "500"
+      }
+    ]
+  },
+  {
+    "question_id": "22862",
+    "image": "DocVQA/spdocvqa_images/hnnp0227_32.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Exact Title of Zoraida Morales?"
+      },
+      {
+        "from": "gpt",
+        "value": "ASSISTANT PROFESSOR"
+      }
+    ]
+  },
+  {
+    "question_id": "22898",
+    "image": "DocVQA/spdocvqa_images/smvb0228_9.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the document about?"
+      },
+      {
+        "from": "gpt",
+        "value": "Budget Breakdown"
+      }
+    ]
+  },
+  {
+    "question_id": "22947",
+    "image": "DocVQA/spdocvqa_images/gpgw0228_8.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Fund balance in the beginning for the three months ended September 30, 1982?"
+      },
+      {
+        "from": "gpt",
+        "value": "8,773"
+      }
+    ]
+  },
+  {
+    "question_id": "22978",
+    "image": "DocVQA/spdocvqa_images/hnnp0227_76.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the zipcode mentioned in the home address?"
+      },
+      {
+        "from": "gpt",
+        "value": "55427"
+      }
+    ]
+  },
+  {
+    "question_id": "23057",
+    "image": "DocVQA/spdocvqa_images/fnnp0227_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the home phone number ?"
+      },
+      {
+        "from": "gpt",
+        "value": "305-442-0949"
+      }
+    ]
+  },
+  {
+    "question_id": "23286",
+    "image": "DocVQA/spdocvqa_images/tjgv0228_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the date on the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "October 23, 1980"
+      }
+    ]
+  },
+  {
+    "question_id": "23328",
+    "image": "DocVQA/spdocvqa_images/xrcy0227_37.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the \"Total Charge\" for up to 6 hours?"
+      },
+      {
+        "from": "gpt",
+        "value": "1.00"
+      }
+    ]
+  },
+  {
+    "question_id": "23354",
+    "image": "DocVQA/spdocvqa_images/njnp0227_6.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the cost of \"The Prague Decanter\"?"
+      },
+      {
+        "from": "gpt",
+        "value": "$135"
+      }
+    ]
+  },
+  {
+    "question_id": "23406",
+    "image": "DocVQA/spdocvqa_images/hnnp0227_44.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the date of Birth"
+      },
+      {
+        "from": "gpt",
+        "value": "11/13/47"
+      }
+    ]
+  },
+  {
+    "question_id": "23453",
+    "image": "DocVQA/spdocvqa_images/hnnp0227_40.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the First Name?"
+      },
+      {
+        "from": "gpt",
+        "value": "TIMIEBI"
+      }
+    ]
+  },
+  {
+    "question_id": "23483",
+    "image": "DocVQA/spdocvqa_images/xrcy0227_58.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Credit Acct?"
+      },
+      {
+        "from": "gpt",
+        "value": "2-18029-402"
+      }
+    ]
+  },
+  {
+    "question_id": "23551",
+    "image": "DocVQA/spdocvqa_images/hnnp0227_6.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Date of Birth?"
+      },
+      {
+        "from": "gpt",
+        "value": "july 11, 1947"
+      }
+    ]
+  },
+  {
+    "question_id": "23679",
+    "image": "DocVQA/spdocvqa_images/xgcc0228_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is a Big customer of Campbell Soup?"
+      },
+      {
+        "from": "gpt",
+        "value": "Mr. Charles Ragland"
+      }
+    ]
+  },
+  {
+    "question_id": "23997",
+    "image": "DocVQA/spdocvqa_images/thbk0226_5.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is encountered at unexpectedly high levels by many parts of population?"
+      },
+      {
+        "from": "gpt",
+        "value": "Cyclamate"
+      }
+    ]
+  },
+  {
+    "question_id": "24072",
+    "image": "DocVQA/spdocvqa_images/ffgk0226_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nto whom this letter was written ?"
+      },
+      {
+        "from": "gpt",
+        "value": "Dr. Milligan"
+      }
+    ]
+  },
+  {
+    "question_id": "24105",
+    "image": "DocVQA/spdocvqa_images/mqfk0226_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many dollars were used in Champaign III. to Cambridge, Mass.?"
+      },
+      {
+        "from": "gpt",
+        "value": "$2.25"
+      }
+    ]
+  },
+  {
+    "question_id": "24179",
+    "image": "DocVQA/spdocvqa_images/mpfk0226_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich foundation is mentioned at the top of the page?"
+      },
+      {
+        "from": "gpt",
+        "value": "THE ROBERT A. WELCH FOUNDATION"
+      }
+    ]
+  },
+  {
+    "question_id": "24306",
+    "image": "DocVQA/spdocvqa_images/rybl0226_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen is the Date of Filing?"
+      },
+      {
+        "from": "gpt",
+        "value": "02.08.91"
+      }
+    ]
+  },
+  {
+    "question_id": "24474",
+    "image": "DocVQA/spdocvqa_images/ntnk0226_7.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich city DERSE, PHILIP H. belongs to?"
+      },
+      {
+        "from": "gpt",
+        "value": "Madison, Wisconsin"
+      }
+    ]
+  },
+  {
+    "question_id": "24737",
+    "image": "DocVQA/spdocvqa_images/ngyk0226_8.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much is the total monthly cost of Mouse?"
+      },
+      {
+        "from": "gpt",
+        "value": "1629"
+      }
+    ]
+  },
+  {
+    "question_id": "24806",
+    "image": "DocVQA/spdocvqa_images/phyk0226_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Date Referred as per the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "9-6-78"
+      }
+    ]
+  },
+  {
+    "question_id": "25057",
+    "image": "DocVQA/spdocvqa_images/xhbl0226_6.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the amount of total direct costs mentioned in the given budget ?"
+      },
+      {
+        "from": "gpt",
+        "value": "5,091"
+      }
+    ]
+  },
+  {
+    "question_id": "25479",
+    "image": "DocVQA/spdocvqa_images/nymf0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich type of milk is preferable ?"
+      },
+      {
+        "from": "gpt",
+        "value": "SKIM MILK OR LOW FAT MILK"
+      }
+    ]
+  },
+  {
+    "question_id": "25638",
+    "image": "DocVQA/spdocvqa_images/phgg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen is the afternoon sessions held?"
+      },
+      {
+        "from": "gpt",
+        "value": "2 pm - 5 pm."
+      }
+    ]
+  },
+  {
+    "question_id": "25897",
+    "image": "DocVQA/spdocvqa_images/mldg0227_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwho is the rapporteur of group 1?"
+      },
+      {
+        "from": "gpt",
+        "value": "kenton harris"
+      }
+    ]
+  },
+  {
+    "question_id": "25965",
+    "image": "DocVQA/spdocvqa_images/jjwg0227_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Budget for Isotopocally Labelled Amino Acids?"
+      },
+      {
+        "from": "gpt",
+        "value": "5,500."
+      }
+    ]
+  },
+  {
+    "question_id": "26150",
+    "image": "DocVQA/spdocvqa_images/znlg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat type of documentation is this?"
+      },
+      {
+        "from": "gpt",
+        "value": "Supplemental Agreement"
+      }
+    ]
+  },
+  {
+    "question_id": "26296",
+    "image": "DocVQA/spdocvqa_images/qtnf0227_30.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the total for 1974 - 1975 for Equipment?"
+      },
+      {
+        "from": "gpt",
+        "value": "2,860"
+      }
+    ]
+  },
+  {
+    "question_id": "26363",
+    "image": "DocVQA/spdocvqa_images/nghd0227_5.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the amount of foreign travel during the 1st period mentioned in the given page ?"
+      },
+      {
+        "from": "gpt",
+        "value": "500"
+      }
+    ]
+  },
+  {
+    "question_id": "26402",
+    "image": "DocVQA/spdocvqa_images/jldg0227_17.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the amount of budget given in phase 3 in first year  ?"
+      },
+      {
+        "from": "gpt",
+        "value": "9,000"
+      }
+    ]
+  },
+  {
+    "question_id": "26415",
+    "image": "DocVQA/spdocvqa_images/qtnf0227_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the name of the association mentioned in the given application ?"
+      },
+      {
+        "from": "gpt",
+        "value": "American heart association, inc"
+      }
+    ]
+  },
+  {
+    "question_id": "26457",
+    "image": "DocVQA/spdocvqa_images/kkwd0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the amount of equipment and renovation mentioned in the given budget ?"
+      },
+      {
+        "from": "gpt",
+        "value": "180,000"
+      }
+    ]
+  },
+  {
+    "question_id": "26644",
+    "image": "DocVQA/spdocvqa_images/lqxd0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the date of deadline mentioned in the given letter?"
+      },
+      {
+        "from": "gpt",
+        "value": "June 15, 1976"
+      }
+    ]
+  },
+  {
+    "question_id": "26779",
+    "image": "DocVQA/spdocvqa_images/ljhg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nTo whom is the letter addressed?"
+      },
+      {
+        "from": "gpt",
+        "value": "Dr. Shank"
+      }
+    ]
+  },
+  {
+    "question_id": "26803",
+    "image": "DocVQA/spdocvqa_images/hjhg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho has signed the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "Josef Brozek"
+      }
+    ]
+  },
+  {
+    "question_id": "26921",
+    "image": "DocVQA/spdocvqa_images/nzwg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho wrote this letter?"
+      },
+      {
+        "from": "gpt",
+        "value": "Malcolm H. Merrill, M.D."
+      }
+    ]
+  },
+  {
+    "question_id": "26936",
+    "image": "DocVQA/spdocvqa_images/mlbd0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen is the document dated?"
+      },
+      {
+        "from": "gpt",
+        "value": "May 5, 1969"
+      }
+    ]
+  },
+  {
+    "question_id": "27111",
+    "image": "DocVQA/spdocvqa_images/ngxh0227_48.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the National Foundation State Representative-Eastern Missouri?"
+      },
+      {
+        "from": "gpt",
+        "value": "John F. Heifner"
+      }
+    ]
+  },
+  {
+    "question_id": "27244",
+    "image": "DocVQA/spdocvqa_images/glkp0227_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Company Name ?"
+      },
+      {
+        "from": "gpt",
+        "value": "Heights Travel Service Inc."
+      }
+    ]
+  },
+  {
+    "question_id": "27548",
+    "image": "DocVQA/spdocvqa_images/rkdv0228_24.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nhow much is the total amount ?"
+      },
+      {
+        "from": "gpt",
+        "value": "135.27"
+      }
+    ]
+  },
+  {
+    "question_id": "27799",
+    "image": "DocVQA/spdocvqa_images/rkdv0228_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Address?"
+      },
+      {
+        "from": "gpt",
+        "value": "99 park ave ny"
+      }
+    ]
+  },
+  {
+    "question_id": "27892",
+    "image": "DocVQA/spdocvqa_images/tykp0227_19.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Tax?"
+      },
+      {
+        "from": "gpt",
+        "value": "21.35"
+      }
+    ]
+  },
+  {
+    "question_id": "27902",
+    "image": "DocVQA/spdocvqa_images/qqdb0228_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is presenting Introduction and opening remarks?"
+      },
+      {
+        "from": "gpt",
+        "value": "Dr. Nelson"
+      }
+    ]
+  },
+  {
+    "question_id": "27914",
+    "image": "DocVQA/spdocvqa_images/llbc0228_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Number?"
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "question_id": "28336",
+    "image": "DocVQA/spdocvqa_images/zznp0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen is the Biomedical Division Review Board Meeting held?"
+      },
+      {
+        "from": "gpt",
+        "value": "March 29. 1979"
+      }
+    ]
+  },
+  {
+    "question_id": "28354",
+    "image": "DocVQA/spdocvqa_images/zznp0227_109.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Gross Income as on October 31, 1973?"
+      },
+      {
+        "from": "gpt",
+        "value": "1,362,441.46"
+      }
+    ]
+  },
+  {
+    "question_id": "28359",
+    "image": "DocVQA/spdocvqa_images/zznp0227_109.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Gross Income as on October 31, 1972?"
+      },
+      {
+        "from": "gpt",
+        "value": "$ 18,739,816.52"
+      }
+    ]
+  },
+  {
+    "question_id": "28363",
+    "image": "DocVQA/spdocvqa_images/ljjd0228_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat report is given here?"
+      },
+      {
+        "from": "gpt",
+        "value": "Report of the Secretary of Agriculture 1965"
+      }
+    ]
+  },
+  {
+    "question_id": "28447",
+    "image": "DocVQA/spdocvqa_images/fjcd0227_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the Chief of Rsearch Grants Review Branch, DRG?"
+      },
+      {
+        "from": "gpt",
+        "value": "DR. S. STEPHEN SCHIAFFINO"
+      }
+    ]
+  },
+  {
+    "question_id": "28539",
+    "image": "DocVQA/spdocvqa_images/tqjp0227_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the ticket number?"
+      },
+      {
+        "from": "gpt",
+        "value": "5104858"
+      }
+    ]
+  },
+  {
+    "question_id": "29070",
+    "image": "DocVQA/spdocvqa_images/hllg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the document title?"
+      },
+      {
+        "from": "gpt",
+        "value": "Public Voucher for Purchases and Services Other than Personal"
+      }
+    ]
+  },
+  {
+    "question_id": "29405",
+    "image": "DocVQA/spdocvqa_images/zykp0227_5.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho issued the passenger ticket and baggage check?"
+      },
+      {
+        "from": "gpt",
+        "value": "American Airlines"
+      }
+    ]
+  },
+  {
+    "question_id": "29434",
+    "image": "DocVQA/spdocvqa_images/qghv0228_5.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is presiding the event?"
+      },
+      {
+        "from": "gpt",
+        "value": "GARY L. YINGLING, ESQ."
+      }
+    ]
+  },
+  {
+    "question_id": "29626",
+    "image": "DocVQA/spdocvqa_images/fqyf0227_16.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat type of instruction is given to school age children in this program?"
+      },
+      {
+        "from": "gpt",
+        "value": "anti-smoking, weight control and exercise"
+      }
+    ]
+  },
+  {
+    "question_id": "29661",
+    "image": "DocVQA/spdocvqa_images/pldv0228_11.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the account no.?"
+      },
+      {
+        "from": "gpt",
+        "value": "d-179"
+      }
+    ]
+  },
+  {
+    "question_id": "29671",
+    "image": "DocVQA/spdocvqa_images/prfv0228_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwho is the Guest Speaker?"
+      },
+      {
+        "from": "gpt",
+        "value": "William J. Darby, M.D., Ph.D."
+      }
+    ]
+  },
+  {
+    "question_id": "29781",
+    "image": "DocVQA/spdocvqa_images/pldv0228_12.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the waiter no.?"
+      },
+      {
+        "from": "gpt",
+        "value": "11"
+      }
+    ]
+  },
+  {
+    "question_id": "30020",
+    "image": "DocVQA/spdocvqa_images/ljgf0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen is the diet conference held?"
+      },
+      {
+        "from": "gpt",
+        "value": "June 27-29"
+      }
+    ]
+  },
+  {
+    "question_id": "30243",
+    "image": "DocVQA/spdocvqa_images/mfxh0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the fare for RR/BUS/TAXI/LIMOUSINE?"
+      },
+      {
+        "from": "gpt",
+        "value": "11.00"
+      }
+    ]
+  },
+  {
+    "question_id": "30255",
+    "image": "DocVQA/spdocvqa_images/pjvg0227_14.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the recipe for?"
+      },
+      {
+        "from": "gpt",
+        "value": "cornflake cookies"
+      }
+    ]
+  },
+  {
+    "question_id": "30319",
+    "image": "DocVQA/spdocvqa_images/mmfw0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nTo the order of whom is the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "Robert E. Shank, M.D."
+      }
+    ]
+  },
+  {
+    "question_id": "30355",
+    "image": "DocVQA/spdocvqa_images/mqlg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nThe voucher is prepared at?"
+      },
+      {
+        "from": "gpt",
+        "value": "Washington University"
+      }
+    ]
+  },
+  {
+    "question_id": "30450",
+    "image": "DocVQA/spdocvqa_images/skfd0227_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Page number ?"
+      },
+      {
+        "from": "gpt",
+        "value": "Page 3"
+      }
+    ]
+  },
+  {
+    "question_id": "30771",
+    "image": "DocVQA/spdocvqa_images/yrwg0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the date mentioned in the top of the document ?"
+      },
+      {
+        "from": "gpt",
+        "value": "8/28/50"
+      }
+    ]
+  },
+  {
+    "question_id": "30850",
+    "image": "DocVQA/spdocvqa_images/ygfd0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is telephone number of the American Institute of Nutrition?"
+      },
+      {
+        "from": "gpt",
+        "value": "(301) 530-7050"
+      }
+    ]
+  },
+  {
+    "question_id": "30875",
+    "image": "DocVQA/spdocvqa_images/xsxd0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Max. Quantity of DURICEF Capsule 500MG given in the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "40"
+      }
+    ]
+  },
+  {
+    "question_id": "31055",
+    "image": "DocVQA/spdocvqa_images/ttbg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the position of Edmund G. Brown?"
+      },
+      {
+        "from": "gpt",
+        "value": "GOVERNOR"
+      }
+    ]
+  },
+  {
+    "question_id": "31096",
+    "image": "DocVQA/spdocvqa_images/yxmf0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the date on the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "January 5, 1977"
+      }
+    ]
+  },
+  {
+    "question_id": "31279",
+    "image": "DocVQA/spdocvqa_images/yspf0227_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nTo which department does Johns W. Hopkins belong to ?"
+      },
+      {
+        "from": "gpt",
+        "value": "biology"
+      }
+    ]
+  },
+  {
+    "question_id": "31337",
+    "image": "DocVQA/spdocvqa_images/xzwg0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is this from?"
+      },
+      {
+        "from": "gpt",
+        "value": "Agnes L. Fuller"
+      }
+    ]
+  },
+  {
+    "question_id": "31357",
+    "image": "DocVQA/spdocvqa_images/txpf0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the date on the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "november 3, 1975"
+      }
+    ]
+  },
+  {
+    "question_id": "31369",
+    "image": "DocVQA/spdocvqa_images/yypf0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is this letter from?"
+      },
+      {
+        "from": "gpt",
+        "value": "Samuel  B. guze, M.D."
+      }
+    ]
+  },
+  {
+    "question_id": "31436",
+    "image": "DocVQA/spdocvqa_images/xgxh0227_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen is the Morning session?"
+      },
+      {
+        "from": "gpt",
+        "value": "9:00 a.m."
+      }
+    ]
+  },
+  {
+    "question_id": "31461",
+    "image": "DocVQA/spdocvqa_images/yhhg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the amount of check?"
+      },
+      {
+        "from": "gpt",
+        "value": "$58.75"
+      }
+    ]
+  },
+  {
+    "question_id": "31602",
+    "image": "DocVQA/spdocvqa_images/zjkp0227_7.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Total?"
+      },
+      {
+        "from": "gpt",
+        "value": "462.00"
+      }
+    ]
+  },
+  {
+    "question_id": "31620",
+    "image": "DocVQA/spdocvqa_images/yfhg0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nto which country does this post card belong?"
+      },
+      {
+        "from": "gpt",
+        "value": "U.S."
+      }
+    ]
+  },
+  {
+    "question_id": "31692",
+    "image": "DocVQA/spdocvqa_images/zmkp0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the address of Crocker National Bank?"
+      },
+      {
+        "from": "gpt",
+        "value": "Palo Alto, Calif"
+      }
+    ]
+  },
+  {
+    "question_id": "31786",
+    "image": "DocVQA/spdocvqa_images/gpkw0228_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much Total Stipends and Benefits ?"
+      },
+      {
+        "from": "gpt",
+        "value": "123,528.29"
+      }
+    ]
+  },
+  {
+    "question_id": "31915",
+    "image": "DocVQA/spdocvqa_images/xnkp0227_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the Memorandum Addressed to ?"
+      },
+      {
+        "from": "gpt",
+        "value": "the nutrition foundation, Inc."
+      }
+    ]
+  },
+  {
+    "question_id": "31926",
+    "image": "DocVQA/spdocvqa_images/gmkw0228_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Phone Number ?"
+      },
+      {
+        "from": "gpt",
+        "value": "383-5520"
+      }
+    ]
+  },
+  {
+    "question_id": "32219",
+    "image": "DocVQA/spdocvqa_images/kjnw0228_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho has signed this letter?"
+      },
+      {
+        "from": "gpt",
+        "value": "William J. Darby"
+      }
+    ]
+  },
+  {
+    "question_id": "32238",
+    "image": "DocVQA/spdocvqa_images/zjkp0227_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the designation of William J. Darby, M.D., Ph.D.?"
+      },
+      {
+        "from": "gpt",
+        "value": "President"
+      }
+    ]
+  },
+  {
+    "question_id": "32272",
+    "image": "DocVQA/spdocvqa_images/plkp0227_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the total amount ?"
+      },
+      {
+        "from": "gpt",
+        "value": "99.00"
+      }
+    ]
+  },
+  {
+    "question_id": "32507",
+    "image": "DocVQA/spdocvqa_images/nxfg0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the date mentioned in this letter?"
+      },
+      {
+        "from": "gpt",
+        "value": "September 9, 1963"
+      }
+    ]
+  },
+  {
+    "question_id": "32538",
+    "image": "DocVQA/spdocvqa_images/pspf0227_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the date mentioned in this document?"
+      },
+      {
+        "from": "gpt",
+        "value": "July 1, 1972"
+      }
+    ]
+  },
+  {
+    "question_id": "32706",
+    "image": "DocVQA/spdocvqa_images/ppnc0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the citizenship of Robert E. Koehler, M.D.?"
+      },
+      {
+        "from": "gpt",
+        "value": "U.S.A."
+      }
+    ]
+  },
+  {
+    "question_id": "32768",
+    "image": "DocVQA/spdocvqa_images/qnyg0227_7.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the title of the page ?"
+      },
+      {
+        "from": "gpt",
+        "value": "committee on survey of food and nutrition research"
+      }
+    ]
+  },
+  {
+    "question_id": "32779",
+    "image": "DocVQA/spdocvqa_images/kjvh0227_13.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the number processed for Birmingham ?"
+      },
+      {
+        "from": "gpt",
+        "value": "72"
+      }
+    ]
+  },
+  {
+    "question_id": "32825",
+    "image": "DocVQA/spdocvqa_images/rqxf0227_14.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the percentage of Public Health Administration ( including nursing)?"
+      },
+      {
+        "from": "gpt",
+        "value": "5"
+      }
+    ]
+  },
+  {
+    "question_id": "33109",
+    "image": "DocVQA/spdocvqa_images/fgng0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the received date of this document?"
+      },
+      {
+        "from": "gpt",
+        "value": "3/30/61"
+      }
+    ]
+  },
+  {
+    "question_id": "33113",
+    "image": "DocVQA/spdocvqa_images/fzhg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat type of report is this?"
+      },
+      {
+        "from": "gpt",
+        "value": "REPORT OF TRAVEL EXPENSE"
+      }
+    ]
+  },
+  {
+    "question_id": "33181",
+    "image": "DocVQA/spdocvqa_images/fmmg0227_23.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the title of document?"
+      },
+      {
+        "from": "gpt",
+        "value": "distribution list"
+      }
+    ]
+  },
+  {
+    "question_id": "33601",
+    "image": "DocVQA/spdocvqa_images/mqpc0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the appointment from 12:00 - 1:00?"
+      },
+      {
+        "from": "gpt",
+        "value": "Lunch at Jewish Hospital"
+      }
+    ]
+  },
+  {
+    "question_id": "33746",
+    "image": "DocVQA/spdocvqa_images/jzng0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhen is the memorandum dated?"
+      },
+      {
+        "from": "gpt",
+        "value": "May 20, 1954"
+      }
+    ]
+  },
+  {
+    "question_id": "33913",
+    "image": "DocVQA/spdocvqa_images/nslg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the overhead cost for the current period billed in August 1965?"
+      },
+      {
+        "from": "gpt",
+        "value": "530.84"
+      }
+    ]
+  },
+  {
+    "question_id": "34241",
+    "image": "DocVQA/spdocvqa_images/mtkg0227_18.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Average of Canned Beef Liver ?"
+      },
+      {
+        "from": "gpt",
+        "value": "272"
+      }
+    ]
+  },
+  {
+    "question_id": "34291",
+    "image": "DocVQA/spdocvqa_images/kylg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the currency?"
+      },
+      {
+        "from": "gpt",
+        "value": "$"
+      }
+    ]
+  },
+  {
+    "question_id": "34360",
+    "image": "DocVQA/spdocvqa_images/stkg0227_23.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the APP activity for Ameloblasts zone ?"
+      },
+      {
+        "from": "gpt",
+        "value": "1.3 - 20.6"
+      }
+    ]
+  },
+  {
+    "question_id": "34495",
+    "image": "DocVQA/spdocvqa_images/sqnf0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat type of hospitals is represented by 'K' ?"
+      },
+      {
+        "from": "gpt",
+        "value": "Control hospital"
+      }
+    ]
+  },
+  {
+    "question_id": "34741",
+    "image": "DocVQA/spdocvqa_images/yldg0227_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the venue for meeting ?"
+      },
+      {
+        "from": "gpt",
+        "value": "Executive Lounge"
+      }
+    ]
+  },
+  {
+    "question_id": "34868",
+    "image": "DocVQA/spdocvqa_images/zpyf0227_6.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the area ?"
+      },
+      {
+        "from": "gpt",
+        "value": "STROKE"
+      }
+    ]
+  },
+  {
+    "question_id": "35116",
+    "image": "DocVQA/spdocvqa_images/xnyg0227_7.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which page number is \"Committee on Milk\"?"
+      },
+      {
+        "from": "gpt",
+        "value": "7"
+      }
+    ]
+  },
+  {
+    "question_id": "35142",
+    "image": "DocVQA/spdocvqa_images/ksyd0217_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the date mentioned in this document?"
+      },
+      {
+        "from": "gpt",
+        "value": "June 25, 2002"
+      }
+    ]
+  },
+  {
+    "question_id": "35228",
+    "image": "DocVQA/spdocvqa_images/lffw0217_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich company is mentioned in the letter head?"
+      },
+      {
+        "from": "gpt",
+        "value": "Annenberg Center For Health Sciences"
+      }
+    ]
+  },
+  {
+    "question_id": "35324",
+    "image": "DocVQA/spdocvqa_images/jnjm0223_61.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is country for study #945-475-283?"
+      },
+      {
+        "from": "gpt",
+        "value": "Australia"
+      }
+    ]
+  },
+  {
+    "question_id": "35407",
+    "image": "DocVQA/spdocvqa_images/gxyd0217_13.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the method of recruitment?"
+      },
+      {
+        "from": "gpt",
+        "value": "Pt. base"
+      }
+    ]
+  },
+  {
+    "question_id": "35742",
+    "image": "DocVQA/spdocvqa_images/npld0217_11.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Total AED TRx Volume for Non-epilepsy for 1997?"
+      },
+      {
+        "from": "gpt",
+        "value": "12,708"
+      }
+    ]
+  },
+  {
+    "question_id": "35797",
+    "image": "DocVQA/spdocvqa_images/zzml0226_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhen is the letter dated ?"
+      },
+      {
+        "from": "gpt",
+        "value": "November 26, 1945"
+      }
+    ]
+  },
+  {
+    "question_id": "35820",
+    "image": "DocVQA/spdocvqa_images/xnyl0226_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhen is the letter dated ?"
+      },
+      {
+        "from": "gpt",
+        "value": "April 26, 1950"
+      }
+    ]
+  },
+  {
+    "question_id": "35890",
+    "image": "DocVQA/spdocvqa_images/lpdl0226_37.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Total for ages 45 - 54?"
+      },
+      {
+        "from": "gpt",
+        "value": "22"
+      }
+    ]
+  },
+  {
+    "question_id": "35948",
+    "image": "DocVQA/spdocvqa_images/xpml0226_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the name of the street mentioned in the given page?"
+      },
+      {
+        "from": "gpt",
+        "value": "99 wall street"
+      }
+    ]
+  },
+  {
+    "question_id": "36036",
+    "image": "DocVQA/spdocvqa_images/gfyc0227_135.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the number at top-right corner of the page?"
+      },
+      {
+        "from": "gpt",
+        "value": "115"
+      }
+    ]
+  },
+  {
+    "question_id": "36086",
+    "image": "DocVQA/spdocvqa_images/ffng0227_9.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the our order no.?"
+      },
+      {
+        "from": "gpt",
+        "value": "B5132"
+      }
+    ]
+  },
+  {
+    "question_id": "36301",
+    "image": "DocVQA/spdocvqa_images/fklg0227_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat type of voucher is given here?"
+      },
+      {
+        "from": "gpt",
+        "value": "public voucher for purchases and services other than personal"
+      }
+    ]
+  },
+  {
+    "question_id": "36407",
+    "image": "DocVQA/spdocvqa_images/yljd0227_29.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the value in the year 1974 as mentioned in the given form ?"
+      },
+      {
+        "from": "gpt",
+        "value": "19806"
+      }
+    ]
+  },
+  {
+    "question_id": "36538",
+    "image": "DocVQA/spdocvqa_images/rrwg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the budget bureau no.?"
+      },
+      {
+        "from": "gpt",
+        "value": "50-R051"
+      }
+    ]
+  },
+  {
+    "question_id": "36576",
+    "image": "DocVQA/spdocvqa_images/fkwd0227_9.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the date at bottom- right corner of the page ?"
+      },
+      {
+        "from": "gpt",
+        "value": "March 13, 1972"
+      }
+    ]
+  },
+  {
+    "question_id": "36741",
+    "image": "DocVQA/spdocvqa_images/kzng0227_38.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the reference no. for Sage, rubbed (O)?"
+      },
+      {
+        "from": "gpt",
+        "value": "7"
+      }
+    ]
+  },
+  {
+    "question_id": "36792",
+    "image": "DocVQA/spdocvqa_images/kzng0227_16.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the amount of potassium mg./100g. of chicken, dark meat(R)?"
+      },
+      {
+        "from": "gpt",
+        "value": "250"
+      }
+    ]
+  },
+  {
+    "question_id": "36820",
+    "image": "DocVQA/spdocvqa_images/snyc0227_220.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the number examined in Johore?"
+      },
+      {
+        "from": "gpt",
+        "value": "76"
+      }
+    ]
+  },
+  {
+    "question_id": "36882",
+    "image": "DocVQA/spdocvqa_images/mxkg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the name of all occupants?"
+      },
+      {
+        "from": "gpt",
+        "value": "Dr. Robert E. Shank"
+      }
+    ]
+  },
+  {
+    "question_id": "37322",
+    "image": "DocVQA/spdocvqa_images/lplw0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the percent of Niacin for women less than 17 yrs?"
+      },
+      {
+        "from": "gpt",
+        "value": "12%"
+      }
+    ]
+  },
+  {
+    "question_id": "37328",
+    "image": "DocVQA/spdocvqa_images/tkmg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen is the date voucher prepared?"
+      },
+      {
+        "from": "gpt",
+        "value": "August 11, 1966"
+      }
+    ]
+  },
+  {
+    "question_id": "37357",
+    "image": "DocVQA/spdocvqa_images/splw0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the rate mentioned in the given page ?"
+      },
+      {
+        "from": "gpt",
+        "value": "21.00"
+      }
+    ]
+  },
+  {
+    "question_id": "37412",
+    "image": "DocVQA/spdocvqa_images/hhwg0227_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Budget requested from USA Medical R & D Command by 2 Assistants?"
+      },
+      {
+        "from": "gpt",
+        "value": "5100"
+      }
+    ]
+  },
+  {
+    "question_id": "37648",
+    "image": "DocVQA/spdocvqa_images/kxvh0227_5.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the heading of last coulmn?"
+      },
+      {
+        "from": "gpt",
+        "value": "percent in error"
+      }
+    ]
+  },
+  {
+    "question_id": "37683",
+    "image": "DocVQA/spdocvqa_images/zzng0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is this statement of general policy about?"
+      },
+      {
+        "from": "gpt",
+        "value": "The addition of Specific Nutrients to Foods"
+      }
+    ]
+  },
+  {
+    "question_id": "37711",
+    "image": "DocVQA/spdocvqa_images/fjvg0227_14.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the date submitted?"
+      },
+      {
+        "from": "gpt",
+        "value": "1/20/70"
+      }
+    ]
+  },
+  {
+    "question_id": "37924",
+    "image": "DocVQA/spdocvqa_images/sycd0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is his height?"
+      },
+      {
+        "from": "gpt",
+        "value": "5' 7\""
+      }
+    ]
+  },
+  {
+    "question_id": "38061",
+    "image": "DocVQA/spdocvqa_images/xnyc0227_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nto which department Mr. Charles Butler  belongs to as mentioned in the given page ?"
+      },
+      {
+        "from": "gpt",
+        "value": "DEPARTMENT OF INTERIOR"
+      }
+    ]
+  },
+  {
+    "question_id": "38102",
+    "image": "DocVQA/spdocvqa_images/rxlg0227_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Payee's Account No. given in the voucher?"
+      },
+      {
+        "from": "gpt",
+        "value": "23 2464 3235 64117"
+      }
+    ]
+  },
+  {
+    "question_id": "38166",
+    "image": "DocVQA/spdocvqa_images/qydh0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the sender of this document?"
+      },
+      {
+        "from": "gpt",
+        "value": "Dr. Arnold E. Schaefer"
+      }
+    ]
+  },
+  {
+    "question_id": "38253",
+    "image": "DocVQA/spdocvqa_images/jgxg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the duration of the year mentioned here?"
+      },
+      {
+        "from": "gpt",
+        "value": "1956 - 1957"
+      }
+    ]
+  },
+  {
+    "question_id": "38300",
+    "image": "DocVQA/spdocvqa_images/yyhd0227_54.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the \"F\" value for test \"Verbal Inferences\" as per TABLE 2-B?"
+      },
+      {
+        "from": "gpt",
+        "value": "3.28"
+      }
+    ]
+  },
+  {
+    "question_id": "38455",
+    "image": "DocVQA/spdocvqa_images/tllg0227_19.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the BU. VOU. NO.mentioned in the given form ?"
+      },
+      {
+        "from": "gpt",
+        "value": "17"
+      }
+    ]
+  },
+  {
+    "question_id": "38462",
+    "image": "DocVQA/spdocvqa_images/tllg0227_19.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the department , bureau or establishment mentioned in the given page ?"
+      },
+      {
+        "from": "gpt",
+        "value": "Army - Surgeon General"
+      }
+    ]
+  },
+  {
+    "question_id": "38487",
+    "image": "DocVQA/spdocvqa_images/qmxd0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhere is the Nutrition Committee meeting held?"
+      },
+      {
+        "from": "gpt",
+        "value": "St. Louis Heart Association"
+      }
+    ]
+  },
+  {
+    "question_id": "38630",
+    "image": "DocVQA/spdocvqa_images/mjvg0227_14.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the page number at bottom of right page?"
+      },
+      {
+        "from": "gpt",
+        "value": "22"
+      }
+    ]
+  },
+  {
+    "question_id": "38637",
+    "image": "DocVQA/spdocvqa_images/kfhd0227_15.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwho is the director of the division of health care research and the medical care group?"
+      },
+      {
+        "from": "gpt",
+        "value": "Dr. Gerald Perkoff"
+      }
+    ]
+  },
+  {
+    "question_id": "38658",
+    "image": "DocVQA/spdocvqa_images/kzng0227_12.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the amount of potassium mg./100g.  for Carrots,scraped, trimmed (R)?"
+      },
+      {
+        "from": "gpt",
+        "value": "410"
+      }
+    ]
+  },
+  {
+    "question_id": "38790",
+    "image": "DocVQA/spdocvqa_images/mqyg0227_29.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much times these values for vitamin A should be increased if provided as carotene?"
+      },
+      {
+        "from": "gpt",
+        "value": "3 times"
+      }
+    ]
+  },
+  {
+    "question_id": "38907",
+    "image": "DocVQA/spdocvqa_images/kjgf0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the publication date of Iron Requirements of the Infant ?"
+      },
+      {
+        "from": "gpt",
+        "value": "1/14/61"
+      }
+    ]
+  },
+  {
+    "question_id": "39379",
+    "image": "DocVQA/spdocvqa_images/zznc0227_35.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich is a village of 200 people on a small island just off Shishmaref Inlet?"
+      },
+      {
+        "from": "gpt",
+        "value": "Shishmaref"
+      }
+    ]
+  },
+  {
+    "question_id": "39395",
+    "image": "DocVQA/spdocvqa_images/nxlg0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Payee name given in the voucher?"
+      },
+      {
+        "from": "gpt",
+        "value": "WASHINGTON UNIVERSITY"
+      }
+    ]
+  },
+  {
+    "question_id": "39412",
+    "image": "DocVQA/spdocvqa_images/yyhd0227_53.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many months are there?"
+      },
+      {
+        "from": "gpt",
+        "value": "36 MONTHS"
+      }
+    ]
+  },
+  {
+    "question_id": "39489",
+    "image": "DocVQA/spdocvqa_images/lywd0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the author mentioned in the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "GEORGE SCHAUF"
+      }
+    ]
+  },
+  {
+    "question_id": "39520",
+    "image": "DocVQA/spdocvqa_images/hfpg0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the date mentioned in the given page ?"
+      },
+      {
+        "from": "gpt",
+        "value": "May 1953"
+      }
+    ]
+  },
+  {
+    "question_id": "39607",
+    "image": "DocVQA/spdocvqa_images/qswg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Title of the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "Your Food Needs"
+      }
+    ]
+  },
+  {
+    "question_id": "39659",
+    "image": "DocVQA/spdocvqa_images/jfpf0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the phone for North Hills?"
+      },
+      {
+        "from": "gpt",
+        "value": "366-7727"
+      }
+    ]
+  },
+  {
+    "question_id": "39707",
+    "image": "DocVQA/spdocvqa_images/tjpg0227_8.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Cash Farm income from milk in 1952 in N.Hampshire?"
+      },
+      {
+        "from": "gpt",
+        "value": "19,522"
+      }
+    ]
+  },
+  {
+    "question_id": "39708",
+    "image": "DocVQA/spdocvqa_images/yzvf0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the month and year at bottom of the page ?"
+      },
+      {
+        "from": "gpt",
+        "value": "July 1972"
+      }
+    ]
+  },
+  {
+    "question_id": "39725",
+    "image": "DocVQA/spdocvqa_images/snyc0227_58.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the mean height (cm) in thailand ?"
+      },
+      {
+        "from": "gpt",
+        "value": "163.2"
+      }
+    ]
+  },
+  {
+    "question_id": "39816",
+    "image": "DocVQA/spdocvqa_images/nxvg0227_6.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen is the program end date?"
+      },
+      {
+        "from": "gpt",
+        "value": "6/30/71"
+      }
+    ]
+  },
+  {
+    "question_id": "40181",
+    "image": "DocVQA/spdocvqa_images/kzng0227_49.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the amount of sodium present in turnip greens ?"
+      },
+      {
+        "from": "gpt",
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "question_id": "40242",
+    "image": "DocVQA/spdocvqa_images/frvf0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the RSMo no. mentioned in the given page ?"
+      },
+      {
+        "from": "gpt",
+        "value": "1976"
+      }
+    ]
+  },
+  {
+    "question_id": "40526",
+    "image": "DocVQA/spdocvqa_images/txmg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the amount for current period billed may 1967 for Direct materials ?"
+      },
+      {
+        "from": "gpt",
+        "value": "86.07"
+      }
+    ]
+  },
+  {
+    "question_id": "40636",
+    "image": "DocVQA/spdocvqa_images/gmlg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the Gen. Reg. no.?"
+      },
+      {
+        "from": "gpt",
+        "value": "51"
+      }
+    ]
+  },
+  {
+    "question_id": "40754",
+    "image": "DocVQA/spdocvqa_images/nxmg0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the value of percent per account for bernice mckell as mentioned in the given form ?"
+      },
+      {
+        "from": "gpt",
+        "value": "100.00"
+      }
+    ]
+  },
+  {
+    "question_id": "40783",
+    "image": "DocVQA/spdocvqa_images/nxmg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the emp. no. of George R Morrison ?"
+      },
+      {
+        "from": "gpt",
+        "value": "637676"
+      }
+    ]
+  },
+  {
+    "question_id": "40801",
+    "image": "DocVQA/spdocvqa_images/yxlg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the value of amount authorized per account ?"
+      },
+      {
+        "from": "gpt",
+        "value": "292.00"
+      }
+    ]
+  },
+  {
+    "question_id": "40828",
+    "image": "DocVQA/spdocvqa_images/jfmg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the value of percent per account for celeste amitin as mentioned in the given form ?"
+      },
+      {
+        "from": "gpt",
+        "value": "33.33"
+      }
+    ]
+  },
+  {
+    "question_id": "41025",
+    "image": "DocVQA/spdocvqa_images/kxmg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the emp. no. of bernice mckell as mentioned in the given form ?"
+      },
+      {
+        "from": "gpt",
+        "value": "581748"
+      }
+    ]
+  },
+  {
+    "question_id": "41123",
+    "image": "DocVQA/spdocvqa_images/ztbg0227_13.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is given on X- axis ?"
+      },
+      {
+        "from": "gpt",
+        "value": "Year"
+      }
+    ]
+  },
+  {
+    "question_id": "41239",
+    "image": "DocVQA/spdocvqa_images/hmlg0227_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the value of \" Other Direct Costs\"?"
+      },
+      {
+        "from": "gpt",
+        "value": "103.93"
+      }
+    ]
+  },
+  {
+    "question_id": "41305",
+    "image": "DocVQA/spdocvqa_images/sxmg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat type of voucher is given here?"
+      },
+      {
+        "from": "gpt",
+        "value": "Public Voucher for Purchases and services other than Personal"
+      }
+    ]
+  },
+  {
+    "question_id": "41348",
+    "image": "DocVQA/spdocvqa_images/jgmg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Standard Form No. given in the voucher?"
+      },
+      {
+        "from": "gpt",
+        "value": "1034a"
+      }
+    ]
+  },
+  {
+    "question_id": "41466",
+    "image": "DocVQA/spdocvqa_images/lmdg0227_7.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the initials of carrier issuing ticket?"
+      },
+      {
+        "from": "gpt",
+        "value": "EAL"
+      }
+    ]
+  },
+  {
+    "question_id": "41854",
+    "image": "DocVQA/spdocvqa_images/qjgn0226_97.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the vendor name given in the form?"
+      },
+      {
+        "from": "gpt",
+        "value": "Roger Emerson Jr. MD"
+      }
+    ]
+  },
+  {
+    "question_id": "41932",
+    "image": "DocVQA/spdocvqa_images/jggn0226_48.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nin which state is Johnson & Johnson company at?"
+      },
+      {
+        "from": "gpt",
+        "value": "Indiana"
+      }
+    ]
+  },
+  {
+    "question_id": "42011",
+    "image": "DocVQA/spdocvqa_images/fggn0226_76.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Expected volatility for 2010?"
+      },
+      {
+        "from": "gpt",
+        "value": "17.4%"
+      }
+    ]
+  },
+  {
+    "question_id": "42116",
+    "image": "DocVQA/spdocvqa_images/qfgn0226_23.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the 6 Month Eval for Number Past Due?"
+      },
+      {
+        "from": "gpt",
+        "value": "12"
+      }
+    ]
+  },
+  {
+    "question_id": "42214",
+    "image": "DocVQA/spdocvqa_images/kzgn0226_11.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the title of this graph?"
+      },
+      {
+        "from": "gpt",
+        "value": "DePuy YTD Metal Mix"
+      }
+    ]
+  },
+  {
+    "question_id": "42353",
+    "image": "DocVQA/spdocvqa_images/njxn0226_6.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the soak end date?"
+      },
+      {
+        "from": "gpt",
+        "value": "14-jul-2014"
+      }
+    ]
+  },
+  {
+    "question_id": "42385",
+    "image": "DocVQA/spdocvqa_images/hfgn0226_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much is the Capital Req. Objective given in the form?"
+      },
+      {
+        "from": "gpt",
+        "value": "100k"
+      }
+    ]
+  },
+  {
+    "question_id": "42422",
+    "image": "DocVQA/spdocvqa_images/nfgn0226_16.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the device name?"
+      },
+      {
+        "from": "gpt",
+        "value": "DePuy Pinnacle Metal-on-Metal Acetabular Cup Liners"
+      }
+    ]
+  },
+  {
+    "question_id": "42559",
+    "image": "DocVQA/spdocvqa_images/gfgn0226_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the review date mentioned in the form?"
+      },
+      {
+        "from": "gpt",
+        "value": "8/01/96"
+      }
+    ]
+  },
+  {
+    "question_id": "42617",
+    "image": "DocVQA/spdocvqa_images/qffn0226_164.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the title of the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "Advancing High Stability and Low Wear"
+      }
+    ]
+  },
+  {
+    "question_id": "43214",
+    "image": "DocVQA/spdocvqa_images/jmwn0226_10.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Page Number?"
+      },
+      {
+        "from": "gpt",
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "question_id": "43299",
+    "image": "DocVQA/spdocvqa_images/mggn0226_8.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the name of the device?"
+      },
+      {
+        "from": "gpt",
+        "value": "DePuy Pinnacle 36mm Metal-on-Metal Acetabular Cup Liners"
+      }
+    ]
+  },
+  {
+    "question_id": "43413",
+    "image": "DocVQA/spdocvqa_images/qjgn0226_177.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the royalty product given in the form?"
+      },
+      {
+        "from": "gpt",
+        "value": "Vanguard Knee Components"
+      }
+    ]
+  },
+  {
+    "question_id": "43462",
+    "image": "DocVQA/spdocvqa_images/qjgn0226_182.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the street address of the vendor?"
+      },
+      {
+        "from": "gpt",
+        "value": "3 Castle creek Court"
+      }
+    ]
+  },
+  {
+    "question_id": "43565",
+    "image": "DocVQA/spdocvqa_images/lffn0226_48.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the page no mentioned in this document?"
+      },
+      {
+        "from": "gpt",
+        "value": "18"
+      }
+    ]
+  },
+  {
+    "question_id": "43571",
+    "image": "DocVQA/spdocvqa_images/rjxn0226_6.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the title of this document?"
+      },
+      {
+        "from": "gpt",
+        "value": "WAXMAN BILLING BREAKDOWN"
+      }
+    ]
+  },
+  {
+    "question_id": "43772",
+    "image": "DocVQA/spdocvqa_images/jggn0226_13.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the anesthesia time for the surgery?"
+      },
+      {
+        "from": "gpt",
+        "value": "115 min."
+      }
+    ]
+  },
+  {
+    "question_id": "44018",
+    "image": "DocVQA/spdocvqa_images/fggn0226_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the symbol mentioned in the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "JNJ"
+      }
+    ]
+  },
+  {
+    "question_id": "44042",
+    "image": "DocVQA/spdocvqa_images/pngn0226_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich number should be called if any pages are illegible or transmission is incomplete?"
+      },
+      {
+        "from": "gpt",
+        "value": "(904)241-1204"
+      }
+    ]
+  },
+  {
+    "question_id": "44079",
+    "image": "DocVQA/spdocvqa_images/hjxn0226_78.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the % Mininally stabilized for 2001?"
+      },
+      {
+        "from": "gpt",
+        "value": "47,9"
+      }
+    ]
+  },
+  {
+    "question_id": "44089",
+    "image": "DocVQA/spdocvqa_images/hjxn0226_78.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the % Mininally stabilized for 2009?"
+      },
+      {
+        "from": "gpt",
+        "value": "46,2"
+      }
+    ]
+  },
+  {
+    "question_id": "44168",
+    "image": "DocVQA/spdocvqa_images/yjxn0226_27.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the TX/RX No.?"
+      },
+      {
+        "from": "gpt",
+        "value": "2537"
+      }
+    ]
+  },
+  {
+    "question_id": "44332",
+    "image": "DocVQA/spdocvqa_images/msgn0226_36.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Pinnacle 100 shell (No Holes) for 62mm?"
+      },
+      {
+        "from": "gpt",
+        "value": "1217-01-062"
+      }
+    ]
+  },
+  {
+    "question_id": "44396",
+    "image": "DocVQA/spdocvqa_images/fywn0226_28.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many Hip primary procedure were done in 2007/08?"
+      },
+      {
+        "from": "gpt",
+        "value": "66,668"
+      }
+    ]
+  },
+  {
+    "question_id": "44475",
+    "image": "DocVQA/spdocvqa_images/mywn0226_34.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is plotted in the y-axis?"
+      },
+      {
+        "from": "gpt",
+        "value": "Number of procedures"
+      }
+    ]
+  },
+  {
+    "question_id": "44538",
+    "image": "DocVQA/spdocvqa_images/xggn0226_38.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Patient id?"
+      },
+      {
+        "from": "gpt",
+        "value": "149"
+      }
+    ]
+  },
+  {
+    "question_id": "44646",
+    "image": "DocVQA/spdocvqa_images/qmwn0226_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the date given?"
+      },
+      {
+        "from": "gpt",
+        "value": "13-17 July 2009"
+      }
+    ]
+  },
+  {
+    "question_id": "44859",
+    "image": "DocVQA/spdocvqa_images/kxxn0226_130.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the Chief Quality Officer of Consumer Group?"
+      },
+      {
+        "from": "gpt",
+        "value": "Santosh Jiwrajka"
+      }
+    ]
+  },
+  {
+    "question_id": "44919",
+    "image": "DocVQA/spdocvqa_images/ptnl0226_14.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the page no mentioned in this document?"
+      },
+      {
+        "from": "gpt",
+        "value": "13"
+      }
+    ]
+  },
+  {
+    "question_id": "44958",
+    "image": "DocVQA/spdocvqa_images/tzjl0226_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen is the dinner of the Sugar Research Foundation, Inc. organized?"
+      },
+      {
+        "from": "gpt",
+        "value": "June Sixth Nineteen Hundred Forty Four"
+      }
+    ]
+  },
+  {
+    "question_id": "45031",
+    "image": "DocVQA/spdocvqa_images/xjjl0226_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the estimated cash balance on december 31st?"
+      },
+      {
+        "from": "gpt",
+        "value": "55.87"
+      }
+    ]
+  },
+  {
+    "question_id": "45299",
+    "image": "DocVQA/spdocvqa_images/gnhl0226_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich company is mentioned in this document?"
+      },
+      {
+        "from": "gpt",
+        "value": "Lamborn & Company, Inc."
+      }
+    ]
+  },
+  {
+    "question_id": "45306",
+    "image": "DocVQA/spdocvqa_images/rqnl0226_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen was the 1955 Sugar Requirements Hearing held?"
+      },
+      {
+        "from": "gpt",
+        "value": "November 9, 1954"
+      }
+    ]
+  },
+  {
+    "question_id": "45595",
+    "image": "DocVQA/spdocvqa_images/nlcw0217_14.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the deadline for Scientific abstract submission for ACC - 53rd Annual Scientific Session?"
+      },
+      {
+        "from": "gpt",
+        "value": "TBD"
+      }
+    ]
+  },
+  {
+    "question_id": "45599",
+    "image": "DocVQA/spdocvqa_images/rsdw0217_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nAll the projects are on hold for what?"
+      },
+      {
+        "from": "gpt",
+        "value": "a variety of reasons"
+      }
+    ]
+  },
+  {
+    "question_id": "45674",
+    "image": "DocVQA/spdocvqa_images/xpww0217_7.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the date on the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "november 13, 2002"
+      }
+    ]
+  },
+  {
+    "question_id": "45942",
+    "image": "DocVQA/spdocvqa_images/qkcw0217_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the due date for slides?"
+      },
+      {
+        "from": "gpt",
+        "value": "January 30,2002"
+      }
+    ]
+  },
+  {
+    "question_id": "45980",
+    "image": "DocVQA/spdocvqa_images/rnww0217_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the title of the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "Agenda for March's Menopausal Health Publication Management Meeting"
+      }
+    ]
+  },
+  {
+    "question_id": "45989",
+    "image": "DocVQA/spdocvqa_images/rnww0217_10.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the investigator of the meeting Endocrine society?"
+      },
+      {
+        "from": "gpt",
+        "value": "Kopec"
+      }
+    ]
+  },
+  {
+    "question_id": "46149",
+    "image": "DocVQA/spdocvqa_images/yscw0217_84.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Page Number?"
+      },
+      {
+        "from": "gpt",
+        "value": "23"
+      }
+    ]
+  },
+  {
+    "question_id": "46203",
+    "image": "DocVQA/spdocvqa_images/mybw0217_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which journal, the article titled 'Estrogen Therapy: Expanding the Clinical Horizon' is published?"
+      },
+      {
+        "from": "gpt",
+        "value": "American family physician"
+      }
+    ]
+  },
+  {
+    "question_id": "46320",
+    "image": "DocVQA/spdocvqa_images/psdw0217_6.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which publication PVC and UTIs has been published?"
+      },
+      {
+        "from": "gpt",
+        "value": "Am J Nursing (Advanced Practice Feature)"
+      }
+    ]
+  },
+  {
+    "question_id": "46336",
+    "image": "DocVQA/spdocvqa_images/mpcw0217_26.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhere was the meeting held?"
+      },
+      {
+        "from": "gpt",
+        "value": "JAMIE'S OFFICE"
+      }
+    ]
+  },
+  {
+    "question_id": "46364",
+    "image": "DocVQA/spdocvqa_images/syww0217_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the year of the Consumer education Kit?"
+      },
+      {
+        "from": "gpt",
+        "value": "2002"
+      }
+    ]
+  },
+  {
+    "question_id": "46739",
+    "image": "DocVQA/spdocvqa_images/xkbw0217_41.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat does BMD stand for?"
+      },
+      {
+        "from": "gpt",
+        "value": "Bone Mineral Density"
+      }
+    ]
+  },
+  {
+    "question_id": "46757",
+    "image": "DocVQA/spdocvqa_images/slmm0227_11.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the number of staff?"
+      },
+      {
+        "from": "gpt",
+        "value": "8"
+      }
+    ]
+  },
+  {
+    "question_id": "46834",
+    "image": "DocVQA/spdocvqa_images/nzdv0228_6.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the summary date?"
+      },
+      {
+        "from": "gpt",
+        "value": "3/26/82"
+      }
+    ]
+  },
+  {
+    "question_id": "46844",
+    "image": "DocVQA/spdocvqa_images/psdw0217_11.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the status of the publication 'Future Drugs'?"
+      },
+      {
+        "from": "gpt",
+        "value": "accepted"
+      }
+    ]
+  },
+  {
+    "question_id": "46905",
+    "image": "DocVQA/spdocvqa_images/fmmp0227_19.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Quantity for Trade Date 02-02-77?"
+      },
+      {
+        "from": "gpt",
+        "value": "500"
+      }
+    ]
+  },
+  {
+    "question_id": "46942",
+    "image": "DocVQA/spdocvqa_images/txyg0227_13.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the page no mentioned in this document?"
+      },
+      {
+        "from": "gpt",
+        "value": "12"
+      }
+    ]
+  },
+  {
+    "question_id": "46975",
+    "image": "DocVQA/spdocvqa_images/zhyc0227_130.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat does ppm stand for?"
+      },
+      {
+        "from": "gpt",
+        "value": "parts per million"
+      }
+    ]
+  },
+  {
+    "question_id": "47187",
+    "image": "DocVQA/spdocvqa_images/mmfm0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the full form of WU?"
+      },
+      {
+        "from": "gpt",
+        "value": "western union"
+      }
+    ]
+  },
+  {
+    "question_id": "47405",
+    "image": "DocVQA/spdocvqa_images/slmm0227_9.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the event at 11:45?"
+      },
+      {
+        "from": "gpt",
+        "value": "Discussion and Closing Summary of the conference"
+      }
+    ]
+  },
+  {
+    "question_id": "47676",
+    "image": "DocVQA/spdocvqa_images/gjhm0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the designation of Dr. william darby ?"
+      },
+      {
+        "from": "gpt",
+        "value": "PRESIDENT"
+      }
+    ]
+  },
+  {
+    "question_id": "47689",
+    "image": "DocVQA/spdocvqa_images/mynm0227_7.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the january budget for agriculture in 1980 ?"
+      },
+      {
+        "from": "gpt",
+        "value": "244"
+      }
+    ]
+  },
+  {
+    "question_id": "47711",
+    "image": "DocVQA/spdocvqa_images/htnm0227_12.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the name of chairman-elect mentioned ?"
+      },
+      {
+        "from": "gpt",
+        "value": "ELWIN C. PENSKI"
+      }
+    ]
+  },
+  {
+    "question_id": "48261",
+    "image": "DocVQA/spdocvqa_images/hhbv0228_6.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Public enrollment in All institutions during the Fall of 1976?"
+      },
+      {
+        "from": "gpt",
+        "value": "8,712"
+      }
+    ]
+  },
+  {
+    "question_id": "48618",
+    "image": "DocVQA/spdocvqa_images/ygjm0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is IFIAS stands for?"
+      },
+      {
+        "from": "gpt",
+        "value": "THE INTERNATIONAL FEDERATION OF INSTITUTES FOR ADVANCED STUDY"
+      }
+    ]
+  },
+  {
+    "question_id": "48765",
+    "image": "DocVQA/spdocvqa_images/qmjb0228_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the average weight in pounds for the age of 2-6 mos. ?"
+      },
+      {
+        "from": "gpt",
+        "value": "15"
+      }
+    ]
+  },
+  {
+    "question_id": "48906",
+    "image": "DocVQA/spdocvqa_images/grvv0228_26.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the income from Grants and contracts in 1980?"
+      },
+      {
+        "from": "gpt",
+        "value": "157.4"
+      }
+    ]
+  },
+  {
+    "question_id": "49253",
+    "image": "DocVQA/spdocvqa_images/fmmb0228_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is plotted in the y-axis?"
+      },
+      {
+        "from": "gpt",
+        "value": "no. of persons"
+      }
+    ]
+  },
+  {
+    "question_id": "49508",
+    "image": "DocVQA/spdocvqa_images/lnpp0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the bank name?"
+      },
+      {
+        "from": "gpt",
+        "value": "commerce union bank"
+      }
+    ]
+  },
+  {
+    "question_id": "49552",
+    "image": "DocVQA/spdocvqa_images/qqlb0228_14.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich species has given the highest average lethal dose?"
+      },
+      {
+        "from": "gpt",
+        "value": "mice"
+      }
+    ]
+  },
+  {
+    "question_id": "49637",
+    "image": "DocVQA/spdocvqa_images/znpp0227_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the P.O. Box?"
+      },
+      {
+        "from": "gpt",
+        "value": "12137"
+      }
+    ]
+  },
+  {
+    "question_id": "49712",
+    "image": "DocVQA/spdocvqa_images/ksvv0228_20.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the total estimated budget given?"
+      },
+      {
+        "from": "gpt",
+        "value": "18,959"
+      }
+    ]
+  },
+  {
+    "question_id": "49717",
+    "image": "DocVQA/spdocvqa_images/jhbv0228_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the date on the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "JULY 2, 1980"
+      }
+    ]
+  },
+  {
+    "question_id": "50007",
+    "image": "DocVQA/spdocvqa_images/kjvv0228_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the pincode of Omaha, Nebraska?"
+      },
+      {
+        "from": "gpt",
+        "value": "68114"
+      }
+    ]
+  },
+  {
+    "question_id": "50086",
+    "image": "DocVQA/spdocvqa_images/xsxc0228_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the minimum Misc. expense anticipated?"
+      },
+      {
+        "from": "gpt",
+        "value": "100"
+      }
+    ]
+  },
+  {
+    "question_id": "50103",
+    "image": "DocVQA/spdocvqa_images/xhyc0228_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the telegram message ?"
+      },
+      {
+        "from": "gpt",
+        "value": "CONGRATULATIONS ON ELECTION TO THE NATIONAL ACADEMY"
+      }
+    ]
+  },
+  {
+    "question_id": "50149",
+    "image": "DocVQA/spdocvqa_images/xhbv0228_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the office telephone number given?"
+      },
+      {
+        "from": "gpt",
+        "value": "(202) 687-4830"
+      }
+    ]
+  },
+  {
+    "question_id": "50197",
+    "image": "DocVQA/spdocvqa_images/gqjw0228_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich company's balance sheet is given here?"
+      },
+      {
+        "from": "gpt",
+        "value": "The Oley Foundation, Inc."
+      }
+    ]
+  },
+  {
+    "question_id": "50329",
+    "image": "DocVQA/spdocvqa_images/xsww0228_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the phone no of Dr. Jacobson?"
+      },
+      {
+        "from": "gpt",
+        "value": "215 448-7760"
+      }
+    ]
+  },
+  {
+    "question_id": "50484",
+    "image": "DocVQA/spdocvqa_images/qqjw0228_10.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the \"Operating\" INCOME of \"Swanson Interests\"?"
+      },
+      {
+        "from": "gpt",
+        "value": "362.0"
+      }
+    ]
+  },
+  {
+    "question_id": "50585",
+    "image": "DocVQA/spdocvqa_images/tsww0228_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the support for MIST line?"
+      },
+      {
+        "from": "gpt",
+        "value": "$12,500.00"
+      }
+    ]
+  },
+  {
+    "question_id": "50731",
+    "image": "DocVQA/spdocvqa_images/kxpj0226_6.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the amount of net operating revenues for the year 2010?"
+      },
+      {
+        "from": "gpt",
+        "value": "$ 35,119"
+      }
+    ]
+  },
+  {
+    "question_id": "51040",
+    "image": "DocVQA/spdocvqa_images/fzjf0226_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the strategic objective of the Clinical study 'Possible IIT (US)'?"
+      },
+      {
+        "from": "gpt",
+        "value": "demonstrate improvement in postprandial lipidemia"
+      }
+    ]
+  },
+  {
+    "question_id": "51387",
+    "image": "DocVQA/spdocvqa_images/kzbn0226_44.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the page number?"
+      },
+      {
+        "from": "gpt",
+        "value": "39"
+      }
+    ]
+  },
+  {
+    "question_id": "51516",
+    "image": "DocVQA/spdocvqa_images/hzbn0226_54.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the sent date and time of the email?"
+      },
+      {
+        "from": "gpt",
+        "value": "09/13/2004 10:39 AM"
+      }
+    ]
+  },
+  {
+    "question_id": "51551",
+    "image": "DocVQA/spdocvqa_images/jqbn0226_25.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the case no mentioned in the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "2:13-cv-00170-EAS-EPD"
+      }
+    ]
+  },
+  {
+    "question_id": "51611",
+    "image": "DocVQA/spdocvqa_images/msyh0227_6.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the PH obtained for water Analysis?"
+      },
+      {
+        "from": "gpt",
+        "value": "7.5"
+      }
+    ]
+  },
+  {
+    "question_id": "51809",
+    "image": "DocVQA/spdocvqa_images/rpph0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the name of Sugar Company?"
+      },
+      {
+        "from": "gpt",
+        "value": "Great Western"
+      }
+    ]
+  },
+  {
+    "question_id": "51881",
+    "image": "DocVQA/spdocvqa_images/shjh0227_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the total count mentioned ?"
+      },
+      {
+        "from": "gpt",
+        "value": "76"
+      }
+    ]
+  },
+  {
+    "question_id": "51889",
+    "image": "DocVQA/spdocvqa_images/shjh0227_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the route no. mentioned for tom antesberger ?"
+      },
+      {
+        "from": "gpt",
+        "value": "route 4"
+      }
+    ]
+  },
+  {
+    "question_id": "51951",
+    "image": "DocVQA/spdocvqa_images/frgk0228_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the main title of the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "Business Reply Mail"
+      }
+    ]
+  },
+  {
+    "question_id": "52059",
+    "image": "DocVQA/spdocvqa_images/mndx0226_7.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the timing of Purchase Hauni Magomats?"
+      },
+      {
+        "from": "gpt",
+        "value": "11-13 mo"
+      }
+    ]
+  },
+  {
+    "question_id": "52184",
+    "image": "DocVQA/spdocvqa_images/txpn0095_6.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho has signed the form?"
+      },
+      {
+        "from": "gpt",
+        "value": "dorothy e. mitchell"
+      }
+    ]
+  },
+  {
+    "question_id": "52282",
+    "image": "DocVQA/spdocvqa_images/qrkx0225_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the RJRT Contract no.?"
+      },
+      {
+        "from": "gpt",
+        "value": "08-33740-021"
+      }
+    ]
+  },
+  {
+    "question_id": "52354",
+    "image": "DocVQA/spdocvqa_images/tgbh0226_10.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the invoice date?"
+      },
+      {
+        "from": "gpt",
+        "value": "12/02/04"
+      }
+    ]
+  },
+  {
+    "question_id": "52383",
+    "image": "DocVQA/spdocvqa_images/hrjh0225_5.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich is the second \"Mixed Case\" product under the title \"Product Information\" ?"
+      },
+      {
+        "from": "gpt",
+        "value": "CAMEL T.Jade Lts Box 100 (B1G1F)"
+      }
+    ]
+  },
+  {
+    "question_id": "52557",
+    "image": "DocVQA/spdocvqa_images/flhg0224_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the YA Job no for Lighters 3 and 4?"
+      },
+      {
+        "from": "gpt",
+        "value": "3250-43"
+      }
+    ]
+  },
+  {
+    "question_id": "52588",
+    "image": "DocVQA/spdocvqa_images/glch0224_9.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the digit marketing card number given in the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "47 163 0000 273"
+      }
+    ]
+  },
+  {
+    "question_id": "52748",
+    "image": "DocVQA/spdocvqa_images/ntbf0004_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the \"Project Name\"?"
+      },
+      {
+        "from": "gpt",
+        "value": "1996 Camel Pool Personal Sell Events"
+      }
+    ]
+  },
+  {
+    "question_id": "52832",
+    "image": "DocVQA/spdocvqa_images/jpvw0008_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the amount tested?"
+      },
+      {
+        "from": "gpt",
+        "value": "7 PALLETS"
+      }
+    ]
+  },
+  {
+    "question_id": "52934",
+    "image": "DocVQA/spdocvqa_images/yjvn0020_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the chain ID given in the voucher request form?"
+      },
+      {
+        "from": "gpt",
+        "value": "0105-04-00"
+      }
+    ]
+  },
+  {
+    "question_id": "52937",
+    "image": "DocVQA/spdocvqa_images/hsym0020_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Total for Camel (05/02/99 - 05/22/99)?"
+      },
+      {
+        "from": "gpt",
+        "value": "$8018.50"
+      }
+    ]
+  },
+  {
+    "question_id": "53112",
+    "image": "DocVQA/spdocvqa_images/zqww0228_5.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the time mentioned in the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "2:15"
+      }
+    ]
+  },
+  {
+    "question_id": "53139",
+    "image": "DocVQA/spdocvqa_images/hxcd0228_14.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the first title in the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "evaluation"
+      }
+    ]
+  },
+  {
+    "question_id": "53276",
+    "image": "DocVQA/spdocvqa_images/pspf0019_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWat is the Account Number?"
+      },
+      {
+        "from": "gpt",
+        "value": "71614"
+      }
+    ]
+  },
+  {
+    "question_id": "53323",
+    "image": "DocVQA/spdocvqa_images/gpjn0020_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the last representative?"
+      },
+      {
+        "from": "gpt",
+        "value": "C. Culbreth"
+      }
+    ]
+  },
+  {
+    "question_id": "53329",
+    "image": "DocVQA/spdocvqa_images/khgw0023_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the sample identification?"
+      },
+      {
+        "from": "gpt",
+        "value": "TRIACETIN"
+      }
+    ]
+  },
+  {
+    "question_id": "53333",
+    "image": "DocVQA/spdocvqa_images/jkmm0020_8.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the program period?"
+      },
+      {
+        "from": "gpt",
+        "value": "98"
+      }
+    ]
+  },
+  {
+    "question_id": "53488",
+    "image": "DocVQA/spdocvqa_images/gpjw0023_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the form about?"
+      },
+      {
+        "from": "gpt",
+        "value": "RESPONSE CODE REQUEST FORM"
+      }
+    ]
+  },
+  {
+    "question_id": "53504",
+    "image": "DocVQA/spdocvqa_images/fflw0023_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many responders were there?"
+      },
+      {
+        "from": "gpt",
+        "value": "300"
+      }
+    ]
+  },
+  {
+    "question_id": "53509",
+    "image": "DocVQA/spdocvqa_images/pjwh0023_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the description of item # 460032?"
+      },
+      {
+        "from": "gpt",
+        "value": "$1.00 off a carton VPR"
+      }
+    ]
+  },
+  {
+    "question_id": "53709",
+    "image": "DocVQA/spdocvqa_images/lkjw0023_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the percentage of \"Est.responders\" ?"
+      },
+      {
+        "from": "gpt",
+        "value": "78,720"
+      }
+    ]
+  },
+  {
+    "question_id": "53767",
+    "image": "DocVQA/spdocvqa_images/gywh0023_6.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nhow many no. of jacks full flavor cartons are mentioned ?"
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "question_id": "53836",
+    "image": "DocVQA/spdocvqa_images/sxkw0023_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nmention the expiration date ?"
+      },
+      {
+        "from": "gpt",
+        "value": "12/31/97"
+      }
+    ]
+  },
+  {
+    "question_id": "53841",
+    "image": "DocVQA/spdocvqa_images/xtdg0023_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the name of the title mentioned ?"
+      },
+      {
+        "from": "gpt",
+        "value": "MARKETING MANAGER"
+      }
+    ]
+  },
+  {
+    "question_id": "54385",
+    "image": "DocVQA/spdocvqa_images/mjhn0020_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat type of document is this?"
+      },
+      {
+        "from": "gpt",
+        "value": "Trade Direct Marketing Scan Sheet"
+      }
+    ]
+  },
+  {
+    "question_id": "54537",
+    "image": "DocVQA/spdocvqa_images/kpwc0228_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the weight of water in Milk protein - 75g?"
+      },
+      {
+        "from": "gpt",
+        "value": "7.50"
+      }
+    ]
+  },
+  {
+    "question_id": "54648",
+    "image": "DocVQA/spdocvqa_images/sfkc0228_7.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the average percent correct answers for the 34 schools (2700 students) for chemotherapy?"
+      },
+      {
+        "from": "gpt",
+        "value": "65%"
+      }
+    ]
+  },
+  {
+    "question_id": "54710",
+    "image": "DocVQA/spdocvqa_images/fmng0065_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nhow many number of pages (including cover sheet) are there ?"
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "question_id": "54772",
+    "image": "DocVQA/spdocvqa_images/pqxb0228_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the designation of William C. Langston?"
+      },
+      {
+        "from": "gpt",
+        "value": "emeritus professor of anatomy"
+      }
+    ]
+  },
+  {
+    "question_id": "54796",
+    "image": "DocVQA/spdocvqa_images/qfhw0228_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the name of the member?"
+      },
+      {
+        "from": "gpt",
+        "value": "William J Darby"
+      }
+    ]
+  },
+  {
+    "question_id": "55176",
+    "image": "DocVQA/spdocvqa_images/gqdg0072_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the sub heading given at 4.1?"
+      },
+      {
+        "from": "gpt",
+        "value": "TRANSPORTING THE PASS"
+      }
+    ]
+  },
+  {
+    "question_id": "55380",
+    "image": "DocVQA/spdocvqa_images/fmvj0223_20.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much is the Managing Director's Remuneration in Rs based on first column of table 2?"
+      },
+      {
+        "from": "gpt",
+        "value": "36,00,000.00"
+      }
+    ]
+  },
+  {
+    "question_id": "55559",
+    "image": "DocVQA/spdocvqa_images/sxvw0217_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the conference room number?"
+      },
+      {
+        "from": "gpt",
+        "value": "A3112"
+      }
+    ]
+  },
+  {
+    "question_id": "55615",
+    "image": "DocVQA/spdocvqa_images/tzxb0228_5.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the date mentioned in the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "January 1, 1970"
+      }
+    ]
+  },
+  {
+    "question_id": "55746",
+    "image": "DocVQA/spdocvqa_images/pqlg0023_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the \"INVOICE AMOUNT\" payment PAST DUE date?"
+      },
+      {
+        "from": "gpt",
+        "value": "2,636.02"
+      }
+    ]
+  },
+  {
+    "question_id": "55834",
+    "image": "DocVQA/spdocvqa_images/xgpp0227_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many people still not yet decided?"
+      },
+      {
+        "from": "gpt",
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "question_id": "55866",
+    "image": "DocVQA/spdocvqa_images/nznm0227_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich topic is on page number 119?"
+      },
+      {
+        "from": "gpt",
+        "value": "Index of Authors"
+      }
+    ]
+  },
+  {
+    "question_id": "56212",
+    "image": "DocVQA/spdocvqa_images/pnbx0223_79.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the number of notes to the accounts?"
+      },
+      {
+        "from": "gpt",
+        "value": "19"
+      }
+    ]
+  },
+  {
+    "question_id": "57055",
+    "image": "DocVQA/spdocvqa_images/znbx0223_8.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the title of the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "realizing potential by building trust."
+      }
+    ]
+  },
+  {
+    "question_id": "57559",
+    "image": "DocVQA/spdocvqa_images/snbx0223_214.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the \"Chairman of the Committee\"?"
+      },
+      {
+        "from": "gpt",
+        "value": "the chairman of the company"
+      }
+    ]
+  },
+  {
+    "question_id": "57620",
+    "image": "DocVQA/spdocvqa_images/rnbx0223_41.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn the \"ITC Share Price vis-a-vis S&P CNX Nifty\" graph, what is on Y-axis on the left side?"
+      },
+      {
+        "from": "gpt",
+        "value": "ITC Share Price"
+      }
+    ]
+  },
+  {
+    "question_id": "57634",
+    "image": "DocVQA/spdocvqa_images/hnvw0217_11.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Page Number?"
+      },
+      {
+        "from": "gpt",
+        "value": "11"
+      }
+    ]
+  },
+  {
+    "question_id": "57642",
+    "image": "DocVQA/spdocvqa_images/fqvw0217_35.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Page Number?"
+      },
+      {
+        "from": "gpt",
+        "value": "35"
+      }
+    ]
+  },
+  {
+    "question_id": "58156",
+    "image": "DocVQA/spdocvqa_images/mykp0227_7.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the amount of meals?"
+      },
+      {
+        "from": "gpt",
+        "value": "18.25"
+      }
+    ]
+  },
+  {
+    "question_id": "58163",
+    "image": "DocVQA/spdocvqa_images/jtfv0228_13.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the number of black men?"
+      },
+      {
+        "from": "gpt",
+        "value": "6550"
+      }
+    ]
+  },
+  {
+    "question_id": "58177",
+    "image": "DocVQA/spdocvqa_images/tkkp0227_11.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Invoice No.?"
+      },
+      {
+        "from": "gpt",
+        "value": "8458"
+      }
+    ]
+  },
+  {
+    "question_id": "58199",
+    "image": "DocVQA/spdocvqa_images/jrcy0227_33.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Form Number?"
+      },
+      {
+        "from": "gpt",
+        "value": "3544"
+      }
+    ]
+  },
+  {
+    "question_id": "59122",
+    "image": "DocVQA/spdocvqa_images/rghv0228_11.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the vice-chairman of FDLI?"
+      },
+      {
+        "from": "gpt",
+        "value": "Thomas W. Christopher, Esq."
+      }
+    ]
+  },
+  {
+    "question_id": "59124",
+    "image": "DocVQA/spdocvqa_images/rghv0228_11.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Page Number?"
+      },
+      {
+        "from": "gpt",
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "question_id": "59169",
+    "image": "DocVQA/spdocvqa_images/xrcy0227_87.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the second title in the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "CONDITIONS OF CONTRACT"
+      }
+    ]
+  },
+  {
+    "question_id": "59225",
+    "image": "DocVQA/spdocvqa_images/yhww0217_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen is the deadline for \"AHA\"?"
+      },
+      {
+        "from": "gpt",
+        "value": "May 5,2000"
+      }
+    ]
+  },
+  {
+    "question_id": "60181",
+    "image": "DocVQA/spdocvqa_images/jgyk0226_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which institude, does Professor Bengt Samuelsson works ?"
+      },
+      {
+        "from": "gpt",
+        "value": "KAROLINSKA INSTITUTE"
+      }
+    ]
+  },
+  {
+    "question_id": "60208",
+    "image": "DocVQA/spdocvqa_images/yxbl0226_9.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the 'Past President' of National kidney Foundation of southern California ?"
+      },
+      {
+        "from": "gpt",
+        "value": "Mark E. Russell"
+      }
+    ]
+  },
+  {
+    "question_id": "61036",
+    "image": "DocVQA/spdocvqa_images/rnww0217_6.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the status of the publication \"J Clin Invest\"?"
+      },
+      {
+        "from": "gpt",
+        "value": "SUBMITTED"
+      }
+    ]
+  },
+  {
+    "question_id": "61479",
+    "image": "DocVQA/spdocvqa_images/xkhv0228_30.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhen was the national research council inauguarted?"
+      },
+      {
+        "from": "gpt",
+        "value": "1916"
+      }
+    ]
+  },
+  {
+    "question_id": "61741",
+    "image": "DocVQA/spdocvqa_images/xnyc0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the number mentioned in the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "6"
+      }
+    ]
+  },
+  {
+    "question_id": "61831",
+    "image": "DocVQA/spdocvqa_images/jhlg0227_11.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the title of table II ?"
+      },
+      {
+        "from": "gpt",
+        "value": "composition of concentrated sr emulsions"
+      }
+    ]
+  },
+  {
+    "question_id": "61974",
+    "image": "DocVQA/spdocvqa_images/fykp0227_12.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the name of the state?"
+      },
+      {
+        "from": "gpt",
+        "value": "N.Y"
+      }
+    ]
+  },
+  {
+    "question_id": "62190",
+    "image": "DocVQA/spdocvqa_images/xkdv0228_5.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the title of the second column of the table?"
+      },
+      {
+        "from": "gpt",
+        "value": "DOLLARS"
+      }
+    ]
+  },
+  {
+    "question_id": "62226",
+    "image": "DocVQA/spdocvqa_images/zqjc0228_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the second title in the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "office of biomedical studies"
+      }
+    ]
+  },
+  {
+    "question_id": "62231",
+    "image": "DocVQA/spdocvqa_images/fxjd0228_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the first title in the document?"
+      },
+      {
+        "from": "gpt",
+        "value": "ATTACH SUPPLEMENTAL SHEETS OR FORMS HERE"
+      }
+    ]
+  },
+  {
+    "question_id": "62244",
+    "image": "DocVQA/spdocvqa_images/khbg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwho is giving lecture on the biology , chemistry and physics of oxygen reduction?"
+      },
+      {
+        "from": "gpt",
+        "value": "i. c. gunsalus"
+      }
+    ]
+  },
+  {
+    "question_id": "62553",
+    "image": "DocVQA/spdocvqa_images/thfg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the President of the welfare federation?"
+      },
+      {
+        "from": "gpt",
+        "value": "Fred M. Hauserman"
+      }
+    ]
+  },
+  {
+    "question_id": "62745",
+    "image": "DocVQA/spdocvqa_images/gxxh0227_10.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the total direct cost for the central laboratory?"
+      },
+      {
+        "from": "gpt",
+        "value": "390,939"
+      }
+    ]
+  },
+  {
+    "question_id": "62792",
+    "image": "DocVQA/spdocvqa_images/xrvg0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen will \" \"RESPIRATORY CARE PROGRAM\" start?"
+      },
+      {
+        "from": "gpt",
+        "value": "April 19, 1977"
+      }
+    ]
+  },
+  {
+    "question_id": "63419",
+    "image": "DocVQA/spdocvqa_images/nzgg0227_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the author of the journal J. Trop. Pediat. 1, 206 (1956)?"
+      },
+      {
+        "from": "gpt",
+        "value": "gopalan"
+      }
+    ]
+  },
+  {
+    "question_id": "63852",
+    "image": "DocVQA/spdocvqa_images/fkcf0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the \"Salary\" amount for 1978 Year?"
+      },
+      {
+        "from": "gpt",
+        "value": "$ 71,048"
+      }
+    ]
+  },
+  {
+    "question_id": "63870",
+    "image": "DocVQA/spdocvqa_images/lzlf0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich Institute has the power over \" The Council On Epidemiology\" ?"
+      },
+      {
+        "from": "gpt",
+        "value": "THE NATIONAL HEART, LUNG & BLOOD INSTITUTE"
+      }
+    ]
+  },
+  {
+    "question_id": "63982",
+    "image": "DocVQA/spdocvqa_images/txww0217_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the title of the fourth column of the table?"
+      },
+      {
+        "from": "gpt",
+        "value": "flagship"
+      }
+    ]
+  },
+  {
+    "question_id": "65193",
+    "image": "DocVQA/spdocvqa_images/nnvd0227_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the heading of the \"STATEMENT\"?"
+      },
+      {
+        "from": "gpt",
+        "value": "Confidential Statement of Employment and Financial Interests"
+      }
+    ]
+  },
+  {
+    "question_id": "65243",
+    "image": "DocVQA/spdocvqa_images/spnf0227_6.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is on the X axis of second bar chart ?"
+      },
+      {
+        "from": "gpt",
+        "value": "HOURS OF SLEEP"
+      }
+    ]
+  },
+  {
+    "question_id": "65252",
+    "image": "DocVQA/spdocvqa_images/snyc0227_139.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich age group has the highest number of subjects?"
+      },
+      {
+        "from": "gpt",
+        "value": "<15"
+      }
+    ]
+  },
+  {
+    "question_id": "65431",
+    "image": "DocVQA/spdocvqa_images/kycg0227_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the number of births mentioned?"
+      },
+      {
+        "from": "gpt",
+        "value": "25,000-50,000"
+      }
+    ]
+  }
+]

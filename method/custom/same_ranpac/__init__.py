@@ -1,0 +1,1 @@
+"""SAME-RanPAC method alias."""

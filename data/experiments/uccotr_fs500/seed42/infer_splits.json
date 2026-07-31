@@ -1,0 +1,92 @@
+{
+  "seed": 42,
+  "splits": [
+    {
+      "split_id": 0,
+      "seed": 42,
+      "split_seed": 10042,
+      "fs500_checkpoint_tasks": [
+        3,
+        4,
+        6,
+        7,
+        10,
+        11,
+        12,
+        18
+      ],
+      "full_checkpoint_tasks": [
+        0,
+        1,
+        2,
+        5,
+        8,
+        9,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "description": "Eval tasks [3, 4, 6, 7, 10, 11, 12, 18] with same_fs500 Task18 checkpoint; others with full same Task18 checkpoint."
+    },
+    {
+      "split_id": 1,
+      "seed": 42,
+      "split_seed": 10043,
+      "fs500_checkpoint_tasks": [
+        2,
+        4,
+        6,
+        8,
+        9,
+        10,
+        13,
+        14
+      ],
+      "full_checkpoint_tasks": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        11,
+        12,
+        15,
+        16,
+        17,
+        18
+      ],
+      "description": "Eval tasks [2, 4, 6, 8, 9, 10, 13, 14] with same_fs500 Task18 checkpoint; others with full same Task18 checkpoint."
+    },
+    {
+      "split_id": 2,
+      "seed": 42,
+      "split_seed": 10044,
+      "fs500_checkpoint_tasks": [
+        0,
+        1,
+        5,
+        6,
+        10,
+        11,
+        15,
+        16
+      ],
+      "full_checkpoint_tasks": [
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        12,
+        13,
+        14,
+        17,
+        18
+      ],
+      "description": "Eval tasks [0, 1, 5, 6, 10, 11, 15, 16] with same_fs500 Task18 checkpoint; others with full same Task18 checkpoint."
+    }
+  ]
+}

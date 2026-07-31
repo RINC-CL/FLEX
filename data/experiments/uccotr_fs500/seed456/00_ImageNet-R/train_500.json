@@ -1,0 +1,7002 @@
+[
+  {
+    "id": "n01443537/art_5.jpg",
+    "image": "ImageNet-R/train/n01443537/art_5.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Goldfish"
+      }
+    ]
+  },
+  {
+    "id": "n01443537/deviantart_1.jpg",
+    "image": "ImageNet-R/train/n01443537/deviantart_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Goldfish"
+      }
+    ]
+  },
+  {
+    "id": "n01484850/sketch_8.jpg",
+    "image": "ImageNet-R/train/n01484850/sketch_8.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Great white shark"
+      }
+    ]
+  },
+  {
+    "id": "n01484850/tattoo_16.jpg",
+    "image": "ImageNet-R/train/n01484850/tattoo_16.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Great white shark"
+      }
+    ]
+  },
+  {
+    "id": "n01484850/tattoo_26.jpg",
+    "image": "ImageNet-R/train/n01484850/tattoo_26.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Great white shark"
+      }
+    ]
+  },
+  {
+    "id": "n01484850/videogame_9.jpg",
+    "image": "ImageNet-R/train/n01484850/videogame_9.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Great white shark"
+      }
+    ]
+  },
+  {
+    "id": "n01494475/misc_15.jpg",
+    "image": "ImageNet-R/train/n01494475/misc_15.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hammerhead"
+      }
+    ]
+  },
+  {
+    "id": "n01494475/misc_44.jpg",
+    "image": "ImageNet-R/train/n01494475/misc_44.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hammerhead"
+      }
+    ]
+  },
+  {
+    "id": "n01494475/misc_54.jpg",
+    "image": "ImageNet-R/train/n01494475/misc_54.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hammerhead"
+      }
+    ]
+  },
+  {
+    "id": "n01494475/misc_64.jpg",
+    "image": "ImageNet-R/train/n01494475/misc_64.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hammerhead"
+      }
+    ]
+  },
+  {
+    "id": "n01494475/misc_79.jpg",
+    "image": "ImageNet-R/train/n01494475/misc_79.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hammerhead"
+      }
+    ]
+  },
+  {
+    "id": "n01514859/embroidery_15.jpg",
+    "image": "ImageNet-R/train/n01514859/embroidery_15.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hen"
+      }
+    ]
+  },
+  {
+    "id": "n01514859/painting_35.jpg",
+    "image": "ImageNet-R/train/n01514859/painting_35.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hen"
+      }
+    ]
+  },
+  {
+    "id": "n01514859/sticker_3.jpg",
+    "image": "ImageNet-R/train/n01514859/sticker_3.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hen"
+      }
+    ]
+  },
+  {
+    "id": "n01514859/toy_12.jpg",
+    "image": "ImageNet-R/train/n01514859/toy_12.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hen"
+      }
+    ]
+  },
+  {
+    "id": "n01514859/toy_17.jpg",
+    "image": "ImageNet-R/train/n01514859/toy_17.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hen"
+      }
+    ]
+  },
+  {
+    "id": "n01518878/cartoon_28.jpg",
+    "image": "ImageNet-R/train/n01518878/cartoon_28.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Ostrich"
+      }
+    ]
+  },
+  {
+    "id": "n01518878/deviantart_6.jpg",
+    "image": "ImageNet-R/train/n01518878/deviantart_6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Ostrich"
+      }
+    ]
+  },
+  {
+    "id": "n01518878/toy_9.jpg",
+    "image": "ImageNet-R/train/n01518878/toy_9.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Ostrich"
+      }
+    ]
+  },
+  {
+    "id": "n01531178/embroidery_4.jpg",
+    "image": "ImageNet-R/train/n01531178/embroidery_4.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Goldfinch"
+      }
+    ]
+  },
+  {
+    "id": "n01531178/painting_20.jpg",
+    "image": "ImageNet-R/train/n01531178/painting_20.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Goldfinch"
+      }
+    ]
+  },
+  {
+    "id": "n01534433/art_2.jpg",
+    "image": "ImageNet-R/train/n01534433/art_2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Junco"
+      }
+    ]
+  },
+  {
+    "id": "n01614925/cartoon_15.jpg",
+    "image": "ImageNet-R/train/n01614925/cartoon_15.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bald eagle"
+      }
+    ]
+  },
+  {
+    "id": "n01614925/painting_21.jpg",
+    "image": "ImageNet-R/train/n01614925/painting_21.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bald eagle"
+      }
+    ]
+  },
+  {
+    "id": "n01614925/painting_8.jpg",
+    "image": "ImageNet-R/train/n01614925/painting_8.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bald eagle"
+      }
+    ]
+  },
+  {
+    "id": "n01616318/cartoon_13.jpg",
+    "image": "ImageNet-R/train/n01616318/cartoon_13.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Vulture"
+      }
+    ]
+  },
+  {
+    "id": "n01616318/cartoon_29.jpg",
+    "image": "ImageNet-R/train/n01616318/cartoon_29.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Vulture"
+      }
+    ]
+  },
+  {
+    "id": "n01616318/deviantart_12.jpg",
+    "image": "ImageNet-R/train/n01616318/deviantart_12.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Vulture"
+      }
+    ]
+  },
+  {
+    "id": "n01616318/deviantart_24.jpg",
+    "image": "ImageNet-R/train/n01616318/deviantart_24.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Vulture"
+      }
+    ]
+  },
+  {
+    "id": "n01616318/misc_2.jpg",
+    "image": "ImageNet-R/train/n01616318/misc_2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Vulture"
+      }
+    ]
+  },
+  {
+    "id": "n01616318/sketch_13.jpg",
+    "image": "ImageNet-R/train/n01616318/sketch_13.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Vulture"
+      }
+    ]
+  },
+  {
+    "id": "n01616318/sketch_6.jpg",
+    "image": "ImageNet-R/train/n01616318/sketch_6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Vulture"
+      }
+    ]
+  },
+  {
+    "id": "n01616318/sketch_8.jpg",
+    "image": "ImageNet-R/train/n01616318/sketch_8.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Vulture"
+      }
+    ]
+  },
+  {
+    "id": "n01630670/art_6.jpg",
+    "image": "ImageNet-R/train/n01630670/art_6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Common newt"
+      }
+    ]
+  },
+  {
+    "id": "n01630670/painting_7.jpg",
+    "image": "ImageNet-R/train/n01630670/painting_7.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Common newt"
+      }
+    ]
+  },
+  {
+    "id": "n01630670/sculpture_2.jpg",
+    "image": "ImageNet-R/train/n01630670/sculpture_2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Common newt"
+      }
+    ]
+  },
+  {
+    "id": "n01632777/deviantart_18.jpg",
+    "image": "ImageNet-R/train/n01632777/deviantart_18.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Axolotl"
+      }
+    ]
+  },
+  {
+    "id": "n01632777/deviantart_5.jpg",
+    "image": "ImageNet-R/train/n01632777/deviantart_5.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Axolotl"
+      }
+    ]
+  },
+  {
+    "id": "n01632777/toy_18.jpg",
+    "image": "ImageNet-R/train/n01632777/toy_18.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Axolotl"
+      }
+    ]
+  },
+  {
+    "id": "n01632777/toy_27.jpg",
+    "image": "ImageNet-R/train/n01632777/toy_27.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Axolotl"
+      }
+    ]
+  },
+  {
+    "id": "n01644373/art_11.jpg",
+    "image": "ImageNet-R/train/n01644373/art_11.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Tree frog"
+      }
+    ]
+  },
+  {
+    "id": "n01677366/sketch_16.jpg",
+    "image": "ImageNet-R/train/n01677366/sketch_16.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Common iguana"
+      }
+    ]
+  },
+  {
+    "id": "n01694178/art_1.jpg",
+    "image": "ImageNet-R/train/n01694178/art_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "African chameleon"
+      }
+    ]
+  },
+  {
+    "id": "n01694178/art_10.jpg",
+    "image": "ImageNet-R/train/n01694178/art_10.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "African chameleon"
+      }
+    ]
+  },
+  {
+    "id": "n01748264/misc_13.jpg",
+    "image": "ImageNet-R/train/n01748264/misc_13.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Indian cobra"
+      }
+    ]
+  },
+  {
+    "id": "n01770393/art_4.jpg",
+    "image": "ImageNet-R/train/n01770393/art_4.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Scorpion"
+      }
+    ]
+  },
+  {
+    "id": "n01770393/cartoon_14.jpg",
+    "image": "ImageNet-R/train/n01770393/cartoon_14.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Scorpion"
+      }
+    ]
+  },
+  {
+    "id": "n01770393/deviantart_4.jpg",
+    "image": "ImageNet-R/train/n01770393/deviantart_4.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Scorpion"
+      }
+    ]
+  },
+  {
+    "id": "n01770393/graffiti_12.jpg",
+    "image": "ImageNet-R/train/n01770393/graffiti_12.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Scorpion"
+      }
+    ]
+  },
+  {
+    "id": "n01770393/graffiti_8.jpg",
+    "image": "ImageNet-R/train/n01770393/graffiti_8.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Scorpion"
+      }
+    ]
+  },
+  {
+    "id": "n01770393/sketch_10.jpg",
+    "image": "ImageNet-R/train/n01770393/sketch_10.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Scorpion"
+      }
+    ]
+  },
+  {
+    "id": "n01770393/tattoo_51.jpg",
+    "image": "ImageNet-R/train/n01770393/tattoo_51.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Scorpion"
+      }
+    ]
+  },
+  {
+    "id": "n01774750/sculpture_6.jpg",
+    "image": "ImageNet-R/train/n01774750/sculpture_6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Tarantula"
+      }
+    ]
+  },
+  {
+    "id": "n01774750/tattoo_1.jpg",
+    "image": "ImageNet-R/train/n01774750/tattoo_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Tarantula"
+      }
+    ]
+  },
+  {
+    "id": "n01784675/sketch_14.jpg",
+    "image": "ImageNet-R/train/n01784675/sketch_14.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Centipede"
+      }
+    ]
+  },
+  {
+    "id": "n01784675/sketch_7.jpg",
+    "image": "ImageNet-R/train/n01784675/sketch_7.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Centipede"
+      }
+    ]
+  },
+  {
+    "id": "n01784675/toy_4.jpg",
+    "image": "ImageNet-R/train/n01784675/toy_4.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Centipede"
+      }
+    ]
+  },
+  {
+    "id": "n01806143/graphic_2.jpg",
+    "image": "ImageNet-R/train/n01806143/graphic_2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Peacock"
+      }
+    ]
+  },
+  {
+    "id": "n01806143/graphic_8.jpg",
+    "image": "ImageNet-R/train/n01806143/graphic_8.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Peacock"
+      }
+    ]
+  },
+  {
+    "id": "n01806143/origami_7.jpg",
+    "image": "ImageNet-R/train/n01806143/origami_7.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Peacock"
+      }
+    ]
+  },
+  {
+    "id": "n01820546/toy_3.jpg",
+    "image": "ImageNet-R/train/n01820546/toy_3.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Lorikeet"
+      }
+    ]
+  },
+  {
+    "id": "n01833805/cartoon_2.jpg",
+    "image": "ImageNet-R/train/n01833805/cartoon_2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hummingbird"
+      }
+    ]
+  },
+  {
+    "id": "n01833805/deviantart_8.jpg",
+    "image": "ImageNet-R/train/n01833805/deviantart_8.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hummingbird"
+      }
+    ]
+  },
+  {
+    "id": "n01833805/graphic_1.jpg",
+    "image": "ImageNet-R/train/n01833805/graphic_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hummingbird"
+      }
+    ]
+  },
+  {
+    "id": "n01833805/painting_13.jpg",
+    "image": "ImageNet-R/train/n01833805/painting_13.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hummingbird"
+      }
+    ]
+  },
+  {
+    "id": "n01833805/painting_8.jpg",
+    "image": "ImageNet-R/train/n01833805/painting_8.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hummingbird"
+      }
+    ]
+  },
+  {
+    "id": "n01833805/sculpture_1.jpg",
+    "image": "ImageNet-R/train/n01833805/sculpture_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hummingbird"
+      }
+    ]
+  },
+  {
+    "id": "n01833805/sketch_20.jpg",
+    "image": "ImageNet-R/train/n01833805/sketch_20.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hummingbird"
+      }
+    ]
+  },
+  {
+    "id": "n01833805/tattoo_52.jpg",
+    "image": "ImageNet-R/train/n01833805/tattoo_52.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hummingbird"
+      }
+    ]
+  },
+  {
+    "id": "n01833805/tattoo_67.jpg",
+    "image": "ImageNet-R/train/n01833805/tattoo_67.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hummingbird"
+      }
+    ]
+  },
+  {
+    "id": "n01833805/tattoo_73.jpg",
+    "image": "ImageNet-R/train/n01833805/tattoo_73.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hummingbird"
+      }
+    ]
+  },
+  {
+    "id": "n01843383/deviantart_66.jpg",
+    "image": "ImageNet-R/train/n01843383/deviantart_66.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Toucan"
+      }
+    ]
+  },
+  {
+    "id": "n01843383/sketch_18.jpg",
+    "image": "ImageNet-R/train/n01843383/sketch_18.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Toucan"
+      }
+    ]
+  },
+  {
+    "id": "n01847000/misc_13.jpg",
+    "image": "ImageNet-R/train/n01847000/misc_13.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Drake"
+      }
+    ]
+  },
+  {
+    "id": "n01855672/misc_9.jpg",
+    "image": "ImageNet-R/train/n01855672/misc_9.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Goose"
+      }
+    ]
+  },
+  {
+    "id": "n01855672/sketch_14.jpg",
+    "image": "ImageNet-R/train/n01855672/sketch_14.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Goose"
+      }
+    ]
+  },
+  {
+    "id": "n01855672/sketch_21.jpg",
+    "image": "ImageNet-R/train/n01855672/sketch_21.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Goose"
+      }
+    ]
+  },
+  {
+    "id": "n01860187/embroidery_1.jpg",
+    "image": "ImageNet-R/train/n01860187/embroidery_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Black swan"
+      }
+    ]
+  },
+  {
+    "id": "n01882714/painting_19.jpg",
+    "image": "ImageNet-R/train/n01882714/painting_19.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Koala"
+      }
+    ]
+  },
+  {
+    "id": "n01882714/painting_29.jpg",
+    "image": "ImageNet-R/train/n01882714/painting_29.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Koala"
+      }
+    ]
+  },
+  {
+    "id": "n01882714/toy_16.jpg",
+    "image": "ImageNet-R/train/n01882714/toy_16.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Koala"
+      }
+    ]
+  },
+  {
+    "id": "n01882714/toy_23.jpg",
+    "image": "ImageNet-R/train/n01882714/toy_23.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Koala"
+      }
+    ]
+  },
+  {
+    "id": "n01882714/toy_8.jpg",
+    "image": "ImageNet-R/train/n01882714/toy_8.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Koala"
+      }
+    ]
+  },
+  {
+    "id": "n01910747/cartoon_5.jpg",
+    "image": "ImageNet-R/train/n01910747/cartoon_5.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Jellyfish"
+      }
+    ]
+  },
+  {
+    "id": "n01910747/embroidery_13.jpg",
+    "image": "ImageNet-R/train/n01910747/embroidery_13.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Jellyfish"
+      }
+    ]
+  },
+  {
+    "id": "n01910747/misc_3.jpg",
+    "image": "ImageNet-R/train/n01910747/misc_3.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Jellyfish"
+      }
+    ]
+  },
+  {
+    "id": "n01910747/painting_4.jpg",
+    "image": "ImageNet-R/train/n01910747/painting_4.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Jellyfish"
+      }
+    ]
+  },
+  {
+    "id": "n01910747/tattoo_34.jpg",
+    "image": "ImageNet-R/train/n01910747/tattoo_34.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Jellyfish"
+      }
+    ]
+  },
+  {
+    "id": "n01910747/tattoo_56.jpg",
+    "image": "ImageNet-R/train/n01910747/tattoo_56.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Jellyfish"
+      }
+    ]
+  },
+  {
+    "id": "n01944390/misc_12.jpg",
+    "image": "ImageNet-R/train/n01944390/misc_12.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Snail"
+      }
+    ]
+  },
+  {
+    "id": "n01944390/misc_124.jpg",
+    "image": "ImageNet-R/train/n01944390/misc_124.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Snail"
+      }
+    ]
+  },
+  {
+    "id": "n01944390/misc_133.jpg",
+    "image": "ImageNet-R/train/n01944390/misc_133.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Snail"
+      }
+    ]
+  },
+  {
+    "id": "n01944390/misc_30.jpg",
+    "image": "ImageNet-R/train/n01944390/misc_30.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Snail"
+      }
+    ]
+  },
+  {
+    "id": "n01944390/misc_58.jpg",
+    "image": "ImageNet-R/train/n01944390/misc_58.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Snail"
+      }
+    ]
+  },
+  {
+    "id": "n01944390/misc_92.jpg",
+    "image": "ImageNet-R/train/n01944390/misc_92.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Snail"
+      }
+    ]
+  },
+  {
+    "id": "n01944390/sketch_14.jpg",
+    "image": "ImageNet-R/train/n01944390/sketch_14.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Snail"
+      }
+    ]
+  },
+  {
+    "id": "n01944390/tattoo_20.jpg",
+    "image": "ImageNet-R/train/n01944390/tattoo_20.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Snail"
+      }
+    ]
+  },
+  {
+    "id": "n01944390/tattoo_38.jpg",
+    "image": "ImageNet-R/train/n01944390/tattoo_38.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Snail"
+      }
+    ]
+  },
+  {
+    "id": "n01944390/tattoo_6.jpg",
+    "image": "ImageNet-R/train/n01944390/tattoo_6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Snail"
+      }
+    ]
+  },
+  {
+    "id": "n01986214/origami_0.jpg",
+    "image": "ImageNet-R/train/n01986214/origami_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hermit crab"
+      }
+    ]
+  },
+  {
+    "id": "n01986214/sculpture_0.jpg",
+    "image": "ImageNet-R/train/n01986214/sculpture_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hermit crab"
+      }
+    ]
+  },
+  {
+    "id": "n02007558/art_1.jpg",
+    "image": "ImageNet-R/train/n02007558/art_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Flamingo"
+      }
+    ]
+  },
+  {
+    "id": "n02007558/art_19.jpg",
+    "image": "ImageNet-R/train/n02007558/art_19.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Flamingo"
+      }
+    ]
+  },
+  {
+    "id": "n02007558/art_28.jpg",
+    "image": "ImageNet-R/train/n02007558/art_28.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Flamingo"
+      }
+    ]
+  },
+  {
+    "id": "n02007558/graphic_20.jpg",
+    "image": "ImageNet-R/train/n02007558/graphic_20.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Flamingo"
+      }
+    ]
+  },
+  {
+    "id": "n02007558/painting_22.jpg",
+    "image": "ImageNet-R/train/n02007558/painting_22.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Flamingo"
+      }
+    ]
+  },
+  {
+    "id": "n02007558/tattoo_52.jpg",
+    "image": "ImageNet-R/train/n02007558/tattoo_52.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Flamingo"
+      }
+    ]
+  },
+  {
+    "id": "n02009912/misc_37.jpg",
+    "image": "ImageNet-R/train/n02009912/misc_37.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "American egret"
+      }
+    ]
+  },
+  {
+    "id": "n02009912/sketch_14.jpg",
+    "image": "ImageNet-R/train/n02009912/sketch_14.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "American egret"
+      }
+    ]
+  },
+  {
+    "id": "n02051845/art_1.jpg",
+    "image": "ImageNet-R/train/n02051845/art_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pelican"
+      }
+    ]
+  },
+  {
+    "id": "n02051845/deviantart_1.jpg",
+    "image": "ImageNet-R/train/n02051845/deviantart_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pelican"
+      }
+    ]
+  },
+  {
+    "id": "n02066245/art_8.jpg",
+    "image": "ImageNet-R/train/n02066245/art_8.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Grey whale"
+      }
+    ]
+  },
+  {
+    "id": "n02066245/misc_0.jpg",
+    "image": "ImageNet-R/train/n02066245/misc_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Grey whale"
+      }
+    ]
+  },
+  {
+    "id": "n02066245/painting_1.jpg",
+    "image": "ImageNet-R/train/n02066245/painting_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Grey whale"
+      }
+    ]
+  },
+  {
+    "id": "n02066245/painting_11.jpg",
+    "image": "ImageNet-R/train/n02066245/painting_11.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Grey whale"
+      }
+    ]
+  },
+  {
+    "id": "n02066245/toy_2.jpg",
+    "image": "ImageNet-R/train/n02066245/toy_2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Grey whale"
+      }
+    ]
+  },
+  {
+    "id": "n02071294/videogame_0.jpg",
+    "image": "ImageNet-R/train/n02071294/videogame_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Killer whale"
+      }
+    ]
+  },
+  {
+    "id": "n02085620/misc_1.jpg",
+    "image": "ImageNet-R/train/n02085620/misc_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Chihuahua"
+      }
+    ]
+  },
+  {
+    "id": "n02085620/misc_20.jpg",
+    "image": "ImageNet-R/train/n02085620/misc_20.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Chihuahua"
+      }
+    ]
+  },
+  {
+    "id": "n02085620/misc_39.jpg",
+    "image": "ImageNet-R/train/n02085620/misc_39.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Chihuahua"
+      }
+    ]
+  },
+  {
+    "id": "n02086240/misc_14.jpg",
+    "image": "ImageNet-R/train/n02086240/misc_14.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Shih-tzu"
+      }
+    ]
+  },
+  {
+    "id": "n02086240/misc_25.jpg",
+    "image": "ImageNet-R/train/n02086240/misc_25.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Shih-tzu"
+      }
+    ]
+  },
+  {
+    "id": "n02086240/misc_42.jpg",
+    "image": "ImageNet-R/train/n02086240/misc_42.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Shih-tzu"
+      }
+    ]
+  },
+  {
+    "id": "n02086240/sketch_11.jpg",
+    "image": "ImageNet-R/train/n02086240/sketch_11.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Shih-tzu"
+      }
+    ]
+  },
+  {
+    "id": "n02086240/sketch_4.jpg",
+    "image": "ImageNet-R/train/n02086240/sketch_4.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Shih-tzu"
+      }
+    ]
+  },
+  {
+    "id": "n02086240/sketch_8.jpg",
+    "image": "ImageNet-R/train/n02086240/sketch_8.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Shih-tzu"
+      }
+    ]
+  },
+  {
+    "id": "n02088094/sketch_19.jpg",
+    "image": "ImageNet-R/train/n02088094/sketch_19.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Afghan hound"
+      }
+    ]
+  },
+  {
+    "id": "n02088238/misc_102.jpg",
+    "image": "ImageNet-R/train/n02088238/misc_102.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Basset"
+      }
+    ]
+  },
+  {
+    "id": "n02088238/misc_112.jpg",
+    "image": "ImageNet-R/train/n02088238/misc_112.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Basset"
+      }
+    ]
+  },
+  {
+    "id": "n02088238/misc_77.jpg",
+    "image": "ImageNet-R/train/n02088238/misc_77.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Basset"
+      }
+    ]
+  },
+  {
+    "id": "n02088238/misc_84.jpg",
+    "image": "ImageNet-R/train/n02088238/misc_84.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Basset"
+      }
+    ]
+  },
+  {
+    "id": "n02088238/sketch_22.jpg",
+    "image": "ImageNet-R/train/n02088238/sketch_22.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Basset"
+      }
+    ]
+  },
+  {
+    "id": "n02088364/misc_35.jpg",
+    "image": "ImageNet-R/train/n02088364/misc_35.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Beagle"
+      }
+    ]
+  },
+  {
+    "id": "n02088364/sketch_1.jpg",
+    "image": "ImageNet-R/train/n02088364/sketch_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Beagle"
+      }
+    ]
+  },
+  {
+    "id": "n02088364/sketch_9.jpg",
+    "image": "ImageNet-R/train/n02088364/sketch_9.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Beagle"
+      }
+    ]
+  },
+  {
+    "id": "n02091032/misc_3.jpg",
+    "image": "ImageNet-R/train/n02091032/misc_3.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Italian greyhound"
+      }
+    ]
+  },
+  {
+    "id": "n02091032/sketch_6.jpg",
+    "image": "ImageNet-R/train/n02091032/sketch_6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Italian greyhound"
+      }
+    ]
+  },
+  {
+    "id": "n02091134/misc_10.jpg",
+    "image": "ImageNet-R/train/n02091134/misc_10.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Whippet"
+      }
+    ]
+  },
+  {
+    "id": "n02091134/misc_35.jpg",
+    "image": "ImageNet-R/train/n02091134/misc_35.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Whippet"
+      }
+    ]
+  },
+  {
+    "id": "n02091134/sketch_10.jpg",
+    "image": "ImageNet-R/train/n02091134/sketch_10.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Whippet"
+      }
+    ]
+  },
+  {
+    "id": "n02094433/misc_2.jpg",
+    "image": "ImageNet-R/train/n02094433/misc_2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Yorkshire terrier"
+      }
+    ]
+  },
+  {
+    "id": "n02094433/sketch_0.jpg",
+    "image": "ImageNet-R/train/n02094433/sketch_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Yorkshire terrier"
+      }
+    ]
+  },
+  {
+    "id": "n02096585/misc_146.jpg",
+    "image": "ImageNet-R/train/n02096585/misc_146.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Boston bull"
+      }
+    ]
+  },
+  {
+    "id": "n02096585/misc_162.jpg",
+    "image": "ImageNet-R/train/n02096585/misc_162.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Boston bull"
+      }
+    ]
+  },
+  {
+    "id": "n02096585/misc_197.jpg",
+    "image": "ImageNet-R/train/n02096585/misc_197.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Boston bull"
+      }
+    ]
+  },
+  {
+    "id": "n02096585/misc_78.jpg",
+    "image": "ImageNet-R/train/n02096585/misc_78.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Boston bull"
+      }
+    ]
+  },
+  {
+    "id": "n02096585/tattoo_0.jpg",
+    "image": "ImageNet-R/train/n02096585/tattoo_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Boston bull"
+      }
+    ]
+  },
+  {
+    "id": "n02097298/misc_15.jpg",
+    "image": "ImageNet-R/train/n02097298/misc_15.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Scotch terrier"
+      }
+    ]
+  },
+  {
+    "id": "n02097298/misc_50.jpg",
+    "image": "ImageNet-R/train/n02097298/misc_50.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Scotch terrier"
+      }
+    ]
+  },
+  {
+    "id": "n02099601/misc_4.jpg",
+    "image": "ImageNet-R/train/n02099601/misc_4.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Golden retriever"
+      }
+    ]
+  },
+  {
+    "id": "n02099712/misc_36.jpg",
+    "image": "ImageNet-R/train/n02099712/misc_36.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Labrador retriever"
+      }
+    ]
+  },
+  {
+    "id": "n02099712/misc_46.jpg",
+    "image": "ImageNet-R/train/n02099712/misc_46.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Labrador retriever"
+      }
+    ]
+  },
+  {
+    "id": "n02102318/misc_10.jpg",
+    "image": "ImageNet-R/train/n02102318/misc_10.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Cocker spaniel"
+      }
+    ]
+  },
+  {
+    "id": "n02102318/misc_31.jpg",
+    "image": "ImageNet-R/train/n02102318/misc_31.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Cocker spaniel"
+      }
+    ]
+  },
+  {
+    "id": "n02106030/art_0.jpg",
+    "image": "ImageNet-R/train/n02106030/art_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Collie"
+      }
+    ]
+  },
+  {
+    "id": "n02106030/cartoon_2.jpg",
+    "image": "ImageNet-R/train/n02106030/cartoon_2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Collie"
+      }
+    ]
+  },
+  {
+    "id": "n02106030/sketch_4.jpg",
+    "image": "ImageNet-R/train/n02106030/sketch_4.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Collie"
+      }
+    ]
+  },
+  {
+    "id": "n02106166/painting_5.jpg",
+    "image": "ImageNet-R/train/n02106166/painting_5.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Border collie"
+      }
+    ]
+  },
+  {
+    "id": "n02106550/sketch_12.jpg",
+    "image": "ImageNet-R/train/n02106550/sketch_12.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Rottweiler"
+      }
+    ]
+  },
+  {
+    "id": "n02106662/misc_1.jpg",
+    "image": "ImageNet-R/train/n02106662/misc_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "German shepherd"
+      }
+    ]
+  },
+  {
+    "id": "n02106662/misc_52.jpg",
+    "image": "ImageNet-R/train/n02106662/misc_52.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "German shepherd"
+      }
+    ]
+  },
+  {
+    "id": "n02108915/misc_111.jpg",
+    "image": "ImageNet-R/train/n02108915/misc_111.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "French bulldog"
+      }
+    ]
+  },
+  {
+    "id": "n02108915/sketch_9.jpg",
+    "image": "ImageNet-R/train/n02108915/sketch_9.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "French bulldog"
+      }
+    ]
+  },
+  {
+    "id": "n02110185/origami_0.jpg",
+    "image": "ImageNet-R/train/n02110185/origami_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Siberian husky"
+      }
+    ]
+  },
+  {
+    "id": "n02110185/painting_25.jpg",
+    "image": "ImageNet-R/train/n02110185/painting_25.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Siberian husky"
+      }
+    ]
+  },
+  {
+    "id": "n02110341/misc_18.jpg",
+    "image": "ImageNet-R/train/n02110341/misc_18.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Dalmatian"
+      }
+    ]
+  },
+  {
+    "id": "n02110341/misc_49.jpg",
+    "image": "ImageNet-R/train/n02110341/misc_49.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Dalmatian"
+      }
+    ]
+  },
+  {
+    "id": "n02110341/misc_73.jpg",
+    "image": "ImageNet-R/train/n02110341/misc_73.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Dalmatian"
+      }
+    ]
+  },
+  {
+    "id": "n02110958/art_16.jpg",
+    "image": "ImageNet-R/train/n02110958/art_16.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pug"
+      }
+    ]
+  },
+  {
+    "id": "n02110958/painting_13.jpg",
+    "image": "ImageNet-R/train/n02110958/painting_13.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pug"
+      }
+    ]
+  },
+  {
+    "id": "n02110958/painting_30.jpg",
+    "image": "ImageNet-R/train/n02110958/painting_30.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pug"
+      }
+    ]
+  },
+  {
+    "id": "n02110958/painting_49.jpg",
+    "image": "ImageNet-R/train/n02110958/painting_49.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pug"
+      }
+    ]
+  },
+  {
+    "id": "n02112018/misc_27.jpg",
+    "image": "ImageNet-R/train/n02112018/misc_27.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pomeranian"
+      }
+    ]
+  },
+  {
+    "id": "n02112018/misc_41.jpg",
+    "image": "ImageNet-R/train/n02112018/misc_41.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pomeranian"
+      }
+    ]
+  },
+  {
+    "id": "n02113023/sketch_14.jpg",
+    "image": "ImageNet-R/train/n02113023/sketch_14.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pembroke"
+      }
+    ]
+  },
+  {
+    "id": "n02113624/misc_20.jpg",
+    "image": "ImageNet-R/train/n02113624/misc_20.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Toy poodle"
+      }
+    ]
+  },
+  {
+    "id": "n02114367/misc_44.jpg",
+    "image": "ImageNet-R/train/n02114367/misc_44.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Timber wolf"
+      }
+    ]
+  },
+  {
+    "id": "n02114367/misc_65.jpg",
+    "image": "ImageNet-R/train/n02114367/misc_65.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Timber wolf"
+      }
+    ]
+  },
+  {
+    "id": "n02114367/sketch_19.jpg",
+    "image": "ImageNet-R/train/n02114367/sketch_19.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Timber wolf"
+      }
+    ]
+  },
+  {
+    "id": "n02117135/graffiti_3.jpg",
+    "image": "ImageNet-R/train/n02117135/graffiti_3.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hyena"
+      }
+    ]
+  },
+  {
+    "id": "n02117135/graphic_1.jpg",
+    "image": "ImageNet-R/train/n02117135/graphic_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hyena"
+      }
+    ]
+  },
+  {
+    "id": "n02117135/tattoo_8.jpg",
+    "image": "ImageNet-R/train/n02117135/tattoo_8.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hyena"
+      }
+    ]
+  },
+  {
+    "id": "n02119022/misc_44.jpg",
+    "image": "ImageNet-R/train/n02119022/misc_44.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Red fox"
+      }
+    ]
+  },
+  {
+    "id": "n02119022/misc_59.jpg",
+    "image": "ImageNet-R/train/n02119022/misc_59.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Red fox"
+      }
+    ]
+  },
+  {
+    "id": "n02119022/misc_82.jpg",
+    "image": "ImageNet-R/train/n02119022/misc_82.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Red fox"
+      }
+    ]
+  },
+  {
+    "id": "n02119022/tattoo_6.jpg",
+    "image": "ImageNet-R/train/n02119022/tattoo_6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Red fox"
+      }
+    ]
+  },
+  {
+    "id": "n02123045/art_4.jpg",
+    "image": "ImageNet-R/train/n02123045/art_4.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Tabby"
+      }
+    ]
+  },
+  {
+    "id": "n02128385/sketch_6.jpg",
+    "image": "ImageNet-R/train/n02128385/sketch_6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Leopard"
+      }
+    ]
+  },
+  {
+    "id": "n02128757/sketch_23.jpg",
+    "image": "ImageNet-R/train/n02128757/sketch_23.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Snow leopard"
+      }
+    ]
+  },
+  {
+    "id": "n02128757/sketch_7.jpg",
+    "image": "ImageNet-R/train/n02128757/sketch_7.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Snow leopard"
+      }
+    ]
+  },
+  {
+    "id": "n02129165/cartoon_10.jpg",
+    "image": "ImageNet-R/train/n02129165/cartoon_10.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Lion"
+      }
+    ]
+  },
+  {
+    "id": "n02129165/painting_7.jpg",
+    "image": "ImageNet-R/train/n02129165/painting_7.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Lion"
+      }
+    ]
+  },
+  {
+    "id": "n02129165/sketch_9.jpg",
+    "image": "ImageNet-R/train/n02129165/sketch_9.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Lion"
+      }
+    ]
+  },
+  {
+    "id": "n02129165/tattoo_18.jpg",
+    "image": "ImageNet-R/train/n02129165/tattoo_18.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Lion"
+      }
+    ]
+  },
+  {
+    "id": "n02129165/tattoo_36.jpg",
+    "image": "ImageNet-R/train/n02129165/tattoo_36.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Lion"
+      }
+    ]
+  },
+  {
+    "id": "n02129165/tattoo_46.jpg",
+    "image": "ImageNet-R/train/n02129165/tattoo_46.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Lion"
+      }
+    ]
+  },
+  {
+    "id": "n02129165/toy_19.jpg",
+    "image": "ImageNet-R/train/n02129165/toy_19.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Lion"
+      }
+    ]
+  },
+  {
+    "id": "n02129165/toy_6.jpg",
+    "image": "ImageNet-R/train/n02129165/toy_6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Lion"
+      }
+    ]
+  },
+  {
+    "id": "n02129604/cartoon_6.jpg",
+    "image": "ImageNet-R/train/n02129604/cartoon_6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Tiger"
+      }
+    ]
+  },
+  {
+    "id": "n02129604/misc_0.jpg",
+    "image": "ImageNet-R/train/n02129604/misc_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Tiger"
+      }
+    ]
+  },
+  {
+    "id": "n02129604/painting_1.jpg",
+    "image": "ImageNet-R/train/n02129604/painting_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Tiger"
+      }
+    ]
+  },
+  {
+    "id": "n02134084/misc_150.jpg",
+    "image": "ImageNet-R/train/n02134084/misc_150.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Ice bear"
+      }
+    ]
+  },
+  {
+    "id": "n02138441/cartoon_10.jpg",
+    "image": "ImageNet-R/train/n02138441/cartoon_10.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Meerkat"
+      }
+    ]
+  },
+  {
+    "id": "n02138441/painting_31.jpg",
+    "image": "ImageNet-R/train/n02138441/painting_31.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Meerkat"
+      }
+    ]
+  },
+  {
+    "id": "n02165456/painting_11.jpg",
+    "image": "ImageNet-R/train/n02165456/painting_11.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Ladybug"
+      }
+    ]
+  },
+  {
+    "id": "n02190166/origami_1.jpg",
+    "image": "ImageNet-R/train/n02190166/origami_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Fly"
+      }
+    ]
+  },
+  {
+    "id": "n02206856/art_4.jpg",
+    "image": "ImageNet-R/train/n02206856/art_4.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bee"
+      }
+    ]
+  },
+  {
+    "id": "n02206856/graffiti_27.jpg",
+    "image": "ImageNet-R/train/n02206856/graffiti_27.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bee"
+      }
+    ]
+  },
+  {
+    "id": "n02206856/misc_10.jpg",
+    "image": "ImageNet-R/train/n02206856/misc_10.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bee"
+      }
+    ]
+  },
+  {
+    "id": "n02206856/misc_17.jpg",
+    "image": "ImageNet-R/train/n02206856/misc_17.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bee"
+      }
+    ]
+  },
+  {
+    "id": "n02206856/sculpture_9.jpg",
+    "image": "ImageNet-R/train/n02206856/sculpture_9.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bee"
+      }
+    ]
+  },
+  {
+    "id": "n02219486/cartoon_2.jpg",
+    "image": "ImageNet-R/train/n02219486/cartoon_2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Ant"
+      }
+    ]
+  },
+  {
+    "id": "n02219486/cartoon_4.jpg",
+    "image": "ImageNet-R/train/n02219486/cartoon_4.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Ant"
+      }
+    ]
+  },
+  {
+    "id": "n02219486/painting_6.jpg",
+    "image": "ImageNet-R/train/n02219486/painting_6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Ant"
+      }
+    ]
+  },
+  {
+    "id": "n02226429/cartoon_6.jpg",
+    "image": "ImageNet-R/train/n02226429/cartoon_6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Grasshopper"
+      }
+    ]
+  },
+  {
+    "id": "n02226429/cartoon_9.jpg",
+    "image": "ImageNet-R/train/n02226429/cartoon_9.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Grasshopper"
+      }
+    ]
+  },
+  {
+    "id": "n02226429/sketch_16.jpg",
+    "image": "ImageNet-R/train/n02226429/sketch_16.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Grasshopper"
+      }
+    ]
+  },
+  {
+    "id": "n02226429/sketch_20.jpg",
+    "image": "ImageNet-R/train/n02226429/sketch_20.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Grasshopper"
+      }
+    ]
+  },
+  {
+    "id": "n02226429/sticker_1.jpg",
+    "image": "ImageNet-R/train/n02226429/sticker_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Grasshopper"
+      }
+    ]
+  },
+  {
+    "id": "n02233338/misc_18.jpg",
+    "image": "ImageNet-R/train/n02233338/misc_18.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Cockroach"
+      }
+    ]
+  },
+  {
+    "id": "n02233338/misc_25.jpg",
+    "image": "ImageNet-R/train/n02233338/misc_25.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Cockroach"
+      }
+    ]
+  },
+  {
+    "id": "n02233338/misc_37.jpg",
+    "image": "ImageNet-R/train/n02233338/misc_37.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Cockroach"
+      }
+    ]
+  },
+  {
+    "id": "n02236044/cartoon_29.jpg",
+    "image": "ImageNet-R/train/n02236044/cartoon_29.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Mantis"
+      }
+    ]
+  },
+  {
+    "id": "n02236044/tattoo_17.jpg",
+    "image": "ImageNet-R/train/n02236044/tattoo_17.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Mantis"
+      }
+    ]
+  },
+  {
+    "id": "n02268443/misc_122.jpg",
+    "image": "ImageNet-R/train/n02268443/misc_122.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "\"dragonfly"
+      }
+    ]
+  },
+  {
+    "id": "n02268443/misc_13.jpg",
+    "image": "ImageNet-R/train/n02268443/misc_13.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "\"dragonfly"
+      }
+    ]
+  },
+  {
+    "id": "n02268443/misc_74.jpg",
+    "image": "ImageNet-R/train/n02268443/misc_74.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "\"dragonfly"
+      }
+    ]
+  },
+  {
+    "id": "n02279972/painting_14.jpg",
+    "image": "ImageNet-R/train/n02279972/painting_14.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Monarch"
+      }
+    ]
+  },
+  {
+    "id": "n02317335/embroidery_11.jpg",
+    "image": "ImageNet-R/train/n02317335/embroidery_11.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Starfish"
+      }
+    ]
+  },
+  {
+    "id": "n02317335/toy_8.jpg",
+    "image": "ImageNet-R/train/n02317335/toy_8.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Starfish"
+      }
+    ]
+  },
+  {
+    "id": "n02325366/misc_33.jpg",
+    "image": "ImageNet-R/train/n02325366/misc_33.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Wood rabbit"
+      }
+    ]
+  },
+  {
+    "id": "n02325366/sketch_16.jpg",
+    "image": "ImageNet-R/train/n02325366/sketch_16.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Wood rabbit"
+      }
+    ]
+  },
+  {
+    "id": "n02325366/sketch_21.jpg",
+    "image": "ImageNet-R/train/n02325366/sketch_21.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Wood rabbit"
+      }
+    ]
+  },
+  {
+    "id": "n02346627/cartoon_11.jpg",
+    "image": "ImageNet-R/train/n02346627/cartoon_11.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Porcupine"
+      }
+    ]
+  },
+  {
+    "id": "n02346627/cartoon_16.jpg",
+    "image": "ImageNet-R/train/n02346627/cartoon_16.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Porcupine"
+      }
+    ]
+  },
+  {
+    "id": "n02363005/cartoon_5.jpg",
+    "image": "ImageNet-R/train/n02363005/cartoon_5.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Beaver"
+      }
+    ]
+  },
+  {
+    "id": "n02363005/origami_3.jpg",
+    "image": "ImageNet-R/train/n02363005/origami_3.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Beaver"
+      }
+    ]
+  },
+  {
+    "id": "n02363005/sculpture_0.jpg",
+    "image": "ImageNet-R/train/n02363005/sculpture_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Beaver"
+      }
+    ]
+  },
+  {
+    "id": "n02364673/cartoon_12.jpg",
+    "image": "ImageNet-R/train/n02364673/cartoon_12.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Guinea pig"
+      }
+    ]
+  },
+  {
+    "id": "n02391049/misc_23.jpg",
+    "image": "ImageNet-R/train/n02391049/misc_23.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Zebra"
+      }
+    ]
+  },
+  {
+    "id": "n02391049/misc_85.jpg",
+    "image": "ImageNet-R/train/n02391049/misc_85.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Zebra"
+      }
+    ]
+  },
+  {
+    "id": "n02395406/cartoon_29.jpg",
+    "image": "ImageNet-R/train/n02395406/cartoon_29.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hog"
+      }
+    ]
+  },
+  {
+    "id": "n02395406/sketch_15.jpg",
+    "image": "ImageNet-R/train/n02395406/sketch_15.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hog"
+      }
+    ]
+  },
+  {
+    "id": "n02395406/toy_18.jpg",
+    "image": "ImageNet-R/train/n02395406/toy_18.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hog"
+      }
+    ]
+  },
+  {
+    "id": "n02395406/toy_20.jpg",
+    "image": "ImageNet-R/train/n02395406/toy_20.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hog"
+      }
+    ]
+  },
+  {
+    "id": "n02410509/graffiti_9.jpg",
+    "image": "ImageNet-R/train/n02410509/graffiti_9.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bison"
+      }
+    ]
+  },
+  {
+    "id": "n02410509/painting_16.jpg",
+    "image": "ImageNet-R/train/n02410509/painting_16.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bison"
+      }
+    ]
+  },
+  {
+    "id": "n02410509/painting_19.jpg",
+    "image": "ImageNet-R/train/n02410509/painting_19.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bison"
+      }
+    ]
+  },
+  {
+    "id": "n02410509/painting_3.jpg",
+    "image": "ImageNet-R/train/n02410509/painting_3.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bison"
+      }
+    ]
+  },
+  {
+    "id": "n02410509/sculpture_35.jpg",
+    "image": "ImageNet-R/train/n02410509/sculpture_35.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bison"
+      }
+    ]
+  },
+  {
+    "id": "n02410509/sketch_13.jpg",
+    "image": "ImageNet-R/train/n02410509/sketch_13.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bison"
+      }
+    ]
+  },
+  {
+    "id": "n02410509/sticker_0.jpg",
+    "image": "ImageNet-R/train/n02410509/sticker_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bison"
+      }
+    ]
+  },
+  {
+    "id": "n02423022/graphic_2.jpg",
+    "image": "ImageNet-R/train/n02423022/graphic_2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Gazelle"
+      }
+    ]
+  },
+  {
+    "id": "n02423022/painting_8.jpg",
+    "image": "ImageNet-R/train/n02423022/painting_8.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Gazelle"
+      }
+    ]
+  },
+  {
+    "id": "n02437616/sketch_15.jpg",
+    "image": "ImageNet-R/train/n02437616/sketch_15.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Llama"
+      }
+    ]
+  },
+  {
+    "id": "n02437616/tattoo_2.jpg",
+    "image": "ImageNet-R/train/n02437616/tattoo_2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Llama"
+      }
+    ]
+  },
+  {
+    "id": "n02445715/cartoon_32.jpg",
+    "image": "ImageNet-R/train/n02445715/cartoon_32.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Skunk"
+      }
+    ]
+  },
+  {
+    "id": "n02447366/cartoon_15.jpg",
+    "image": "ImageNet-R/train/n02447366/cartoon_15.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Badger"
+      }
+    ]
+  },
+  {
+    "id": "n02447366/embroidery_1.jpg",
+    "image": "ImageNet-R/train/n02447366/embroidery_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Badger"
+      }
+    ]
+  },
+  {
+    "id": "n02447366/graphic_1.jpg",
+    "image": "ImageNet-R/train/n02447366/graphic_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Badger"
+      }
+    ]
+  },
+  {
+    "id": "n02480495/art_12.jpg",
+    "image": "ImageNet-R/train/n02480495/art_12.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Orangutan"
+      }
+    ]
+  },
+  {
+    "id": "n02480495/misc_2.jpg",
+    "image": "ImageNet-R/train/n02480495/misc_2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Orangutan"
+      }
+    ]
+  },
+  {
+    "id": "n02480495/painting_22.jpg",
+    "image": "ImageNet-R/train/n02480495/painting_22.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Orangutan"
+      }
+    ]
+  },
+  {
+    "id": "n02480495/tattoo_1.jpg",
+    "image": "ImageNet-R/train/n02480495/tattoo_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Orangutan"
+      }
+    ]
+  },
+  {
+    "id": "n02480495/toy_3.jpg",
+    "image": "ImageNet-R/train/n02480495/toy_3.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Orangutan"
+      }
+    ]
+  },
+  {
+    "id": "n02480855/painting_7.jpg",
+    "image": "ImageNet-R/train/n02480855/painting_7.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Gorilla"
+      }
+    ]
+  },
+  {
+    "id": "n02480855/tattoo_45.jpg",
+    "image": "ImageNet-R/train/n02480855/tattoo_45.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Gorilla"
+      }
+    ]
+  },
+  {
+    "id": "n02480855/toy_1.jpg",
+    "image": "ImageNet-R/train/n02480855/toy_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Gorilla"
+      }
+    ]
+  },
+  {
+    "id": "n02481823/cartoon_11.jpg",
+    "image": "ImageNet-R/train/n02481823/cartoon_11.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Chimpanzee"
+      }
+    ]
+  },
+  {
+    "id": "n02481823/cartoon_17.jpg",
+    "image": "ImageNet-R/train/n02481823/cartoon_17.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Chimpanzee"
+      }
+    ]
+  },
+  {
+    "id": "n02481823/deviantart_3.jpg",
+    "image": "ImageNet-R/train/n02481823/deviantart_3.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Chimpanzee"
+      }
+    ]
+  },
+  {
+    "id": "n02483362/sketch_1.jpg",
+    "image": "ImageNet-R/train/n02483362/sketch_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Gibbon"
+      }
+    ]
+  },
+  {
+    "id": "n02483362/sticker_1.jpg",
+    "image": "ImageNet-R/train/n02483362/sticker_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Gibbon"
+      }
+    ]
+  },
+  {
+    "id": "n02486410/cartoon_22.jpg",
+    "image": "ImageNet-R/train/n02486410/cartoon_22.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Baboon"
+      }
+    ]
+  },
+  {
+    "id": "n02486410/cartoon_26.jpg",
+    "image": "ImageNet-R/train/n02486410/cartoon_26.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Baboon"
+      }
+    ]
+  },
+  {
+    "id": "n02486410/sculpture_13.jpg",
+    "image": "ImageNet-R/train/n02486410/sculpture_13.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Baboon"
+      }
+    ]
+  },
+  {
+    "id": "n02486410/sculpture_17.jpg",
+    "image": "ImageNet-R/train/n02486410/sculpture_17.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Baboon"
+      }
+    ]
+  },
+  {
+    "id": "n02510455/misc_20.jpg",
+    "image": "ImageNet-R/train/n02510455/misc_20.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Giant panda"
+      }
+    ]
+  },
+  {
+    "id": "n02510455/misc_26.jpg",
+    "image": "ImageNet-R/train/n02510455/misc_26.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Giant panda"
+      }
+    ]
+  },
+  {
+    "id": "n02607072/misc_120.jpg",
+    "image": "ImageNet-R/train/n02607072/misc_120.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Anemone fish"
+      }
+    ]
+  },
+  {
+    "id": "n02607072/misc_4.jpg",
+    "image": "ImageNet-R/train/n02607072/misc_4.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Anemone fish"
+      }
+    ]
+  },
+  {
+    "id": "n02607072/misc_52.jpg",
+    "image": "ImageNet-R/train/n02607072/misc_52.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Anemone fish"
+      }
+    ]
+  },
+  {
+    "id": "n02655020/deviantart_4.jpg",
+    "image": "ImageNet-R/train/n02655020/deviantart_4.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Puffer"
+      }
+    ]
+  },
+  {
+    "id": "n02655020/misc_19.jpg",
+    "image": "ImageNet-R/train/n02655020/misc_19.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Puffer"
+      }
+    ]
+  },
+  {
+    "id": "n02655020/misc_78.jpg",
+    "image": "ImageNet-R/train/n02655020/misc_78.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Puffer"
+      }
+    ]
+  },
+  {
+    "id": "n02672831/cartoon_8.jpg",
+    "image": "ImageNet-R/train/n02672831/cartoon_8.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Accordion"
+      }
+    ]
+  },
+  {
+    "id": "n02749479/misc_6.jpg",
+    "image": "ImageNet-R/train/n02749479/misc_6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Assault rifle"
+      }
+    ]
+  },
+  {
+    "id": "n02749479/misc_8.jpg",
+    "image": "ImageNet-R/train/n02749479/misc_8.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Assault rifle"
+      }
+    ]
+  },
+  {
+    "id": "n02749479/videogame_8.jpg",
+    "image": "ImageNet-R/train/n02749479/videogame_8.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Assault rifle"
+      }
+    ]
+  },
+  {
+    "id": "n02797295/misc_27.jpg",
+    "image": "ImageNet-R/train/n02797295/misc_27.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Barrow"
+      }
+    ]
+  },
+  {
+    "id": "n02797295/misc_28.jpg",
+    "image": "ImageNet-R/train/n02797295/misc_28.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Barrow"
+      }
+    ]
+  },
+  {
+    "id": "n02802426/cartoon_11.jpg",
+    "image": "ImageNet-R/train/n02802426/cartoon_11.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Basketball"
+      }
+    ]
+  },
+  {
+    "id": "n02802426/deviantart_6.jpg",
+    "image": "ImageNet-R/train/n02802426/deviantart_6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Basketball"
+      }
+    ]
+  },
+  {
+    "id": "n02802426/misc_3.jpg",
+    "image": "ImageNet-R/train/n02802426/misc_3.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Basketball"
+      }
+    ]
+  },
+  {
+    "id": "n02802426/videogame_12.jpg",
+    "image": "ImageNet-R/train/n02802426/videogame_12.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Basketball"
+      }
+    ]
+  },
+  {
+    "id": "n02808440/sculpture_7.jpg",
+    "image": "ImageNet-R/train/n02808440/sculpture_7.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bathtub"
+      }
+    ]
+  },
+  {
+    "id": "n02814860/cartoon_10.jpg",
+    "image": "ImageNet-R/train/n02814860/cartoon_10.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Beacon"
+      }
+    ]
+  },
+  {
+    "id": "n02814860/deviantart_12.jpg",
+    "image": "ImageNet-R/train/n02814860/deviantart_12.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Beacon"
+      }
+    ]
+  },
+  {
+    "id": "n02814860/deviantart_18.jpg",
+    "image": "ImageNet-R/train/n02814860/deviantart_18.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Beacon"
+      }
+    ]
+  },
+  {
+    "id": "n02814860/embroidery_13.jpg",
+    "image": "ImageNet-R/train/n02814860/embroidery_13.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Beacon"
+      }
+    ]
+  },
+  {
+    "id": "n02814860/painting_32.jpg",
+    "image": "ImageNet-R/train/n02814860/painting_32.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Beacon"
+      }
+    ]
+  },
+  {
+    "id": "n02814860/painting_35.jpg",
+    "image": "ImageNet-R/train/n02814860/painting_35.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Beacon"
+      }
+    ]
+  },
+  {
+    "id": "n02814860/videogame_8.jpg",
+    "image": "ImageNet-R/train/n02814860/videogame_8.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Beacon"
+      }
+    ]
+  },
+  {
+    "id": "n02823750/deviantart_5.jpg",
+    "image": "ImageNet-R/train/n02823750/deviantart_5.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Beer glass"
+      }
+    ]
+  },
+  {
+    "id": "n02841315/misc_4.jpg",
+    "image": "ImageNet-R/train/n02841315/misc_4.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Binoculars"
+      }
+    ]
+  },
+  {
+    "id": "n02841315/sculpture_7.jpg",
+    "image": "ImageNet-R/train/n02841315/sculpture_7.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Binoculars"
+      }
+    ]
+  },
+  {
+    "id": "n02841315/sticker_0.jpg",
+    "image": "ImageNet-R/train/n02841315/sticker_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Binoculars"
+      }
+    ]
+  },
+  {
+    "id": "n02883205/cartoon_26.jpg",
+    "image": "ImageNet-R/train/n02883205/cartoon_26.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bow tie"
+      }
+    ]
+  },
+  {
+    "id": "n02906734/cartoon_45.jpg",
+    "image": "ImageNet-R/train/n02906734/cartoon_45.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Broom"
+      }
+    ]
+  },
+  {
+    "id": "n02906734/misc_11.jpg",
+    "image": "ImageNet-R/train/n02906734/misc_11.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Broom"
+      }
+    ]
+  },
+  {
+    "id": "n02906734/misc_6.jpg",
+    "image": "ImageNet-R/train/n02906734/misc_6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Broom"
+      }
+    ]
+  },
+  {
+    "id": "n02909870/cartoon_15.jpg",
+    "image": "ImageNet-R/train/n02909870/cartoon_15.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bucket"
+      }
+    ]
+  },
+  {
+    "id": "n02909870/graphic_10.jpg",
+    "image": "ImageNet-R/train/n02909870/graphic_10.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bucket"
+      }
+    ]
+  },
+  {
+    "id": "n02939185/misc_11.jpg",
+    "image": "ImageNet-R/train/n02939185/misc_11.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Caldron"
+      }
+    ]
+  },
+  {
+    "id": "n02939185/tattoo_9.jpg",
+    "image": "ImageNet-R/train/n02939185/tattoo_9.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Caldron"
+      }
+    ]
+  },
+  {
+    "id": "n02948072/cartoon_40.jpg",
+    "image": "ImageNet-R/train/n02948072/cartoon_40.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Candle"
+      }
+    ]
+  },
+  {
+    "id": "n02948072/deviantart_15.jpg",
+    "image": "ImageNet-R/train/n02948072/deviantart_15.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Candle"
+      }
+    ]
+  },
+  {
+    "id": "n02948072/painting_7.jpg",
+    "image": "ImageNet-R/train/n02948072/painting_7.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Candle"
+      }
+    ]
+  },
+  {
+    "id": "n02948072/sketch_24.jpg",
+    "image": "ImageNet-R/train/n02948072/sketch_24.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Candle"
+      }
+    ]
+  },
+  {
+    "id": "n02948072/sketch_26.jpg",
+    "image": "ImageNet-R/train/n02948072/sketch_26.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Candle"
+      }
+    ]
+  },
+  {
+    "id": "n02950826/art_2.jpg",
+    "image": "ImageNet-R/train/n02950826/art_2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Cannon"
+      }
+    ]
+  },
+  {
+    "id": "n02950826/cartoon_1.jpg",
+    "image": "ImageNet-R/train/n02950826/cartoon_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Cannon"
+      }
+    ]
+  },
+  {
+    "id": "n02951358/painting_13.jpg",
+    "image": "ImageNet-R/train/n02951358/painting_13.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Canoe"
+      }
+    ]
+  },
+  {
+    "id": "n02951358/videogame_5.jpg",
+    "image": "ImageNet-R/train/n02951358/videogame_5.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Canoe"
+      }
+    ]
+  },
+  {
+    "id": "n02966193/art_0.jpg",
+    "image": "ImageNet-R/train/n02966193/art_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Carousel"
+      }
+    ]
+  },
+  {
+    "id": "n02966193/cartoon_18.jpg",
+    "image": "ImageNet-R/train/n02966193/cartoon_18.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Carousel"
+      }
+    ]
+  },
+  {
+    "id": "n02966193/cartoon_25.jpg",
+    "image": "ImageNet-R/train/n02966193/cartoon_25.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Carousel"
+      }
+    ]
+  },
+  {
+    "id": "n02966193/cartoon_6.jpg",
+    "image": "ImageNet-R/train/n02966193/cartoon_6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Carousel"
+      }
+    ]
+  },
+  {
+    "id": "n02966193/sketch_8.jpg",
+    "image": "ImageNet-R/train/n02966193/sketch_8.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Carousel"
+      }
+    ]
+  },
+  {
+    "id": "n02980441/art_4.jpg",
+    "image": "ImageNet-R/train/n02980441/art_4.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Castle"
+      }
+    ]
+  },
+  {
+    "id": "n02980441/deviantart_6.jpg",
+    "image": "ImageNet-R/train/n02980441/deviantart_6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Castle"
+      }
+    ]
+  },
+  {
+    "id": "n02980441/sketch_0.jpg",
+    "image": "ImageNet-R/train/n02980441/sketch_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Castle"
+      }
+    ]
+  },
+  {
+    "id": "n02980441/toy_10.jpg",
+    "image": "ImageNet-R/train/n02980441/toy_10.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Castle"
+      }
+    ]
+  },
+  {
+    "id": "n02980441/videogame_4.jpg",
+    "image": "ImageNet-R/train/n02980441/videogame_4.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Castle"
+      }
+    ]
+  },
+  {
+    "id": "n02992529/cartoon_0.jpg",
+    "image": "ImageNet-R/train/n02992529/cartoon_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Cellular telephone"
+      }
+    ]
+  },
+  {
+    "id": "n02992529/cartoon_9.jpg",
+    "image": "ImageNet-R/train/n02992529/cartoon_9.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Cellular telephone"
+      }
+    ]
+  },
+  {
+    "id": "n02992529/sketch_23.jpg",
+    "image": "ImageNet-R/train/n02992529/sketch_23.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Cellular telephone"
+      }
+    ]
+  },
+  {
+    "id": "n02992529/sketch_25.jpg",
+    "image": "ImageNet-R/train/n02992529/sketch_25.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Cellular telephone"
+      }
+    ]
+  },
+  {
+    "id": "n03124170/cartoon_37.jpg",
+    "image": "ImageNet-R/train/n03124170/cartoon_37.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Cowboy hat"
+      }
+    ]
+  },
+  {
+    "id": "n03124170/cartoon_46.jpg",
+    "image": "ImageNet-R/train/n03124170/cartoon_46.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Cowboy hat"
+      }
+    ]
+  },
+  {
+    "id": "n03124170/cartoon_9.jpg",
+    "image": "ImageNet-R/train/n03124170/cartoon_9.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Cowboy hat"
+      }
+    ]
+  },
+  {
+    "id": "n03124170/toy_21.jpg",
+    "image": "ImageNet-R/train/n03124170/toy_21.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Cowboy hat"
+      }
+    ]
+  },
+  {
+    "id": "n03272010/cartoon_3.jpg",
+    "image": "ImageNet-R/train/n03272010/cartoon_3.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Electric guitar"
+      }
+    ]
+  },
+  {
+    "id": "n03272010/sketch_5.jpg",
+    "image": "ImageNet-R/train/n03272010/sketch_5.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Electric guitar"
+      }
+    ]
+  },
+  {
+    "id": "n03345487/graphic_3.jpg",
+    "image": "ImageNet-R/train/n03345487/graphic_3.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Fire engine"
+      }
+    ]
+  },
+  {
+    "id": "n03345487/sketch_6.jpg",
+    "image": "ImageNet-R/train/n03345487/sketch_6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Fire engine"
+      }
+    ]
+  },
+  {
+    "id": "n03345487/toy_13.jpg",
+    "image": "ImageNet-R/train/n03345487/toy_13.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Fire engine"
+      }
+    ]
+  },
+  {
+    "id": "n03345487/videogame_11.jpg",
+    "image": "ImageNet-R/train/n03345487/videogame_11.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Fire engine"
+      }
+    ]
+  },
+  {
+    "id": "n03372029/cartoon_17.jpg",
+    "image": "ImageNet-R/train/n03372029/cartoon_17.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Flute"
+      }
+    ]
+  },
+  {
+    "id": "n03424325/misc_86.jpg",
+    "image": "ImageNet-R/train/n03424325/misc_86.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Gasmask"
+      }
+    ]
+  },
+  {
+    "id": "n03467068/sketch_18.jpg",
+    "image": "ImageNet-R/train/n03467068/sketch_18.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Guillotine"
+      }
+    ]
+  },
+  {
+    "id": "n03481172/art_9.jpg",
+    "image": "ImageNet-R/train/n03481172/art_9.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hammer"
+      }
+    ]
+  },
+  {
+    "id": "n03481172/sculpture_5.jpg",
+    "image": "ImageNet-R/train/n03481172/sculpture_5.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hammer"
+      }
+    ]
+  },
+  {
+    "id": "n03481172/sticker_1.jpg",
+    "image": "ImageNet-R/train/n03481172/sticker_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hammer"
+      }
+    ]
+  },
+  {
+    "id": "n03494278/painting_1.jpg",
+    "image": "ImageNet-R/train/n03494278/painting_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Harmonica"
+      }
+    ]
+  },
+  {
+    "id": "n03494278/painting_2.jpg",
+    "image": "ImageNet-R/train/n03494278/painting_2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Harmonica"
+      }
+    ]
+  },
+  {
+    "id": "n03494278/painting_7.jpg",
+    "image": "ImageNet-R/train/n03494278/painting_7.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Harmonica"
+      }
+    ]
+  },
+  {
+    "id": "n03495258/cartoon_1.jpg",
+    "image": "ImageNet-R/train/n03495258/cartoon_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Harp"
+      }
+    ]
+  },
+  {
+    "id": "n03498962/videogame_7.jpg",
+    "image": "ImageNet-R/train/n03498962/videogame_7.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hatchet"
+      }
+    ]
+  },
+  {
+    "id": "n03630383/cartoon_28.jpg",
+    "image": "ImageNet-R/train/n03630383/cartoon_28.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Lab coat"
+      }
+    ]
+  },
+  {
+    "id": "n03630383/sketch_20.jpg",
+    "image": "ImageNet-R/train/n03630383/sketch_20.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Lab coat"
+      }
+    ]
+  },
+  {
+    "id": "n03676483/art_0.jpg",
+    "image": "ImageNet-R/train/n03676483/art_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Lipstick"
+      }
+    ]
+  },
+  {
+    "id": "n03676483/graffiti_4.jpg",
+    "image": "ImageNet-R/train/n03676483/graffiti_4.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Lipstick"
+      }
+    ]
+  },
+  {
+    "id": "n03676483/sketch_12.jpg",
+    "image": "ImageNet-R/train/n03676483/sketch_12.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Lipstick"
+      }
+    ]
+  },
+  {
+    "id": "n03676483/sketch_17.jpg",
+    "image": "ImageNet-R/train/n03676483/sketch_17.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Lipstick"
+      }
+    ]
+  },
+  {
+    "id": "n03710193/misc_29.jpg",
+    "image": "ImageNet-R/train/n03710193/misc_29.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Mailbox"
+      }
+    ]
+  },
+  {
+    "id": "n03710193/sketch_13.jpg",
+    "image": "ImageNet-R/train/n03710193/sketch_13.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Mailbox"
+      }
+    ]
+  },
+  {
+    "id": "n03773504/cartoon_7.jpg",
+    "image": "ImageNet-R/train/n03773504/cartoon_7.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Missile"
+      }
+    ]
+  },
+  {
+    "id": "n03773504/misc_1.jpg",
+    "image": "ImageNet-R/train/n03773504/misc_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Missile"
+      }
+    ]
+  },
+  {
+    "id": "n03773504/sculpture_1.jpg",
+    "image": "ImageNet-R/train/n03773504/sculpture_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Missile"
+      }
+    ]
+  },
+  {
+    "id": "n03773504/sketch_11.jpg",
+    "image": "ImageNet-R/train/n03773504/sketch_11.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Missile"
+      }
+    ]
+  },
+  {
+    "id": "n03775071/sketch_1.jpg",
+    "image": "ImageNet-R/train/n03775071/sketch_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Mitten"
+      }
+    ]
+  },
+  {
+    "id": "n03888257/cartoon_35.jpg",
+    "image": "ImageNet-R/train/n03888257/cartoon_35.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Parachute"
+      }
+    ]
+  },
+  {
+    "id": "n03888257/sticker_5.jpg",
+    "image": "ImageNet-R/train/n03888257/sticker_5.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Parachute"
+      }
+    ]
+  },
+  {
+    "id": "n03930630/misc_16.jpg",
+    "image": "ImageNet-R/train/n03930630/misc_16.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pickup"
+      }
+    ]
+  },
+  {
+    "id": "n03930630/sculpture_1.jpg",
+    "image": "ImageNet-R/train/n03930630/sculpture_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pickup"
+      }
+    ]
+  },
+  {
+    "id": "n03930630/sketch_18.jpg",
+    "image": "ImageNet-R/train/n03930630/sketch_18.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pickup"
+      }
+    ]
+  },
+  {
+    "id": "n03930630/videogame_9.jpg",
+    "image": "ImageNet-R/train/n03930630/videogame_9.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pickup"
+      }
+    ]
+  },
+  {
+    "id": "n03947888/cartoon_7.jpg",
+    "image": "ImageNet-R/train/n03947888/cartoon_7.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pirate"
+      }
+    ]
+  },
+  {
+    "id": "n03947888/cartoon_9.jpg",
+    "image": "ImageNet-R/train/n03947888/cartoon_9.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pirate"
+      }
+    ]
+  },
+  {
+    "id": "n03947888/painting_2.jpg",
+    "image": "ImageNet-R/train/n03947888/painting_2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pirate"
+      }
+    ]
+  },
+  {
+    "id": "n03947888/tattoo_0.jpg",
+    "image": "ImageNet-R/train/n03947888/tattoo_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pirate"
+      }
+    ]
+  },
+  {
+    "id": "n04086273/painting_2.jpg",
+    "image": "ImageNet-R/train/n04086273/painting_2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Revolver"
+      }
+    ]
+  },
+  {
+    "id": "n04086273/toy_6.jpg",
+    "image": "ImageNet-R/train/n04086273/toy_6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Revolver"
+      }
+    ]
+  },
+  {
+    "id": "n04118538/cartoon_22.jpg",
+    "image": "ImageNet-R/train/n04118538/cartoon_22.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Rugby ball"
+      }
+    ]
+  },
+  {
+    "id": "n04133789/art_0.jpg",
+    "image": "ImageNet-R/train/n04133789/art_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Sandal"
+      }
+    ]
+  },
+  {
+    "id": "n04133789/cartoon_26.jpg",
+    "image": "ImageNet-R/train/n04133789/cartoon_26.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Sandal"
+      }
+    ]
+  },
+  {
+    "id": "n04141076/art_7.jpg",
+    "image": "ImageNet-R/train/n04141076/art_7.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Sax"
+      }
+    ]
+  },
+  {
+    "id": "n04141076/cartoon_27.jpg",
+    "image": "ImageNet-R/train/n04141076/cartoon_27.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Sax"
+      }
+    ]
+  },
+  {
+    "id": "n04141076/deviantart_12.jpg",
+    "image": "ImageNet-R/train/n04141076/deviantart_12.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Sax"
+      }
+    ]
+  },
+  {
+    "id": "n04141076/deviantart_23.jpg",
+    "image": "ImageNet-R/train/n04141076/deviantart_23.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Sax"
+      }
+    ]
+  },
+  {
+    "id": "n04141076/sculpture_22.jpg",
+    "image": "ImageNet-R/train/n04141076/sculpture_22.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Sax"
+      }
+    ]
+  },
+  {
+    "id": "n04141076/sketch_11.jpg",
+    "image": "ImageNet-R/train/n04141076/sketch_11.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Sax"
+      }
+    ]
+  },
+  {
+    "id": "n04146614/art_1.jpg",
+    "image": "ImageNet-R/train/n04146614/art_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "School bus"
+      }
+    ]
+  },
+  {
+    "id": "n04146614/toy_0.jpg",
+    "image": "ImageNet-R/train/n04146614/toy_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "School bus"
+      }
+    ]
+  },
+  {
+    "id": "n04146614/toy_21.jpg",
+    "image": "ImageNet-R/train/n04146614/toy_21.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "School bus"
+      }
+    ]
+  },
+  {
+    "id": "n04146614/toy_24.jpg",
+    "image": "ImageNet-R/train/n04146614/toy_24.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "School bus"
+      }
+    ]
+  },
+  {
+    "id": "n04147183/misc_2.jpg",
+    "image": "ImageNet-R/train/n04147183/misc_2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Schooner"
+      }
+    ]
+  },
+  {
+    "id": "n04147183/sketch_14.jpg",
+    "image": "ImageNet-R/train/n04147183/sketch_14.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Schooner"
+      }
+    ]
+  },
+  {
+    "id": "n04192698/sketch_18.jpg",
+    "image": "ImageNet-R/train/n04192698/sketch_18.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Shield"
+      }
+    ]
+  },
+  {
+    "id": "n04192698/sticker_2.jpg",
+    "image": "ImageNet-R/train/n04192698/sticker_2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Shield"
+      }
+    ]
+  },
+  {
+    "id": "n04192698/videogame_15.jpg",
+    "image": "ImageNet-R/train/n04192698/videogame_15.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Shield"
+      }
+    ]
+  },
+  {
+    "id": "n04254680/deviantart_12.jpg",
+    "image": "ImageNet-R/train/n04254680/deviantart_12.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Soccer ball"
+      }
+    ]
+  },
+  {
+    "id": "n04254680/deviantart_31.jpg",
+    "image": "ImageNet-R/train/n04254680/deviantart_31.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Soccer ball"
+      }
+    ]
+  },
+  {
+    "id": "n04254680/misc_8.jpg",
+    "image": "ImageNet-R/train/n04254680/misc_8.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Soccer ball"
+      }
+    ]
+  },
+  {
+    "id": "n04254680/sketch_13.jpg",
+    "image": "ImageNet-R/train/n04254680/sketch_13.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Soccer ball"
+      }
+    ]
+  },
+  {
+    "id": "n04254680/videogame_36.jpg",
+    "image": "ImageNet-R/train/n04254680/videogame_36.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Soccer ball"
+      }
+    ]
+  },
+  {
+    "id": "n04266014/misc_4.jpg",
+    "image": "ImageNet-R/train/n04266014/misc_4.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Space shuttle"
+      }
+    ]
+  },
+  {
+    "id": "n04266014/videogame_10.jpg",
+    "image": "ImageNet-R/train/n04266014/videogame_10.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Space shuttle"
+      }
+    ]
+  },
+  {
+    "id": "n04275548/sticker_1.jpg",
+    "image": "ImageNet-R/train/n04275548/sticker_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "\"spider web"
+      }
+    ]
+  },
+  {
+    "id": "n04310018/painting_38.jpg",
+    "image": "ImageNet-R/train/n04310018/painting_38.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Steam locomotive"
+      }
+    ]
+  },
+  {
+    "id": "n04325704/art_2.jpg",
+    "image": "ImageNet-R/train/n04325704/art_2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Stole"
+      }
+    ]
+  },
+  {
+    "id": "n04347754/art_3.jpg",
+    "image": "ImageNet-R/train/n04347754/art_3.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Submarine"
+      }
+    ]
+  },
+  {
+    "id": "n04347754/misc_5.jpg",
+    "image": "ImageNet-R/train/n04347754/misc_5.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Submarine"
+      }
+    ]
+  },
+  {
+    "id": "n04347754/videogame_21.jpg",
+    "image": "ImageNet-R/train/n04347754/videogame_21.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Submarine"
+      }
+    ]
+  },
+  {
+    "id": "n04389033/origami_3.jpg",
+    "image": "ImageNet-R/train/n04389033/origami_3.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Tank"
+      }
+    ]
+  },
+  {
+    "id": "n04389033/videogame_17.jpg",
+    "image": "ImageNet-R/train/n04389033/videogame_17.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Tank"
+      }
+    ]
+  },
+  {
+    "id": "n04409515/sketch_13.jpg",
+    "image": "ImageNet-R/train/n04409515/sketch_13.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Tennis ball"
+      }
+    ]
+  },
+  {
+    "id": "n04465501/cartoon_0.jpg",
+    "image": "ImageNet-R/train/n04465501/cartoon_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Tractor"
+      }
+    ]
+  },
+  {
+    "id": "n04465501/cartoon_15.jpg",
+    "image": "ImageNet-R/train/n04465501/cartoon_15.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Tractor"
+      }
+    ]
+  },
+  {
+    "id": "n04465501/graphic_2.jpg",
+    "image": "ImageNet-R/train/n04465501/graphic_2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Tractor"
+      }
+    ]
+  },
+  {
+    "id": "n04465501/sketch_14.jpg",
+    "image": "ImageNet-R/train/n04465501/sketch_14.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Tractor"
+      }
+    ]
+  },
+  {
+    "id": "n04465501/toy_16.jpg",
+    "image": "ImageNet-R/train/n04465501/toy_16.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Tractor"
+      }
+    ]
+  },
+  {
+    "id": "n04465501/toy_5.jpg",
+    "image": "ImageNet-R/train/n04465501/toy_5.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Tractor"
+      }
+    ]
+  },
+  {
+    "id": "n04465501/videogame_25.jpg",
+    "image": "ImageNet-R/train/n04465501/videogame_25.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Tractor"
+      }
+    ]
+  },
+  {
+    "id": "n04487394/sketch_19.jpg",
+    "image": "ImageNet-R/train/n04487394/sketch_19.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Trombone"
+      }
+    ]
+  },
+  {
+    "id": "n04536866/cartoon_25.jpg",
+    "image": "ImageNet-R/train/n04536866/cartoon_25.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Violin"
+      }
+    ]
+  },
+  {
+    "id": "n04552348/art_3.jpg",
+    "image": "ImageNet-R/train/n04552348/art_3.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Warplane"
+      }
+    ]
+  },
+  {
+    "id": "n04552348/sketch_11.jpg",
+    "image": "ImageNet-R/train/n04552348/sketch_11.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Warplane"
+      }
+    ]
+  },
+  {
+    "id": "n04591713/cartoon_8.jpg",
+    "image": "ImageNet-R/train/n04591713/cartoon_8.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Wine bottle"
+      }
+    ]
+  },
+  {
+    "id": "n04591713/painting_30.jpg",
+    "image": "ImageNet-R/train/n04591713/painting_30.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Wine bottle"
+      }
+    ]
+  },
+  {
+    "id": "n07614500/graphic_6.jpg",
+    "image": "ImageNet-R/train/n07614500/graphic_6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Ice cream"
+      }
+    ]
+  },
+  {
+    "id": "n07614500/misc_5.jpg",
+    "image": "ImageNet-R/train/n07614500/misc_5.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Ice cream"
+      }
+    ]
+  },
+  {
+    "id": "n07695742/cartoon_5.jpg",
+    "image": "ImageNet-R/train/n07695742/cartoon_5.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pretzel"
+      }
+    ]
+  },
+  {
+    "id": "n07695742/misc_10.jpg",
+    "image": "ImageNet-R/train/n07695742/misc_10.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pretzel"
+      }
+    ]
+  },
+  {
+    "id": "n07695742/painting_6.jpg",
+    "image": "ImageNet-R/train/n07695742/painting_6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pretzel"
+      }
+    ]
+  },
+  {
+    "id": "n07695742/painting_8.jpg",
+    "image": "ImageNet-R/train/n07695742/painting_8.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pretzel"
+      }
+    ]
+  },
+  {
+    "id": "n07697313/art_6.jpg",
+    "image": "ImageNet-R/train/n07697313/art_6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Cheeseburger"
+      }
+    ]
+  },
+  {
+    "id": "n07697313/cartoon_15.jpg",
+    "image": "ImageNet-R/train/n07697313/cartoon_15.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Cheeseburger"
+      }
+    ]
+  },
+  {
+    "id": "n07697313/deviantart_15.jpg",
+    "image": "ImageNet-R/train/n07697313/deviantart_15.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Cheeseburger"
+      }
+    ]
+  },
+  {
+    "id": "n07697313/deviantart_41.jpg",
+    "image": "ImageNet-R/train/n07697313/deviantart_41.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Cheeseburger"
+      }
+    ]
+  },
+  {
+    "id": "n07697313/embroidery_9.jpg",
+    "image": "ImageNet-R/train/n07697313/embroidery_9.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Cheeseburger"
+      }
+    ]
+  },
+  {
+    "id": "n07697313/graffiti_3.jpg",
+    "image": "ImageNet-R/train/n07697313/graffiti_3.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Cheeseburger"
+      }
+    ]
+  },
+  {
+    "id": "n07697313/toy_23.jpg",
+    "image": "ImageNet-R/train/n07697313/toy_23.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Cheeseburger"
+      }
+    ]
+  },
+  {
+    "id": "n07697537/misc_10.jpg",
+    "image": "ImageNet-R/train/n07697537/misc_10.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hotdog"
+      }
+    ]
+  },
+  {
+    "id": "n07697537/misc_13.jpg",
+    "image": "ImageNet-R/train/n07697537/misc_13.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hotdog"
+      }
+    ]
+  },
+  {
+    "id": "n07697537/misc_74.jpg",
+    "image": "ImageNet-R/train/n07697537/misc_74.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hotdog"
+      }
+    ]
+  },
+  {
+    "id": "n07714571/painting_15.jpg",
+    "image": "ImageNet-R/train/n07714571/painting_15.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Head cabbage"
+      }
+    ]
+  },
+  {
+    "id": "n07714990/cartoon_26.jpg",
+    "image": "ImageNet-R/train/n07714990/cartoon_26.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Broccoli"
+      }
+    ]
+  },
+  {
+    "id": "n07714990/painting_0.jpg",
+    "image": "ImageNet-R/train/n07714990/painting_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Broccoli"
+      }
+    ]
+  },
+  {
+    "id": "n07714990/tattoo_2.jpg",
+    "image": "ImageNet-R/train/n07714990/tattoo_2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Broccoli"
+      }
+    ]
+  },
+  {
+    "id": "n07714990/toy_5.jpg",
+    "image": "ImageNet-R/train/n07714990/toy_5.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Broccoli"
+      }
+    ]
+  },
+  {
+    "id": "n07720875/cartoon_7.jpg",
+    "image": "ImageNet-R/train/n07720875/cartoon_7.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bell pepper"
+      }
+    ]
+  },
+  {
+    "id": "n07720875/deviantart_19.jpg",
+    "image": "ImageNet-R/train/n07720875/deviantart_19.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bell pepper"
+      }
+    ]
+  },
+  {
+    "id": "n07720875/painting_24.jpg",
+    "image": "ImageNet-R/train/n07720875/painting_24.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bell pepper"
+      }
+    ]
+  },
+  {
+    "id": "n07720875/painting_25.jpg",
+    "image": "ImageNet-R/train/n07720875/painting_25.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bell pepper"
+      }
+    ]
+  },
+  {
+    "id": "n07734744/embroidery_14.jpg",
+    "image": "ImageNet-R/train/n07734744/embroidery_14.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Mushroom"
+      }
+    ]
+  },
+  {
+    "id": "n07734744/embroidery_18.jpg",
+    "image": "ImageNet-R/train/n07734744/embroidery_18.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Mushroom"
+      }
+    ]
+  },
+  {
+    "id": "n07734744/graffiti_38.jpg",
+    "image": "ImageNet-R/train/n07734744/graffiti_38.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Mushroom"
+      }
+    ]
+  },
+  {
+    "id": "n07734744/painting_16.jpg",
+    "image": "ImageNet-R/train/n07734744/painting_16.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Mushroom"
+      }
+    ]
+  },
+  {
+    "id": "n07734744/toy_37.jpg",
+    "image": "ImageNet-R/train/n07734744/toy_37.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Mushroom"
+      }
+    ]
+  },
+  {
+    "id": "n07734744/toy_39.jpg",
+    "image": "ImageNet-R/train/n07734744/toy_39.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Mushroom"
+      }
+    ]
+  },
+  {
+    "id": "n07734744/videogame_43.jpg",
+    "image": "ImageNet-R/train/n07734744/videogame_43.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Mushroom"
+      }
+    ]
+  },
+  {
+    "id": "n07742313/painting_10.jpg",
+    "image": "ImageNet-R/train/n07742313/painting_10.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Granny smith"
+      }
+    ]
+  },
+  {
+    "id": "n07745940/art_8.jpg",
+    "image": "ImageNet-R/train/n07745940/art_8.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Strawberry"
+      }
+    ]
+  },
+  {
+    "id": "n07745940/deviantart_13.jpg",
+    "image": "ImageNet-R/train/n07745940/deviantart_13.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Strawberry"
+      }
+    ]
+  },
+  {
+    "id": "n07745940/sketch_12.jpg",
+    "image": "ImageNet-R/train/n07745940/sketch_12.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Strawberry"
+      }
+    ]
+  },
+  {
+    "id": "n07749582/art_5.jpg",
+    "image": "ImageNet-R/train/n07749582/art_5.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Lemon"
+      }
+    ]
+  },
+  {
+    "id": "n07749582/graphic_4.jpg",
+    "image": "ImageNet-R/train/n07749582/graphic_4.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Lemon"
+      }
+    ]
+  },
+  {
+    "id": "n07749582/painting_36.jpg",
+    "image": "ImageNet-R/train/n07749582/painting_36.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Lemon"
+      }
+    ]
+  },
+  {
+    "id": "n07749582/sketch_16.jpg",
+    "image": "ImageNet-R/train/n07749582/sketch_16.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Lemon"
+      }
+    ]
+  },
+  {
+    "id": "n07749582/tattoo_0.jpg",
+    "image": "ImageNet-R/train/n07749582/tattoo_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Lemon"
+      }
+    ]
+  },
+  {
+    "id": "n07753275/embroidery_1.jpg",
+    "image": "ImageNet-R/train/n07753275/embroidery_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pineapple"
+      }
+    ]
+  },
+  {
+    "id": "n07753275/embroidery_10.jpg",
+    "image": "ImageNet-R/train/n07753275/embroidery_10.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pineapple"
+      }
+    ]
+  },
+  {
+    "id": "n07753275/graffiti_3.jpg",
+    "image": "ImageNet-R/train/n07753275/graffiti_3.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pineapple"
+      }
+    ]
+  },
+  {
+    "id": "n07753275/misc_6.jpg",
+    "image": "ImageNet-R/train/n07753275/misc_6.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pineapple"
+      }
+    ]
+  },
+  {
+    "id": "n07753275/misc_7.jpg",
+    "image": "ImageNet-R/train/n07753275/misc_7.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pineapple"
+      }
+    ]
+  },
+  {
+    "id": "n07753275/sketch_14.jpg",
+    "image": "ImageNet-R/train/n07753275/sketch_14.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pineapple"
+      }
+    ]
+  },
+  {
+    "id": "n07753275/videogame_23.jpg",
+    "image": "ImageNet-R/train/n07753275/videogame_23.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pineapple"
+      }
+    ]
+  },
+  {
+    "id": "n07753592/misc_101.jpg",
+    "image": "ImageNet-R/train/n07753592/misc_101.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Banana"
+      }
+    ]
+  },
+  {
+    "id": "n07753592/misc_187.jpg",
+    "image": "ImageNet-R/train/n07753592/misc_187.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Banana"
+      }
+    ]
+  },
+  {
+    "id": "n07753592/misc_64.jpg",
+    "image": "ImageNet-R/train/n07753592/misc_64.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Banana"
+      }
+    ]
+  },
+  {
+    "id": "n07768694/art_0.jpg",
+    "image": "ImageNet-R/train/n07768694/art_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pomegranate"
+      }
+    ]
+  },
+  {
+    "id": "n07768694/sketch_20.jpg",
+    "image": "ImageNet-R/train/n07768694/sketch_20.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pomegranate"
+      }
+    ]
+  },
+  {
+    "id": "n07873807/videogame_16.jpg",
+    "image": "ImageNet-R/train/n07873807/videogame_16.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pizza"
+      }
+    ]
+  },
+  {
+    "id": "n07873807/videogame_5.jpg",
+    "image": "ImageNet-R/train/n07873807/videogame_5.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pizza"
+      }
+    ]
+  },
+  {
+    "id": "n07920052/cartoon_0.jpg",
+    "image": "ImageNet-R/train/n07920052/cartoon_0.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Espresso"
+      }
+    ]
+  },
+  {
+    "id": "n09835506/deviantart_1.jpg",
+    "image": "ImageNet-R/train/n09835506/deviantart_1.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Ballplayer"
+      }
+    ]
+  },
+  {
+    "id": "n09835506/deviantart_12.jpg",
+    "image": "ImageNet-R/train/n09835506/deviantart_12.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Ballplayer"
+      }
+    ]
+  },
+  {
+    "id": "n09835506/deviantart_7.jpg",
+    "image": "ImageNet-R/train/n09835506/deviantart_7.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Ballplayer"
+      }
+    ]
+  },
+  {
+    "id": "n09835506/misc_35.jpg",
+    "image": "ImageNet-R/train/n09835506/misc_35.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Ballplayer"
+      }
+    ]
+  },
+  {
+    "id": "n09835506/videogame_25.jpg",
+    "image": "ImageNet-R/train/n09835506/videogame_25.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Ballplayer"
+      }
+    ]
+  },
+  {
+    "id": "n10565667/deviantart_11.jpg",
+    "image": "ImageNet-R/train/n10565667/deviantart_11.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Scuba diver"
+      }
+    ]
+  },
+  {
+    "id": "n10565667/graffiti_2.jpg",
+    "image": "ImageNet-R/train/n10565667/graffiti_2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Scuba diver"
+      }
+    ]
+  },
+  {
+    "id": "n10565667/toy_2.jpg",
+    "image": "ImageNet-R/train/n10565667/toy_2.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Scuba diver"
+      }
+    ]
+  },
+  {
+    "id": "n12267677/deviantart_21.jpg",
+    "image": "ImageNet-R/train/n12267677/deviantart_21.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Acorn"
+      }
+    ]
+  },
+  {
+    "id": "n12267677/misc_56.jpg",
+    "image": "ImageNet-R/train/n12267677/misc_56.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Acorn"
+      }
+    ]
+  },
+  {
+    "id": "n12267677/misc_58.jpg",
+    "image": "ImageNet-R/train/n12267677/misc_58.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Acorn"
+      }
+    ]
+  },
+  {
+    "id": "n12267677/misc_67.jpg",
+    "image": "ImageNet-R/train/n12267677/misc_67.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Acorn"
+      }
+    ]
+  },
+  {
+    "id": "n12267677/misc_90.jpg",
+    "image": "ImageNet-R/train/n12267677/misc_90.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the object in the image?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Acorn"
+      }
+    ]
+  }
+]

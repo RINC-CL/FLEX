@@ -1,0 +1,7002 @@
+[
+  {
+    "id": "train_31",
+    "image": "ChartQA/train_0007223.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the average of bonds and equity combined?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "43.31"
+      }
+    ]
+  },
+  {
+    "id": "train_75",
+    "image": "ChartQA/train_0001501.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the Medium -high level of implementation more then the sum of High level of implementation ,alow level of implementation and a Very high level of implementation?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "No"
+      }
+    ]
+  },
+  {
+    "id": "train_113",
+    "image": "ChartQA/train_0007196.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich does red mean on the graph?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Do not know / No answer"
+      }
+    ]
+  },
+  {
+    "id": "train_123",
+    "image": "ChartQA/train_0026379.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat country has the highest number of GPs in Europe?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "France"
+      }
+    ]
+  },
+  {
+    "id": "train_194",
+    "image": "ChartQA/train_0008630.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many of the deaths were males?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "62104"
+      }
+    ]
+  },
+  {
+    "id": "train_237",
+    "image": "ChartQA/train_0004120.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the least value?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "train_282",
+    "image": "ChartQA/train_0002321.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the occurrence of the bar with value 71 the same as the occurrence of the bar with value 66?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ]
+  },
+  {
+    "id": "train_483",
+    "image": "ChartQA/train_0001664.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat colot is indicated for the Cote d'Ivoire?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Red"
+      }
+    ]
+  },
+  {
+    "id": "train_487",
+    "image": "ChartQA/train_0027176.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn 2021, inflation is expected to increase from what percentage to 3.5 percent?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3.3"
+      }
+    ]
+  },
+  {
+    "id": "train_509",
+    "image": "ChartQA/train_0001180.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich countries data shows 43.11 %?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Uruguay"
+      }
+    ]
+  },
+  {
+    "id": "train_556",
+    "image": "ChartQA/train_0003542.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nBlue line represents which country?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Iceland"
+      }
+    ]
+  },
+  {
+    "id": "train_652",
+    "image": "ChartQA/train_0009861.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the average male body weight for non-Hispanic white men in 1999-2000?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "192.3"
+      }
+    ]
+  },
+  {
+    "id": "train_705",
+    "image": "ChartQA/train_0018863.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the average ticket price for Tampa Bay Rays games in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "22.53"
+      }
+    ]
+  },
+  {
+    "id": "train_864",
+    "image": "ChartQA/train_0008266.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the CAGR of Coru between 2016 and 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "71.5"
+      }
+    ]
+  },
+  {
+    "id": "train_935",
+    "image": "ChartQA/train_0001345.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nFind the difference in the total of two green bars and total of two orange bars?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "171350"
+      }
+    ]
+  },
+  {
+    "id": "train_958",
+    "image": "ChartQA/train_0005771.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the difference between the highest and smallest industry sector\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "5.22"
+      }
+    ]
+  },
+  {
+    "id": "train_1022",
+    "image": "ChartQA/train_0003049.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the difference of two bars?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "6"
+      }
+    ]
+  },
+  {
+    "id": "train_1042",
+    "image": "ChartQA/train_0014868.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Schiotzsky's taste rating?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "8.2"
+      }
+    ]
+  },
+  {
+    "id": "train_1074",
+    "image": "ChartQA/train_0009904.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the most popular disinfectant brand in Singapore?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Dettol"
+      }
+    ]
+  },
+  {
+    "id": "train_1086",
+    "image": "ChartQA/train_0020901.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the global market for agricultural robots in 2016?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3.5"
+      }
+    ]
+  },
+  {
+    "id": "train_1141",
+    "image": "ChartQA/train_0003251.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich groups has the same value of favor rate as the total group?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Independent"
+      }
+    ]
+  },
+  {
+    "id": "train_1174",
+    "image": "ChartQA/train_0025927.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the value of outstanding overdrafts as of November 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "11908"
+      }
+    ]
+  },
+  {
+    "id": "train_1304",
+    "image": "ChartQA/train_0007841.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the average tip for a massage therapist in 2012?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "10.51"
+      }
+    ]
+  },
+  {
+    "id": "train_1329",
+    "image": "ChartQA/train_0014967.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho was the founder of Twitter in July of 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Jack Dorsey"
+      }
+    ]
+  },
+  {
+    "id": "train_1372",
+    "image": "ChartQA/train_0012549.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the ASCI score for Red Lobster restaurants in the U.S. in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "79"
+      }
+    ]
+  },
+  {
+    "id": "train_1381",
+    "image": "ChartQA/train_0026588.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat country did 32 percent of respondents say was the greatest enemy of the United States in February 2012?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Iran"
+      }
+    ]
+  },
+  {
+    "id": "train_1426",
+    "image": "ChartQA/train_0001176.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich is the second largest bar value in the graph?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Suriname"
+      }
+    ]
+  },
+  {
+    "id": "train_1439",
+    "image": "ChartQA/train_0020766.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the revenue of Penske Racing in 2011?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "65"
+      }
+    ]
+  },
+  {
+    "id": "train_1563",
+    "image": "ChartQA/train_0004330.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich year has thehighest GDP?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Q3 '19"
+      }
+    ]
+  },
+  {
+    "id": "train_1626",
+    "image": "ChartQA/train_0003823.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the average of the three middle factors?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "305"
+      }
+    ]
+  },
+  {
+    "id": "train_1686",
+    "image": "ChartQA/train_0007981.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many people were born in Nunavut between July 1, 2019 and June 30, 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "846"
+      }
+    ]
+  },
+  {
+    "id": "train_1723",
+    "image": "ChartQA/train_0005709.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich disorder has la least difference between served and not served?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Frequent mental distress"
+      }
+    ]
+  },
+  {
+    "id": "train_1762",
+    "image": "ChartQA/train_0002408.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the value of the largest bar in the graph?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "71"
+      }
+    ]
+  },
+  {
+    "id": "train_1774",
+    "image": "ChartQA/train_0023335.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn what year did the electric power sector in the United States have the highest renewable energy consumption?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2020"
+      }
+    ]
+  },
+  {
+    "id": "train_1785",
+    "image": "ChartQA/train_0025988.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Germany's manufacturing industry's turnover in 2015?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2051997.6"
+      }
+    ]
+  },
+  {
+    "id": "train_1842",
+    "image": "ChartQA/train_0027837.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many girls died due to abuse in the United States in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "626"
+      }
+    ]
+  },
+  {
+    "id": "train_1890",
+    "image": "ChartQA/train_0001004.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the color of the good time?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Blue"
+      }
+    ]
+  },
+  {
+    "id": "train_1946",
+    "image": "ChartQA/train_0006698.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the lowest value in blue bar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "759.39"
+      }
+    ]
+  },
+  {
+    "id": "train_1949",
+    "image": "ChartQA/train_0025144.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the infant mortality rate in Mexico in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "12.2"
+      }
+    ]
+  },
+  {
+    "id": "train_2164",
+    "image": "ChartQA/train_0010763.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much did \"Raiders of the Lost Ark\" gross in U.S. dollars as of January 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "212.22"
+      }
+    ]
+  },
+  {
+    "id": "train_2261",
+    "image": "ChartQA/train_0009340.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the U.S. vision care market's previous year's revenue?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "39767"
+      }
+    ]
+  },
+  {
+    "id": "train_2269",
+    "image": "ChartQA/train_0014335.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the total transaction value of reward-based crowdfunding in the United States in 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "175.4"
+      }
+    ]
+  },
+  {
+    "id": "train_2523",
+    "image": "ChartQA/train_0016352.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Dominica's gross domestic product in dollars in 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0.53"
+      }
+    ]
+  },
+  {
+    "id": "train_2539",
+    "image": "ChartQA/train_0004018.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which year the revenue was 22.9?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2017"
+      }
+    ]
+  },
+  {
+    "id": "train_2588",
+    "image": "ChartQA/train_0026923.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich country was Argentina's main export partner in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Brazil"
+      }
+    ]
+  },
+  {
+    "id": "train_2680",
+    "image": "ChartQA/train_0001963.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many countries have Air pollution exposure rate of more than 40?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "train_2709",
+    "image": "ChartQA/train_0004616.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat product contributes largest share?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Leather goods"
+      }
+    ]
+  },
+  {
+    "id": "train_2750",
+    "image": "ChartQA/train_0000267.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the total of all the Unfavorable graph values below 35 greater than highest value of Favorable graph?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ]
+  },
+  {
+    "id": "train_2811",
+    "image": "ChartQA/train_0012876.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Germany's Logistics Performance Index score in 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "4.19"
+      }
+    ]
+  },
+  {
+    "id": "train_2858",
+    "image": "ChartQA/train_0007936.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much was the Agricultural Bank of China's total assets worth in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "24878.29"
+      }
+    ]
+  },
+  {
+    "id": "train_2859",
+    "image": "ChartQA/train_0001034.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat color  bar does Tanzania represent?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "gray"
+      }
+    ]
+  },
+  {
+    "id": "train_2898",
+    "image": "ChartQA/train_0025296.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen did the pupil to teacher ratio in upper secondary schools in Sweden peak?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2019/20"
+      }
+    ]
+  },
+  {
+    "id": "train_2965",
+    "image": "ChartQA/train_0020904.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much value did the finance, insurance, real estate, rental, and leasing industry add to California's GDP in 2012?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "564.03"
+      }
+    ]
+  },
+  {
+    "id": "train_3199",
+    "image": "ChartQA/train_0003887.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many countries contribute over 4% for the production?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "train_3284",
+    "image": "ChartQA/train_0011285.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the average first team player's salary during the 2019/20 season?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "6.5"
+      }
+    ]
+  },
+  {
+    "id": "train_3319",
+    "image": "ChartQA/train_0002590.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nMore solar panel farms, oppose - 10, what is favor?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "89"
+      }
+    ]
+  },
+  {
+    "id": "train_3426",
+    "image": "ChartQA/train_0017168.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of Spaniards were undecided about returning to their sports center?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "30.9"
+      }
+    ]
+  },
+  {
+    "id": "train_3448",
+    "image": "ChartQA/train_0020202.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the value of savings deposits at all U.S. depository institutions as of April 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "10.63"
+      }
+    ]
+  },
+  {
+    "id": "train_3449",
+    "image": "ChartQA/train_0026797.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much did the use of data in the Play mobile network increase?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "40"
+      }
+    ]
+  },
+  {
+    "id": "train_3796",
+    "image": "ChartQA/train_0003803.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat are the remaining percentages of other than leather goods?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "48"
+      }
+    ]
+  },
+  {
+    "id": "train_3832",
+    "image": "ChartQA/train_0018345.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the average daily rate of hotels in Dallas in the first quarter of 2017?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "170"
+      }
+    ]
+  },
+  {
+    "id": "train_3847",
+    "image": "ChartQA/train_0006465.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the sum of highest value and lowest value of light blue bar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "92"
+      }
+    ]
+  },
+  {
+    "id": "train_3931",
+    "image": "ChartQA/train_0006393.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the lowest value of navy blue bar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "511.3"
+      }
+    ]
+  },
+  {
+    "id": "train_3997",
+    "image": "ChartQA/train_0005438.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the age group with the highest number of people consistently over the years?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "15-64 years"
+      }
+    ]
+  },
+  {
+    "id": "train_4019",
+    "image": "ChartQA/train_0004442.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich year has the leastindex?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2014"
+      }
+    ]
+  },
+  {
+    "id": "train_4033",
+    "image": "ChartQA/train_0012868.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the total assets of Dick's Sporting Goods in the financial year of 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "7.75"
+      }
+    ]
+  },
+  {
+    "id": "train_4193",
+    "image": "ChartQA/train_0019661.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich movie topped the Malaysian box office with a revenue of about 1.77 million U.S. dollars?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Dolittle"
+      }
+    ]
+  },
+  {
+    "id": "train_4201",
+    "image": "ChartQA/train_0006732.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat country has the largest textile machinery industry?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Asia"
+      }
+    ]
+  },
+  {
+    "id": "train_4458",
+    "image": "ChartQA/train_0003570.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many countries are included in the chart?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "5"
+      }
+    ]
+  },
+  {
+    "id": "train_4573",
+    "image": "ChartQA/train_0008164.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the consumption value of cosmetics and personal care products in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "79.84"
+      }
+    ]
+  },
+  {
+    "id": "train_4586",
+    "image": "ChartQA/train_0024937.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many deaths were caused by tricyclic antidepressants in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "184"
+      }
+    ]
+  },
+  {
+    "id": "train_4616",
+    "image": "ChartQA/train_0007751.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of Black respondents disapprove of the jury's verdict?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "86"
+      }
+    ]
+  },
+  {
+    "id": "train_4796",
+    "image": "ChartQA/train_0001626.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many lines are present in the graph?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "train_4821",
+    "image": "ChartQA/train_0003784.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the proportion is the largest segment out of the whole pie chart?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0.43"
+      }
+    ]
+  },
+  {
+    "id": "train_4914",
+    "image": "ChartQA/train_0013749.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Activision Blizzard's annual revenue in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "8086"
+      }
+    ]
+  },
+  {
+    "id": "train_4919",
+    "image": "ChartQA/train_0018566.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much did online sales of hand sanitizer and wipes grow in March, 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "207"
+      }
+    ]
+  },
+  {
+    "id": "train_4946",
+    "image": "ChartQA/train_0013163.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich country was Morocco's most important export partner in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Spain"
+      }
+    ]
+  },
+  {
+    "id": "train_5012",
+    "image": "ChartQA/train_0022320.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the population growth in China in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0.15"
+      }
+    ]
+  },
+  {
+    "id": "train_5036",
+    "image": "ChartQA/train_0027054.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the equity value of Total in 2016?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "80892"
+      }
+    ]
+  },
+  {
+    "id": "train_5146",
+    "image": "ChartQA/train_0028206.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the largest region in terms of revenues generated?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Singapore"
+      }
+    ]
+  },
+  {
+    "id": "train_5237",
+    "image": "ChartQA/train_0009771.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the projected growth of the share of smart mobile device traffic in 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "96"
+      }
+    ]
+  },
+  {
+    "id": "train_5297",
+    "image": "ChartQA/train_0021681.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the value of zero-coupon bonds issued by the public administration in Italy as of November 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "5200"
+      }
+    ]
+  },
+  {
+    "id": "train_5318",
+    "image": "ChartQA/train_0008617.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much revenue did Napster generate in the second quarter of 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "23.34"
+      }
+    ]
+  },
+  {
+    "id": "train_5338",
+    "image": "ChartQA/train_0025303.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of gay and lesbian Americans said they live alone?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "29.3"
+      }
+    ]
+  },
+  {
+    "id": "train_5415",
+    "image": "ChartQA/train_0023956.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of millennial mothers share information about retail stores with others?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "93"
+      }
+    ]
+  },
+  {
+    "id": "train_5418",
+    "image": "ChartQA/train_0021462.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the infant mortality rate in Mongolia in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "13.4"
+      }
+    ]
+  },
+  {
+    "id": "train_5427",
+    "image": "ChartQA/train_0011085.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many cars were registered in Great Britain in 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "237149"
+      }
+    ]
+  },
+  {
+    "id": "train_5442",
+    "image": "ChartQA/train_0004871.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the distribution of sum of India and China?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "72"
+      }
+    ]
+  },
+  {
+    "id": "train_5582",
+    "image": "ChartQA/train_0009639.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the population of Cuba in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "11.33"
+      }
+    ]
+  },
+  {
+    "id": "train_5657",
+    "image": "ChartQA/train_0001539.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nDoes the difference of smallest two bar is 1/3rd of the largest bar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "No"
+      }
+    ]
+  },
+  {
+    "id": "train_5805",
+    "image": "ChartQA/train_0008254.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the consumer spending on alcoholic beverages and tobacco in the third quarter of 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "11772"
+      }
+    ]
+  },
+  {
+    "id": "train_5810",
+    "image": "ChartQA/train_0023160.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was South Dakota's real GDP in dollars in 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "47.56"
+      }
+    ]
+  },
+  {
+    "id": "train_5861",
+    "image": "ChartQA/train_0004038.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of share of respondent use Facebook messenger once every few days?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "14"
+      }
+    ]
+  },
+  {
+    "id": "train_5898",
+    "image": "ChartQA/train_0003217.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many issues have over 65 respondents choosing disapprove?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "train_5918",
+    "image": "ChartQA/train_0021607.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many people were covered by individual life insurance in Italy in 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "25.35"
+      }
+    ]
+  },
+  {
+    "id": "train_6008",
+    "image": "ChartQA/train_0007593.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Togo's gross domestic product in 2016?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "6.03"
+      }
+    ]
+  },
+  {
+    "id": "train_6013",
+    "image": "ChartQA/train_0001402.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nAre all the values the same?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ]
+  },
+  {
+    "id": "train_6016",
+    "image": "ChartQA/train_0016970.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn what year did dollar stores reach 24.03 billion dollars?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2011"
+      }
+    ]
+  },
+  {
+    "id": "train_6027",
+    "image": "ChartQA/train_0020760.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was South Korea's per capita GNI in the previous year?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "31880.6"
+      }
+    ]
+  },
+  {
+    "id": "train_6050",
+    "image": "ChartQA/train_0015797.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the credit bureau coverage among adults in Vietnam in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "20.6"
+      }
+    ]
+  },
+  {
+    "id": "train_6158",
+    "image": "ChartQA/train_0000039.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the product of all the values in 2015?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "19800"
+      }
+    ]
+  },
+  {
+    "id": "train_6249",
+    "image": "ChartQA/train_0019668.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nAs of march 2020, how many enterprises had a turnover of more than 5 million GBP in the travel agency, tour operator and related activities sector?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "590"
+      }
+    ]
+  },
+  {
+    "id": "train_6310",
+    "image": "ChartQA/train_0007415.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn what year was the U.S. dollar value used to determine the median household income for low-paid workers in the lowest quintile?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2019"
+      }
+    ]
+  },
+  {
+    "id": "train_6573",
+    "image": "ChartQA/train_0013009.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the value of U.S. exports to Taiwan in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "30.5"
+      }
+    ]
+  },
+  {
+    "id": "train_6645",
+    "image": "ChartQA/train_0019562.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the youth unemployment rate in Iraq in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "25.16"
+      }
+    ]
+  },
+  {
+    "id": "train_6647",
+    "image": "ChartQA/train_0000236.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the value of Favor graph 47 in Dec 2015?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ]
+  },
+  {
+    "id": "train_6673",
+    "image": "ChartQA/train_0013530.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the highest percentage of new passenger car registrations with all-electric propulsion in the European Union in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "5.3"
+      }
+    ]
+  },
+  {
+    "id": "train_6729",
+    "image": "ChartQA/train_0008157.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the population of the Washington-Altington-Alexandria metropolitan area in the previous year?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "6256312"
+      }
+    ]
+  },
+  {
+    "id": "train_6809",
+    "image": "ChartQA/train_0009657.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of young people in the UK reported that the current coronavirus pandemic and the resulting public health measures have made their mental health\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "51"
+      }
+    ]
+  },
+  {
+    "id": "train_6905",
+    "image": "ChartQA/train_0003182.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich country has the largest bar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Colombia"
+      }
+    ]
+  },
+  {
+    "id": "train_7036",
+    "image": "ChartQA/train_0012873.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the predicted number of smartphone users in Russia by 2025?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "114.61"
+      }
+    ]
+  },
+  {
+    "id": "train_7050",
+    "image": "ChartQA/train_0015592.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the total transfer expenditure for the 2017/18 season?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1928.74"
+      }
+    ]
+  },
+  {
+    "id": "train_7059",
+    "image": "ChartQA/train_0025923.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the highest number of prisoners who committed suicide in Italy between 2000 and 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "72"
+      }
+    ]
+  },
+  {
+    "id": "train_7077",
+    "image": "ChartQA/train_0010597.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of Brits are not scared of contracting coronavirus?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "26"
+      }
+    ]
+  },
+  {
+    "id": "train_7117",
+    "image": "ChartQA/train_0010874.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many small and medium enterprises did the UK have in the cosmetics manufacturing industry in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "652"
+      }
+    ]
+  },
+  {
+    "id": "train_7297",
+    "image": "ChartQA/train_0012915.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the dollar amount of floor covering store sales in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "24.05"
+      }
+    ]
+  },
+  {
+    "id": "train_7328",
+    "image": "ChartQA/train_0009647.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many Facebook fans did Arsenal have in November 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "37.74"
+      }
+    ]
+  },
+  {
+    "id": "train_7376",
+    "image": "ChartQA/train_0005312.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich country does grey indicate?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Vietnam"
+      }
+    ]
+  },
+  {
+    "id": "train_7447",
+    "image": "ChartQA/train_0003051.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the ration of largest bar an second lowest bar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "19"
+      }
+    ]
+  },
+  {
+    "id": "train_7510",
+    "image": "ChartQA/train_0027734.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much money did the telecommunications industry receive through merger and acquisition between 2005 and 2015?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "12.6"
+      }
+    ]
+  },
+  {
+    "id": "train_7536",
+    "image": "ChartQA/train_0015548.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the sales volume of potato chips in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "188777"
+      }
+    ]
+  },
+  {
+    "id": "train_7540",
+    "image": "ChartQA/train_0024035.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is Iceland's total surface area?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "103000"
+      }
+    ]
+  },
+  {
+    "id": "train_7573",
+    "image": "ChartQA/train_0003828.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the colour of conventional in pie segment?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "gray"
+      }
+    ]
+  },
+  {
+    "id": "train_7688",
+    "image": "ChartQA/train_0002573.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the average of blue bars smaller than the median of green bars?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ]
+  },
+  {
+    "id": "train_7749",
+    "image": "ChartQA/train_0014265.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was IBM's net income in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "5.59"
+      }
+    ]
+  },
+  {
+    "id": "train_7857",
+    "image": "ChartQA/train_0025083.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Kuwait's arms imports worth in 2015?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "339"
+      }
+    ]
+  },
+  {
+    "id": "train_8118",
+    "image": "ChartQA/train_0025799.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much value did the mining industry add to Ohio's GDP in 2012?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "17.65"
+      }
+    ]
+  },
+  {
+    "id": "train_8136",
+    "image": "ChartQA/train_0012588.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the average ticket price for Milwaukee Bucks games in 2006/07?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "46.03"
+      }
+    ]
+  },
+  {
+    "id": "train_8137",
+    "image": "ChartQA/train_0006258.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich year has the highest number of employees in agency?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2018"
+      }
+    ]
+  },
+  {
+    "id": "train_8292",
+    "image": "ChartQA/train_0014848.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many bushels of corn were exported from the United States in 2001?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1901"
+      }
+    ]
+  },
+  {
+    "id": "train_8323",
+    "image": "ChartQA/train_0015433.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many children did the average woman of childbearing age have in Germany in 1800?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "5.4"
+      }
+    ]
+  },
+  {
+    "id": "train_8347",
+    "image": "ChartQA/train_0003640.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the leading sentiment?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Negative"
+      }
+    ]
+  },
+  {
+    "id": "train_8394",
+    "image": "ChartQA/train_0016229.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the voter turnout of eligible voters in the 2019 United Kingdom General Election?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "67.3"
+      }
+    ]
+  },
+  {
+    "id": "train_8397",
+    "image": "ChartQA/train_0018300.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many of Dillard's' stores were located in Texas?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "57"
+      }
+    ]
+  },
+  {
+    "id": "train_8408",
+    "image": "ChartQA/train_0021208.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much did retail sales values in Asia drop by?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1225"
+      }
+    ]
+  },
+  {
+    "id": "train_8415",
+    "image": "ChartQA/train_0022642.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the profit of HSBC in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "6.1"
+      }
+    ]
+  },
+  {
+    "id": "train_8462",
+    "image": "ChartQA/train_0024283.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the B2B e-commerce value of computer and computer peripheral equipment and software sales in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "83324"
+      }
+    ]
+  },
+  {
+    "id": "train_8475",
+    "image": "ChartQA/train_0015406.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the annual growth rate of the automotive industry?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "6.4"
+      }
+    ]
+  },
+  {
+    "id": "train_8480",
+    "image": "ChartQA/train_0012063.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Bayern Munich's total market value in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "874.65"
+      }
+    ]
+  },
+  {
+    "id": "train_8498",
+    "image": "ChartQA/train_0017061.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the value of pharmaceutical exports from Indonesia in US dollars in 2014?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "508.89"
+      }
+    ]
+  },
+  {
+    "id": "train_8614",
+    "image": "ChartQA/train_0017642.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much was tobacco tax revenue in the United States in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "12.46"
+      }
+    ]
+  },
+  {
+    "id": "train_8716",
+    "image": "ChartQA/train_0001917.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many age groups have recorded a suicide rate of more than 6 over the years?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "train_8753",
+    "image": "ChartQA/train_0012222.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the estimated lifetime cost for a 25 year old patient suffering from paraplegia in the United States?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2524270"
+      }
+    ]
+  },
+  {
+    "id": "train_8776",
+    "image": "ChartQA/train_0011410.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nBy what year was it expected that Iceland would have slightly more men than women?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2029"
+      }
+    ]
+  },
+  {
+    "id": "train_8800",
+    "image": "ChartQA/train_0015868.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much did iced coffee increase during March Madness weekday game days?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "31"
+      }
+    ]
+  },
+  {
+    "id": "train_8837",
+    "image": "ChartQA/train_0022925.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many goats were produced in Indonesia in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "18.98"
+      }
+    ]
+  },
+  {
+    "id": "train_8873",
+    "image": "ChartQA/train_0022814.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho has the most hits in Kansas City Royals franchise history?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "George Brett"
+      }
+    ]
+  },
+  {
+    "id": "train_9057",
+    "image": "ChartQA/train_0011126.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much of Canada's real GDP did mining contribute in 2009?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "22197"
+      }
+    ]
+  },
+  {
+    "id": "train_9077",
+    "image": "ChartQA/train_0011037.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat country was Libya's most important export partner in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Italy"
+      }
+    ]
+  },
+  {
+    "id": "train_9086",
+    "image": "ChartQA/train_0002512.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the largest value of the purple bar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "72"
+      }
+    ]
+  },
+  {
+    "id": "train_9117",
+    "image": "ChartQA/train_0004841.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the difference between very high and rather high?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "21"
+      }
+    ]
+  },
+  {
+    "id": "train_9126",
+    "image": "ChartQA/train_0021946.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many robberies were reported per 100,000 residents in Canada in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "61.98"
+      }
+    ]
+  },
+  {
+    "id": "train_9132",
+    "image": "ChartQA/train_0013299.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of tourism businesses in Kenya estimated a revenue loss above 2.5 million shillings in the first half of 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "45"
+      }
+    ]
+  },
+  {
+    "id": "train_9256",
+    "image": "ChartQA/train_0001707.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich year recorded the highest suicide rate among the people between the age group of 50-69 years?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1990"
+      }
+    ]
+  },
+  {
+    "id": "train_9325",
+    "image": "ChartQA/train_0026373.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much did physical sales fall?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "25.8"
+      }
+    ]
+  },
+  {
+    "id": "train_9336",
+    "image": "ChartQA/train_0014777.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of Bulgarians aged 25 and over had attained a higher secondary or tertiary education in 2016?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "82.3"
+      }
+    ]
+  },
+  {
+    "id": "train_9458",
+    "image": "ChartQA/train_0015080.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many Indian rupees did dung from Delhi account for in the Indian economy in fiscal year 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "216.8"
+      }
+    ]
+  },
+  {
+    "id": "train_9528",
+    "image": "ChartQA/train_0014331.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many dollars were the total assets of CVS Health Corporation in dollars from 2005 to 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "230715"
+      }
+    ]
+  },
+  {
+    "id": "train_9637",
+    "image": "ChartQA/train_0026211.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many passenger journeys were made with the Docklands Light Railway in 2000/01?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "38.4"
+      }
+    ]
+  },
+  {
+    "id": "train_9652",
+    "image": "ChartQA/train_0028131.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the population density per square kilometer in Mali in 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "15.64"
+      }
+    ]
+  },
+  {
+    "id": "train_9678",
+    "image": "ChartQA/train_0015477.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat age group had the most Nokia customers?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "55+"
+      }
+    ]
+  },
+  {
+    "id": "train_9761",
+    "image": "ChartQA/train_0013599.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the GDP of England in 2013?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "106"
+      }
+    ]
+  },
+  {
+    "id": "train_9859",
+    "image": "ChartQA/train_0012375.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many people died in Denmark in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "53958"
+      }
+    ]
+  },
+  {
+    "id": "train_9861",
+    "image": "ChartQA/train_0008114.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the value of U.S. exports to Africa in dollars in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "22.15"
+      }
+    ]
+  },
+  {
+    "id": "train_9865",
+    "image": "ChartQA/train_0022030.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Google's most recent customer satisfaction score?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "79"
+      }
+    ]
+  },
+  {
+    "id": "train_9877",
+    "image": "ChartQA/train_0020320.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much did Mexico's daily TV time increase?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "21"
+      }
+    ]
+  },
+  {
+    "id": "train_9903",
+    "image": "ChartQA/train_0028166.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn what year did electric vehicles see a significant increase in emissions?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2008"
+      }
+    ]
+  },
+  {
+    "id": "train_9982",
+    "image": "ChartQA/train_0017427.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn what year did France begin to have financial and insurance activities?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2008"
+      }
+    ]
+  },
+  {
+    "id": "train_9995",
+    "image": "ChartQA/train_0000762.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the percentage of all teens who have never been in a romantic relationship?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "64"
+      }
+    ]
+  },
+  {
+    "id": "train_10064",
+    "image": "ChartQA/train_0002749.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the sum of the two largest green bars greater than the largest orange bar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ]
+  },
+  {
+    "id": "train_10121",
+    "image": "ChartQA/train_0005686.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nFind the number from the chart, 9% , 6.9%, 8.2%, next what ?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "6.2"
+      }
+    ]
+  },
+  {
+    "id": "train_10144",
+    "image": "ChartQA/train_0022367.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the share of agriculture in Azerbaijan's gross domestic product in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "5.72"
+      }
+    ]
+  },
+  {
+    "id": "train_10172",
+    "image": "ChartQA/train_0002131.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the sum of the two largest green bars greater than the sum of two bars in Canada?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ]
+  },
+  {
+    "id": "train_10254",
+    "image": "ChartQA/train_0001828.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich country is represented by red color line?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Mozambique"
+      }
+    ]
+  },
+  {
+    "id": "train_10341",
+    "image": "ChartQA/train_0012317.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the GDP of Greenland in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "19.89"
+      }
+    ]
+  },
+  {
+    "id": "train_10525",
+    "image": "ChartQA/train_0020074.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn what year was the value of human and animal blood imported to the UK?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2001"
+      }
+    ]
+  },
+  {
+    "id": "train_10541",
+    "image": "ChartQA/train_0021697.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the population of Lebanon in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "6.83"
+      }
+    ]
+  },
+  {
+    "id": "train_10548",
+    "image": "ChartQA/train_0012808.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of the gambling market did bingo account for from October 2012 to September 2013?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "id": "train_10610",
+    "image": "ChartQA/train_0014605.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much revenue did downloaded adult audiobooks generate in 2013?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "131.6"
+      }
+    ]
+  },
+  {
+    "id": "train_10627",
+    "image": "ChartQA/train_0013600.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the value of wholesale sales in the U.S. in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "96.49"
+      }
+    ]
+  },
+  {
+    "id": "train_10639",
+    "image": "ChartQA/train_0021057.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Yahoo's GAAP revenue in the most recent quarter?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1327"
+      }
+    ]
+  },
+  {
+    "id": "train_10670",
+    "image": "ChartQA/train_0020206.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many people were employed in the financial services sector in 2010?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1.1"
+      }
+    ]
+  },
+  {
+    "id": "train_10686",
+    "image": "ChartQA/train_0000591.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the Denial values the least value in the Pie chart?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ]
+  },
+  {
+    "id": "train_10756",
+    "image": "ChartQA/train_0015033.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much iron ore was consumed worldwide in 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2146.2"
+      }
+    ]
+  },
+  {
+    "id": "train_10828",
+    "image": "ChartQA/train_0025356.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much were gate revenues generated in 2010?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "39.57"
+      }
+    ]
+  },
+  {
+    "id": "train_10892",
+    "image": "ChartQA/train_0006213.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the average of Pathfinder ?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "8568.67"
+      }
+    ]
+  },
+  {
+    "id": "train_11130",
+    "image": "ChartQA/train_0022099.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the turnover of UK wholesalers in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "907464"
+      }
+    ]
+  },
+  {
+    "id": "train_11136",
+    "image": "ChartQA/train_0009726.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many deals were there in 2011 for secondary buyouts?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "263"
+      }
+    ]
+  },
+  {
+    "id": "train_11146",
+    "image": "ChartQA/train_0016461.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many people were tested for the coronavirus in week 49?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "261229"
+      }
+    ]
+  },
+  {
+    "id": "train_11256",
+    "image": "ChartQA/train_0006798.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the value of gray bar in 2017?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2271.39"
+      }
+    ]
+  },
+  {
+    "id": "train_11352",
+    "image": "ChartQA/train_0018796.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many consumer reach points did Warburtons have in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "533"
+      }
+    ]
+  },
+  {
+    "id": "train_11394",
+    "image": "ChartQA/train_0026742.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much did robotic lawn mowers generate sales of in the first 6 months of 2014?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "53"
+      }
+    ]
+  },
+  {
+    "id": "train_11414",
+    "image": "ChartQA/train_0021925.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many deaths were caused by diseases in the circulatory system in Sweden in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "28195"
+      }
+    ]
+  },
+  {
+    "id": "train_11467",
+    "image": "ChartQA/train_0014116.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Volkswagen's revenue in the 2020 fiscal year?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "222.88"
+      }
+    ]
+  },
+  {
+    "id": "train_11508",
+    "image": "ChartQA/train_0015705.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn what year did the number of employees at HSBC decrease?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2010"
+      }
+    ]
+  },
+  {
+    "id": "train_11509",
+    "image": "ChartQA/train_0008709.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was World Wrestling Entertainment's global revenue in the previous year?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "960.4"
+      }
+    ]
+  },
+  {
+    "id": "train_11510",
+    "image": "ChartQA/train_0023157.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat country is the leading country for jobs in biofuels?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Brazil"
+      }
+    ]
+  },
+  {
+    "id": "train_11526",
+    "image": "ChartQA/train_0016384.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of the population of Newfoundland and Labrador was considered to be in low income in 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "16"
+      }
+    ]
+  },
+  {
+    "id": "train_11531",
+    "image": "ChartQA/train_0014079.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the youth unemployment rate in Burundi in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2.62"
+      }
+    ]
+  },
+  {
+    "id": "train_11557",
+    "image": "ChartQA/train_0007516.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the government expenditure in the first quarter of 2009?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "5.49"
+      }
+    ]
+  },
+  {
+    "id": "train_11713",
+    "image": "ChartQA/train_0003487.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich place shows more then 60k value in the graph?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "[Singapore, Luxembourg]"
+      }
+    ]
+  },
+  {
+    "id": "train_11939",
+    "image": "ChartQA/train_0009898.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn what year was a small increase in the number of stillborn children visible again?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2015"
+      }
+    ]
+  },
+  {
+    "id": "train_12039",
+    "image": "ChartQA/train_0022215.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat team had the highest market value as of 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "F91 Dudelange"
+      }
+    ]
+  },
+  {
+    "id": "train_12060",
+    "image": "ChartQA/train_0012318.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of mobile app developers are based in North America?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "29.4"
+      }
+    ]
+  },
+  {
+    "id": "train_12077",
+    "image": "ChartQA/train_0023467.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the global OTC sales market estimated to grow to by 2028?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1194"
+      }
+    ]
+  },
+  {
+    "id": "train_12115",
+    "image": "ChartQA/train_0008573.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many dollars is the lithium-ion battery market estimated to reach by 2015?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "4422"
+      }
+    ]
+  },
+  {
+    "id": "train_12167",
+    "image": "ChartQA/train_0001116.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is green bar category?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Child growth failure"
+      }
+    ]
+  },
+  {
+    "id": "train_12191",
+    "image": "ChartQA/train_0019759.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn what year did the import volume of rabbit meat reach its highest point?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2012"
+      }
+    ]
+  },
+  {
+    "id": "train_12195",
+    "image": "ChartQA/train_0014073.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many people visited the Mount Rushmore National Memorial in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2.07"
+      }
+    ]
+  },
+  {
+    "id": "train_12311",
+    "image": "ChartQA/train_0011201.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many lawyers did Seyfarth Shaw employ in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "888"
+      }
+    ]
+  },
+  {
+    "id": "train_12374",
+    "image": "ChartQA/train_0009477.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the production value of Germany's construction industry in 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "314062"
+      }
+    ]
+  },
+  {
+    "id": "train_12497",
+    "image": "ChartQA/train_0024934.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the highest grossing Bollywood movie produced in India in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Street Dancer 3"
+      }
+    ]
+  },
+  {
+    "id": "train_12528",
+    "image": "ChartQA/train_0002038.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the lowest value of the navy blue bar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "28"
+      }
+    ]
+  },
+  {
+    "id": "train_12537",
+    "image": "ChartQA/train_0021511.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of audiovisual services were exported to the UK in 2012?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "24"
+      }
+    ]
+  },
+  {
+    "id": "train_12538",
+    "image": "ChartQA/train_0012855.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the customer satisfaction score of Amazon in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "79"
+      }
+    ]
+  },
+  {
+    "id": "train_12560",
+    "image": "ChartQA/train_0018362.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the estimated value of the global human growth hormone market in 2016?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3.7"
+      }
+    ]
+  },
+  {
+    "id": "train_12630",
+    "image": "ChartQA/train_0016202.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Facebook's advertising revenue in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "69655"
+      }
+    ]
+  },
+  {
+    "id": "train_12769",
+    "image": "ChartQA/train_0022311.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of 25 to 34 year olds used the TikTok app?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "9.3"
+      }
+    ]
+  },
+  {
+    "id": "train_12899",
+    "image": "ChartQA/train_0010999.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn what state did 31.8 percent of the Australian population live?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "New South Wales"
+      }
+    ]
+  },
+  {
+    "id": "train_12917",
+    "image": "ChartQA/train_0000766.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat color is the segment for women?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "gray"
+      }
+    ]
+  },
+  {
+    "id": "train_12924",
+    "image": "ChartQA/train_0009853.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many oncology practices were in the western part of the US in 2013?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "24"
+      }
+    ]
+  },
+  {
+    "id": "train_12966",
+    "image": "ChartQA/train_0025464.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of British adults believed that Harry and Meghan had received overly critical treatment from the media prior to the interview?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "44"
+      }
+    ]
+  },
+  {
+    "id": "train_12970",
+    "image": "ChartQA/train_0008090.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich country registered the largest number of Venezuelans with recognized refugee status?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Spain"
+      }
+    ]
+  },
+  {
+    "id": "train_12982",
+    "image": "ChartQA/train_0025903.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many video views did Warner Media-Turner and Warner Bros. have on social media in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "611"
+      }
+    ]
+  },
+  {
+    "id": "train_13001",
+    "image": "ChartQA/train_0019765.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the youth unemployment rate in Canada in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "11.04"
+      }
+    ]
+  },
+  {
+    "id": "train_13008",
+    "image": "ChartQA/train_0016578.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many families lived in Lombardy in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "4525032"
+      }
+    ]
+  },
+  {
+    "id": "train_13011",
+    "image": "ChartQA/train_0015991.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat segment of Pfizer's business did the Consumer Healthcare business merge with GSK in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Biopharma"
+      }
+    ]
+  },
+  {
+    "id": "train_13055",
+    "image": "ChartQA/train_0010834.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the average salary for a player aged 23-29 in the Bundesliga football league?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0.9"
+      }
+    ]
+  },
+  {
+    "id": "train_13080",
+    "image": "ChartQA/train_0001278.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhich country is represented by Brown bar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Nepal"
+      }
+    ]
+  },
+  {
+    "id": "train_13183",
+    "image": "ChartQA/train_0004520.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat region contributes highest revenue?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Europe"
+      }
+    ]
+  },
+  {
+    "id": "train_13272",
+    "image": "ChartQA/train_0000159.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the value of Confidence in US president trump more then Favourable view of US?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ]
+  },
+  {
+    "id": "train_13311",
+    "image": "ChartQA/train_0026572.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many liters of soft drinks were consumed in the EU in 2013?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "49708.7"
+      }
+    ]
+  },
+  {
+    "id": "train_13399",
+    "image": "ChartQA/train_0016139.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the youth unemployment rate in Tanzania in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3.6"
+      }
+    ]
+  },
+  {
+    "id": "train_13474",
+    "image": "ChartQA/train_0023094.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many visits did Aliexpress.com receive in a six month period?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "7.34"
+      }
+    ]
+  },
+  {
+    "id": "train_13575",
+    "image": "ChartQA/train_0019904.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the projected number of caregivers in the U.S. by 2024?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2.3"
+      }
+    ]
+  },
+  {
+    "id": "train_13610",
+    "image": "ChartQA/train_0025824.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of people saw vandalism, graffiti or damage to property as common in their area from 2005 to 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "8"
+      }
+    ]
+  },
+  {
+    "id": "train_13631",
+    "image": "ChartQA/train_0016413.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much did the African foreign direct investments in the United States amount to in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "9.82"
+      }
+    ]
+  },
+  {
+    "id": "train_13704",
+    "image": "ChartQA/train_0014457.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many dollars of personal health care expenditure was funded by the Medicaid program in 1990?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "69.7"
+      }
+    ]
+  },
+  {
+    "id": "train_13743",
+    "image": "ChartQA/train_0022969.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many dollars did the U.S. vision care market generate from online contact lenses sales in 2015?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "669"
+      }
+    ]
+  },
+  {
+    "id": "train_13811",
+    "image": "ChartQA/train_0023398.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of moviegoers said they thought a movie stayed in theaters for two to three weeks?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "38"
+      }
+    ]
+  },
+  {
+    "id": "train_13953",
+    "image": "ChartQA/train_0014693.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the forecast production of biodiesel in Canada in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "375"
+      }
+    ]
+  },
+  {
+    "id": "train_14059",
+    "image": "ChartQA/train_0024254.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen was the last season of the Detroit Red Wings franchise in the NHL?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2005/06"
+      }
+    ]
+  },
+  {
+    "id": "train_14286",
+    "image": "ChartQA/train_0018746.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the production cost of electricity generated from coal in dollars per kilowatt hour in 2014?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3.29"
+      }
+    ]
+  },
+  {
+    "id": "train_14357",
+    "image": "ChartQA/train_0027942.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much revenue did Teleflex Medical generate in 2005?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "831"
+      }
+    ]
+  },
+  {
+    "id": "train_14445",
+    "image": "ChartQA/train_0024955.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much value did the mining industry add to Illinois' GDP in 2012?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1.66"
+      }
+    ]
+  },
+  {
+    "id": "train_14472",
+    "image": "ChartQA/train_0020237.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the career rebounds leader of the Boston Celtics?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Bill Russell"
+      }
+    ]
+  },
+  {
+    "id": "train_14494",
+    "image": "ChartQA/train_0017539.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the total amount of state tax revenues in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1090.24"
+      }
+    ]
+  },
+  {
+    "id": "train_14508",
+    "image": "ChartQA/train_0020122.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many pageviews did MSN receive in May 2017?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1810.3"
+      }
+    ]
+  },
+  {
+    "id": "train_14548",
+    "image": "ChartQA/train_0014680.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of the U.S. class I locomotive fleet was built in 2008?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3.4"
+      }
+    ]
+  },
+  {
+    "id": "train_14583",
+    "image": "ChartQA/train_0004716.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat year did Tiffany and Co. have the 2nd most net sales?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2019"
+      }
+    ]
+  },
+  {
+    "id": "train_14684",
+    "image": "ChartQA/train_0003607.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the difference between the 15 to 19 years old and the 40 to 44 years old in %?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "81.9"
+      }
+    ]
+  },
+  {
+    "id": "train_14688",
+    "image": "ChartQA/train_0007702.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much prize money did the UEFA Champions League have as of 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1300"
+      }
+    ]
+  },
+  {
+    "id": "train_14744",
+    "image": "ChartQA/train_0023316.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many iPods were sold worldwide in 2008?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "54.83"
+      }
+    ]
+  },
+  {
+    "id": "train_14779",
+    "image": "ChartQA/train_0016100.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the estimated revenue of the National Basketball Association in 2019/20?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "300"
+      }
+    ]
+  },
+  {
+    "id": "train_14852",
+    "image": "ChartQA/train_0019494.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho was the most valuable player at the 2018 FIFA World Cup?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Aleksandr Golovin"
+      }
+    ]
+  },
+  {
+    "id": "train_14862",
+    "image": "ChartQA/train_0008216.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much did the willingness to communicate by IM decrease in 2014?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "id": "train_14867",
+    "image": "ChartQA/train_0021288.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the annual production value of Sweden's manufacturing sector of rubber and plastic products in 2017?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "4948.4"
+      }
+    ]
+  },
+  {
+    "id": "train_14899",
+    "image": "ChartQA/train_0000241.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the average of all the value above 75?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "77.5"
+      }
+    ]
+  },
+  {
+    "id": "train_15006",
+    "image": "ChartQA/train_0012370.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much money did Cineplex generate in Canadian dollars in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "132.71"
+      }
+    ]
+  },
+  {
+    "id": "train_15020",
+    "image": "ChartQA/train_0016997.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich borough had the most hotel rooms?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Camden"
+      }
+    ]
+  },
+  {
+    "id": "train_15029",
+    "image": "ChartQA/train_0014760.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many people lived in Asia in mid-2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "4586.93"
+      }
+    ]
+  },
+  {
+    "id": "train_15065",
+    "image": "ChartQA/train_0009237.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the production output of shale gas in Texas in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "7440"
+      }
+    ]
+  },
+  {
+    "id": "train_15122",
+    "image": "ChartQA/train_0015713.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the market value of Shinji Kagawa?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "13"
+      }
+    ]
+  },
+  {
+    "id": "train_15123",
+    "image": "ChartQA/train_0023281.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many Danish kroner were there in 2010?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "395.3"
+      }
+    ]
+  },
+  {
+    "id": "train_15220",
+    "image": "ChartQA/train_0012926.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn what year did the value of e-commerce sales in South Korea reach more than 159 trillion South Korean won?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2020"
+      }
+    ]
+  },
+  {
+    "id": "train_15338",
+    "image": "ChartQA/train_0016815.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat other canton has the highest number of confirmed cases of COVID-19?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Vaud"
+      }
+    ]
+  },
+  {
+    "id": "train_15360",
+    "image": "ChartQA/train_0007639.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Greece's debt in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "300.98"
+      }
+    ]
+  },
+  {
+    "id": "train_15379",
+    "image": "ChartQA/train_0000171.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the median value of orange graph?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "56.5"
+      }
+    ]
+  },
+  {
+    "id": "train_15510",
+    "image": "ChartQA/train_0019973.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho was the main supplier of natural gas to Italy in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Russia"
+      }
+    ]
+  },
+  {
+    "id": "train_15540",
+    "image": "ChartQA/train_0002128.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat does the yellow bar represent ?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Do not identify as Hispanic"
+      }
+    ]
+  },
+  {
+    "id": "train_15578",
+    "image": "ChartQA/train_0013290.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many people visited Walt Disney World in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "20.96"
+      }
+    ]
+  },
+  {
+    "id": "train_15710",
+    "image": "ChartQA/train_0009669.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the net income of Deutsche Bank in the third quarter of 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "309"
+      }
+    ]
+  },
+  {
+    "id": "train_15802",
+    "image": "ChartQA/train_0026102.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many Canadians followed a vegetarian diet in 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2.3"
+      }
+    ]
+  },
+  {
+    "id": "train_15816",
+    "image": "ChartQA/train_0011374.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Luxair's score out of five?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "4.11"
+      }
+    ]
+  },
+  {
+    "id": "train_15834",
+    "image": "ChartQA/train_0002969.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the difference between the total of all the groups� responses?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0.29"
+      }
+    ]
+  },
+  {
+    "id": "train_15843",
+    "image": "ChartQA/train_0022910.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage is the food and grocery sector forecast to grow the most out of the food and non-food sectors?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3.9"
+      }
+    ]
+  },
+  {
+    "id": "train_15856",
+    "image": "ChartQA/train_0020797.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the crude death rate in Sweden in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "8.6"
+      }
+    ]
+  },
+  {
+    "id": "train_15861",
+    "image": "ChartQA/train_0022490.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the government revenue in the Netherlands in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "351.6"
+      }
+    ]
+  },
+  {
+    "id": "train_15931",
+    "image": "ChartQA/train_0002157.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the ratio between the two factors, in U.S adults comparsion ?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0.888194444"
+      }
+    ]
+  },
+  {
+    "id": "train_15955",
+    "image": "ChartQA/train_0021575.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the CPI in the Western United States in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "275.06"
+      }
+    ]
+  },
+  {
+    "id": "train_15964",
+    "image": "ChartQA/train_0008775.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the career rushing leader of the Green Bay Packers?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Ahman Green"
+      }
+    ]
+  },
+  {
+    "id": "train_16050",
+    "image": "ChartQA/train_0023366.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the second largest car rental company in the EU in 2015?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Sixt"
+      }
+    ]
+  },
+  {
+    "id": "train_16118",
+    "image": "ChartQA/train_0016834.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the most-pirated TV show in 2015?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Game of Thrones"
+      }
+    ]
+  },
+  {
+    "id": "train_16408",
+    "image": "ChartQA/train_0005793.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the  percentage sum of the age structure of the highest and lowest  age between 0-14?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "58.79"
+      }
+    ]
+  },
+  {
+    "id": "train_16437",
+    "image": "ChartQA/train_0003983.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the median value of graph from 2014 to 2016?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "4046"
+      }
+    ]
+  },
+  {
+    "id": "train_16699",
+    "image": "ChartQA/train_0012866.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much was H&M's turnover in Swedish kronor in 2021?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "233"
+      }
+    ]
+  },
+  {
+    "id": "train_16712",
+    "image": "ChartQA/train_0028070.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the Slovenian production value of paper and paper products in 2017?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "798.9"
+      }
+    ]
+  },
+  {
+    "id": "train_16738",
+    "image": "ChartQA/train_0000560.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the color of DK?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "gray"
+      }
+    ]
+  },
+  {
+    "id": "train_16920",
+    "image": "ChartQA/train_0019438.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the gross output of the mining industry in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "579.9"
+      }
+    ]
+  },
+  {
+    "id": "train_16934",
+    "image": "ChartQA/train_0004915.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat fraction are the cases from 13-17 and 18-29 age groups out of the total number of active coronavirus (COVID-19) infections?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0.5"
+      }
+    ]
+  },
+  {
+    "id": "train_16969",
+    "image": "ChartQA/train_0024079.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many U.S. domestic mainline air carrier enplanements were there in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "654"
+      }
+    ]
+  },
+  {
+    "id": "train_17040",
+    "image": "ChartQA/train_0008109.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the producer price index of metal cutting machine tools in 2001?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "158.8"
+      }
+    ]
+  },
+  {
+    "id": "train_17048",
+    "image": "ChartQA/train_0017209.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many times has Bob Gibson won the most games in St. Louis Cardinals history?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "251"
+      }
+    ]
+  },
+  {
+    "id": "train_17057",
+    "image": "ChartQA/train_0009857.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho won the 1992 US presidential election?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "George H. W. Bush"
+      }
+    ]
+  },
+  {
+    "id": "train_17143",
+    "image": "ChartQA/train_0027478.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much did the sales of supplements and vitamins increase in Colombia?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "82"
+      }
+    ]
+  },
+  {
+    "id": "train_17176",
+    "image": "ChartQA/train_0012202.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich country was Brazil's main export partner for beef and veal in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "China"
+      }
+    ]
+  },
+  {
+    "id": "train_17247",
+    "image": "ChartQA/train_0009077.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much capital did the biotech industry in the U.S. and Europe raise in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "115600"
+      }
+    ]
+  },
+  {
+    "id": "train_17410",
+    "image": "ChartQA/train_0010046.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the most used illicit drug in Canada?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Cannabis"
+      }
+    ]
+  },
+  {
+    "id": "train_17457",
+    "image": "ChartQA/train_0007129.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the average of all the blue bars ?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "35.4"
+      }
+    ]
+  },
+  {
+    "id": "train_17465",
+    "image": "ChartQA/train_0013155.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many practical driving tests were successful in the UK in 2019/20?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1599566"
+      }
+    ]
+  },
+  {
+    "id": "train_17515",
+    "image": "ChartQA/train_0019047.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the total income of the Medicare program in dollars 50 years later?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "794.8"
+      }
+    ]
+  },
+  {
+    "id": "train_17612",
+    "image": "ChartQA/train_0014247.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many women lived in Spain as of July 2017?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "24132356"
+      }
+    ]
+  },
+  {
+    "id": "train_17622",
+    "image": "ChartQA/train_0010553.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of Veolia's waste revenue came from hazardous and liquid waste activities?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "24"
+      }
+    ]
+  },
+  {
+    "id": "train_17678",
+    "image": "ChartQA/train_0018333.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many hospital beds per 1,000 South Koreans were there in 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "12.43"
+      }
+    ]
+  },
+  {
+    "id": "train_17694",
+    "image": "ChartQA/train_0013003.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many companies did the assistive technology segment have in 2017?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "347"
+      }
+    ]
+  },
+  {
+    "id": "train_17699",
+    "image": "ChartQA/train_0002365.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the difference between medians of green and blue bars?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "23"
+      }
+    ]
+  },
+  {
+    "id": "train_17798",
+    "image": "ChartQA/train_0023084.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many enterprises made games and toys in Denmark in 2016?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "95"
+      }
+    ]
+  },
+  {
+    "id": "train_17816",
+    "image": "ChartQA/train_0005547.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the difference between Highest increase and decrease percentage ?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "train_17869",
+    "image": "ChartQA/train_0002449.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the ratio between choosing to delete the app and adjust privacy settings?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1.120833333"
+      }
+    ]
+  },
+  {
+    "id": "train_17900",
+    "image": "ChartQA/train_0019000.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the total amount of foreign debt services in 2010?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "298.93"
+      }
+    ]
+  },
+  {
+    "id": "train_18031",
+    "image": "ChartQA/train_0011039.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much revenue did Barcelona generate during the 2019/2020 season?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "715.1"
+      }
+    ]
+  },
+  {
+    "id": "train_18037",
+    "image": "ChartQA/train_0024039.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat country had 798 fewer deaths in 2019 due to terrorism than in 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Nigeria"
+      }
+    ]
+  },
+  {
+    "id": "train_18042",
+    "image": "ChartQA/train_0001445.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the sum of Hungary and turkey more then Australia\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "No"
+      }
+    ]
+  },
+  {
+    "id": "train_18065",
+    "image": "ChartQA/train_0017447.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many crimes related to extremism were there in Russia in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "833"
+      }
+    ]
+  },
+  {
+    "id": "train_18105",
+    "image": "ChartQA/train_0027979.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much did non-residential catering contribute to national gross value added in 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "36.9"
+      }
+    ]
+  },
+  {
+    "id": "train_18130",
+    "image": "ChartQA/train_0018542.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many billionaire alumni did Harvard have as of 2013?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "52"
+      }
+    ]
+  },
+  {
+    "id": "train_18168",
+    "image": "ChartQA/train_0013283.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn what year did Thomas Cook expand their summer and winter programs?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2017"
+      }
+    ]
+  },
+  {
+    "id": "train_18236",
+    "image": "ChartQA/train_0024974.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much money was invested in SRI in Italy in 2017?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "52861"
+      }
+    ]
+  },
+  {
+    "id": "train_18291",
+    "image": "ChartQA/train_0001675.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nconsider 1965 as the base year, find out which graph line moves up in the chart?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Total Non Market Work (Men)"
+      }
+    ]
+  },
+  {
+    "id": "train_18333",
+    "image": "ChartQA/train_0005234.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which year did the wages reach the peak?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2019"
+      }
+    ]
+  },
+  {
+    "id": "train_18389",
+    "image": "ChartQA/train_0001846.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhich country data is shown in the chart?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "France"
+      }
+    ]
+  },
+  {
+    "id": "train_18420",
+    "image": "ChartQA/train_0018687.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the global market size for notebooks expected to reach by 2012?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "164.2"
+      }
+    ]
+  },
+  {
+    "id": "train_18435",
+    "image": "ChartQA/train_0014686.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many dollars did people in Singapore transfer to China in 2017?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2763"
+      }
+    ]
+  },
+  {
+    "id": "train_18510",
+    "image": "ChartQA/train_0000774.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the color of DK?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "gray"
+      }
+    ]
+  },
+  {
+    "id": "train_18511",
+    "image": "ChartQA/train_0025032.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the total number of FDI projects in the UK in 2012?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "697"
+      }
+    ]
+  },
+  {
+    "id": "train_18526",
+    "image": "ChartQA/train_0006668.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat does the light blue color indicate?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "White"
+      }
+    ]
+  },
+  {
+    "id": "train_18680",
+    "image": "ChartQA/train_0007588.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen did the population of Barbados begin to show an upward trend?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2008"
+      }
+    ]
+  },
+  {
+    "id": "train_18749",
+    "image": "ChartQA/train_0008308.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the national healthcare expenditure in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "100451"
+      }
+    ]
+  },
+  {
+    "id": "train_18750",
+    "image": "ChartQA/train_0003985.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the ratio of smallest and green segment (in A:B)?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0.5"
+      }
+    ]
+  },
+  {
+    "id": "train_18906",
+    "image": "ChartQA/train_0015563.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat year did Portugal's employment statistics end?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2020"
+      }
+    ]
+  },
+  {
+    "id": "train_18985",
+    "image": "ChartQA/train_0022823.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich country was the second largest exporter of beef and veal in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Hong Kong"
+      }
+    ]
+  },
+  {
+    "id": "train_19081",
+    "image": "ChartQA/train_0025339.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat year did the population of Norway change from 2016 to?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2018"
+      }
+    ]
+  },
+  {
+    "id": "train_19132",
+    "image": "ChartQA/train_0022667.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of Microsoft computers in Brazil detected malware threats during the second quarter of 2016?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "29.4"
+      }
+    ]
+  },
+  {
+    "id": "train_19177",
+    "image": "ChartQA/train_0019871.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many dollars did Ardell Fashion make in sales in 2017?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "18.6"
+      }
+    ]
+  },
+  {
+    "id": "train_19192",
+    "image": "ChartQA/train_0012764.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the average price of a Marlboro or Camel pack in Mexico in January 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "63"
+      }
+    ]
+  },
+  {
+    "id": "train_19199",
+    "image": "ChartQA/train_0006756.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat number is the second tallest navy blue bar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "12.4"
+      }
+    ]
+  },
+  {
+    "id": "train_19236",
+    "image": "ChartQA/train_0006128.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the value of dietary supplements in Europe in 2015 (in billion euros)?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "7.2"
+      }
+    ]
+  },
+  {
+    "id": "train_19264",
+    "image": "ChartQA/train_0019808.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the projected number of online gamers in Vietnam in 2014?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "19"
+      }
+    ]
+  },
+  {
+    "id": "train_19273",
+    "image": "ChartQA/train_0012518.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much did estate and gift tax revenue amount to in 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "17"
+      }
+    ]
+  },
+  {
+    "id": "train_19275",
+    "image": "ChartQA/train_0021031.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is currently training the Under 19s of Feyenoord?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Dirk Kuyt"
+      }
+    ]
+  },
+  {
+    "id": "train_19396",
+    "image": "ChartQA/train_0002701.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the percentage had often in completely made up?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "32"
+      }
+    ]
+  },
+  {
+    "id": "train_19487",
+    "image": "ChartQA/train_0006715.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nFor how many days, the people perceived little or no concern fear below 50%?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "train_19525",
+    "image": "ChartQA/train_0008401.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of the country's gross domestic product did New Zealand spend in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "42.42"
+      }
+    ]
+  },
+  {
+    "id": "train_19576",
+    "image": "ChartQA/train_0027943.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the GDP per capita in Madagascar in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "501.76"
+      }
+    ]
+  },
+  {
+    "id": "train_19614",
+    "image": "ChartQA/train_0024512.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the gross margin's share of furniture and home furnishings sales in U.S. wholesale in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "31.1"
+      }
+    ]
+  },
+  {
+    "id": "train_19658",
+    "image": "ChartQA/train_0009304.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn what year was a report released on John Wiley & Sons Inc.'s global revenue?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2020"
+      }
+    ]
+  },
+  {
+    "id": "train_19703",
+    "image": "ChartQA/train_0016080.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn what year was the total sales value of rusks, biscuits and preserved pastry goods in the UK?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2008"
+      }
+    ]
+  },
+  {
+    "id": "train_19844",
+    "image": "ChartQA/train_0027201.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the volume of refurbished office space in London's West End between 2021 and 2024?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3486474"
+      }
+    ]
+  },
+  {
+    "id": "train_19928",
+    "image": "ChartQA/train_0025744.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat has one of the highest levelized capital costs of any energy source in the US?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Offshore wind"
+      }
+    ]
+  },
+  {
+    "id": "train_20000",
+    "image": "ChartQA/train_0008252.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many deaths occurred due to traffic accidents during New Year's Eve and New Year's Day in Brazil in 2017?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "27"
+      }
+    ]
+  },
+  {
+    "id": "train_20044",
+    "image": "ChartQA/train_0027840.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of Russia's exports came from China in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "14"
+      }
+    ]
+  },
+  {
+    "id": "train_20045",
+    "image": "ChartQA/train_0027639.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the revenue of BAE Systems in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "19277"
+      }
+    ]
+  },
+  {
+    "id": "train_20065",
+    "image": "ChartQA/train_0019940.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many traffic fatalities were recorded in Denmark in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "199"
+      }
+    ]
+  },
+  {
+    "id": "train_20105",
+    "image": "ChartQA/train_0019754.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much box office revenue did \"IT\" generate from September 2017 to October 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "327.48"
+      }
+    ]
+  },
+  {
+    "id": "train_20196",
+    "image": "ChartQA/train_0003905.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many cases do North and South America contribute?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "744"
+      }
+    ]
+  },
+  {
+    "id": "train_20249",
+    "image": "ChartQA/train_0001866.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich country is represented y the blue line in the graph?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Paraguay"
+      }
+    ]
+  },
+  {
+    "id": "train_20287",
+    "image": "ChartQA/train_0013753.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much higher were gasoline prices in May 2021 than in May 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "56.2"
+      }
+    ]
+  },
+  {
+    "id": "train_20291",
+    "image": "ChartQA/train_0009203.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat Nigerian city had the highest fatality rate from terrorist attacks in 2014?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Maiduguri"
+      }
+    ]
+  },
+  {
+    "id": "train_20340",
+    "image": "ChartQA/train_0005513.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nAcross all years, the mode of men's ages minus the minimum women's age equals to what?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1.9"
+      }
+    ]
+  },
+  {
+    "id": "train_20621",
+    "image": "ChartQA/train_0011343.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the net production of pork worldwide in 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "112.94"
+      }
+    ]
+  },
+  {
+    "id": "train_20728",
+    "image": "ChartQA/train_0015329.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the highest value of Italian non-performing loans?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "276"
+      }
+    ]
+  },
+  {
+    "id": "train_20902",
+    "image": "ChartQA/train_0014940.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat age were the majority of females living with their parents in the UK in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "25"
+      }
+    ]
+  },
+  {
+    "id": "train_20911",
+    "image": "ChartQA/train_0016432.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the reigning champion of the U-17 World Cup?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "England"
+      }
+    ]
+  },
+  {
+    "id": "train_20946",
+    "image": "ChartQA/train_0006423.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWHat is the difference between male and female in the age category of 25-34 years?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "id": "train_21003",
+    "image": "ChartQA/train_0022632.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the value of P2P loans in the United States in dollars in 2015?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "16.6"
+      }
+    ]
+  },
+  {
+    "id": "train_21100",
+    "image": "ChartQA/train_0005500.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the color of the bar with the lowest value in 2011?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Blue"
+      }
+    ]
+  },
+  {
+    "id": "train_21187",
+    "image": "ChartQA/train_0002515.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the median of green bars?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1.4"
+      }
+    ]
+  },
+  {
+    "id": "train_21421",
+    "image": "ChartQA/train_0001466.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich is the country with the lowest % of pupils in Grades 2/3 who achieve at least a minimum proficiency in reading as of 2015?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Uganda"
+      }
+    ]
+  },
+  {
+    "id": "train_21442",
+    "image": "ChartQA/train_0005893.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the of age structure 0-14 of year 2009 and 2019\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "51.51"
+      }
+    ]
+  },
+  {
+    "id": "train_21445",
+    "image": "ChartQA/train_0023963.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many people had access to antiretroviral therapy?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "25.4"
+      }
+    ]
+  },
+  {
+    "id": "train_21451",
+    "image": "ChartQA/train_0019578.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the total value of equity and investment fund shares owned by pension funds in Sweden in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3892882"
+      }
+    ]
+  },
+  {
+    "id": "train_21551",
+    "image": "ChartQA/train_0009611.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the consumer expenditure on recreational books in the United States in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "22.42"
+      }
+    ]
+  },
+  {
+    "id": "train_21564",
+    "image": "ChartQA/train_0004826.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nBetween Print and Digital media, which has sold the higher number of copies of E.L. James's 'Fifty Shades of Grey' sold in the United States in 2012 (in million)\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Print"
+      }
+    ]
+  },
+  {
+    "id": "train_21606",
+    "image": "ChartQA/train_0009519.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many Starbucks coffee houses were there in Vancouver in January 2015?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "108"
+      }
+    ]
+  },
+  {
+    "id": "train_21629",
+    "image": "ChartQA/train_0024529.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the top ranked Italian brand with an estimated brand value of about 5.75 billion U.S. dollars in 2012?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Ferrari"
+      }
+    ]
+  },
+  {
+    "id": "train_21660",
+    "image": "ChartQA/train_0008126.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of Canadians 65 and older consumed cannabis in the past three months?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "6.1"
+      }
+    ]
+  },
+  {
+    "id": "train_21726",
+    "image": "ChartQA/train_0026193.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many advanced meters were distributed throughout households and industrial customers in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "94.84"
+      }
+    ]
+  },
+  {
+    "id": "train_21761",
+    "image": "ChartQA/train_0016416.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen was the cruise ship capacity expected to resume operations?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "May 11"
+      }
+    ]
+  },
+  {
+    "id": "train_21908",
+    "image": "ChartQA/train_0027485.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the second largest company by turnover in Skne?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Alfa Laval AB"
+      }
+    ]
+  },
+  {
+    "id": "train_22042",
+    "image": "ChartQA/train_0008738.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the value of pharmaceutical sales in Czechia in 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "97536"
+      }
+    ]
+  },
+  {
+    "id": "train_22222",
+    "image": "ChartQA/train_0018179.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the most valuable brand in the UK media industry in 2015?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Sky"
+      }
+    ]
+  },
+  {
+    "id": "train_22224",
+    "image": "ChartQA/train_0021345.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much money did Aldi make in sales in 2010?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2059.8"
+      }
+    ]
+  },
+  {
+    "id": "train_22261",
+    "image": "ChartQA/train_0023390.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was BlackBerry's market share in the first quarter of 2012?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "14"
+      }
+    ]
+  },
+  {
+    "id": "train_22277",
+    "image": "ChartQA/train_0016336.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many murders were classified as femicide in Argentina from January to December 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "298"
+      }
+    ]
+  },
+  {
+    "id": "train_22322",
+    "image": "ChartQA/train_0016282.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the gross of 'The New Mutants' as of November 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "23.81"
+      }
+    ]
+  },
+  {
+    "id": "train_22341",
+    "image": "ChartQA/train_0021911.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many people watched soccer matches on all broadcasting channels in 2016?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "263428917"
+      }
+    ]
+  },
+  {
+    "id": "train_22369",
+    "image": "ChartQA/train_0004229.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the % of people who either consider NAFTA as Bad for the US Economy or are not sure?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "52"
+      }
+    ]
+  },
+  {
+    "id": "train_22380",
+    "image": "ChartQA/train_0019464.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich country was Canada's most important export partner in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "United States"
+      }
+    ]
+  },
+  {
+    "id": "train_22475",
+    "image": "ChartQA/train_0003661.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich result is greater, the addition of Server and Cloud, or Infrastructure software itself?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Infrastructure software"
+      }
+    ]
+  },
+  {
+    "id": "train_22517",
+    "image": "ChartQA/train_0004965.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the difference in percentage share of region with highest and lowest Puma share?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "9.7"
+      }
+    ]
+  },
+  {
+    "id": "train_22526",
+    "image": "ChartQA/train_0026598.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Azerbaijan's gross domestic product in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "48.05"
+      }
+    ]
+  },
+  {
+    "id": "train_22644",
+    "image": "ChartQA/train_0017264.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen did the load factor for electricity generation from both onshore and offshore wind in the UK start to fluctuate?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2010"
+      }
+    ]
+  },
+  {
+    "id": "train_22692",
+    "image": "ChartQA/train_0012174.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn what year did Guatemala score the worst score in the money laundering and terrorism financing risk index?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2017"
+      }
+    ]
+  },
+  {
+    "id": "train_22890",
+    "image": "ChartQA/train_0004151.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the sum of the two highest peaks?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "157"
+      }
+    ]
+  },
+  {
+    "id": "train_23034",
+    "image": "ChartQA/train_0016971.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many dollars were dollar stores worth in 2011?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "24031.7"
+      }
+    ]
+  },
+  {
+    "id": "train_23077",
+    "image": "ChartQA/train_0000908.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the percentage in red segment?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0.17"
+      }
+    ]
+  },
+  {
+    "id": "train_23098",
+    "image": "ChartQA/train_0019098.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of all salary plus production bonus incentives offered to physicians were based on RVU?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "73"
+      }
+    ]
+  },
+  {
+    "id": "train_23103",
+    "image": "ChartQA/train_0001010.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat Age group shows 44 percent in graph?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Children 13-17"
+      }
+    ]
+  },
+  {
+    "id": "train_23116",
+    "image": "ChartQA/train_0016318.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many people between the ages of 10 and 19 played video games in Germany in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "5.3"
+      }
+    ]
+  },
+  {
+    "id": "train_23165",
+    "image": "ChartQA/train_0005790.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nFor how many years is the information available about number of establishments and employees in the investment banking businesses in the U.S?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "id": "train_23186",
+    "image": "ChartQA/train_0026981.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the global wearable devices market value projected to reach in dollars in 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "5.8"
+      }
+    ]
+  },
+  {
+    "id": "train_23190",
+    "image": "ChartQA/train_0008069.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much revenue did the Denver Broncos generate from gate receipts in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "81"
+      }
+    ]
+  },
+  {
+    "id": "train_23327",
+    "image": "ChartQA/train_0012220.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat country had the highest percentage of adults with a university degree in 2007?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Canada"
+      }
+    ]
+  },
+  {
+    "id": "train_23329",
+    "image": "ChartQA/train_0019082.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Liverpool FC's commercial revenue stream in 2018/2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "210.9"
+      }
+    ]
+  },
+  {
+    "id": "train_23345",
+    "image": "ChartQA/train_0007419.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat country had the largest rate increase between the years?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Finland"
+      }
+    ]
+  },
+  {
+    "id": "train_23404",
+    "image": "ChartQA/train_0004325.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the ratio of very interested to somewhat interested?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0.571428571"
+      }
+    ]
+  },
+  {
+    "id": "train_23454",
+    "image": "ChartQA/train_0018234.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat brand did PVH Corporation generate 43 percent of its total revenue from in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Calvin Klein"
+      }
+    ]
+  },
+  {
+    "id": "train_23557",
+    "image": "ChartQA/train_0009549.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the payroll of the Texas Rangers in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "78"
+      }
+    ]
+  },
+  {
+    "id": "train_23593",
+    "image": "ChartQA/train_0007327.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the difference in the number of followers between the most and least followed Twitter accounts in this graph?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "56.76"
+      }
+    ]
+  },
+  {
+    "id": "train_23662",
+    "image": "ChartQA/train_0004482.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich color has the least value?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "gray"
+      }
+    ]
+  },
+  {
+    "id": "train_23697",
+    "image": "ChartQA/train_0019417.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the turnover of the manufacturing industry in Hungary in 2015?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "105442.5"
+      }
+    ]
+  },
+  {
+    "id": "train_23740",
+    "image": "ChartQA/train_0002617.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the total percentage of eligible citizens for Mexican and Non-Mexican??\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "83"
+      }
+    ]
+  },
+  {
+    "id": "train_23767",
+    "image": "ChartQA/train_0022788.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich country had the most confirmed cases of COVID-19?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Argentina"
+      }
+    ]
+  },
+  {
+    "id": "train_23818",
+    "image": "ChartQA/train_0009055.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many violent anti-Semitic cases were registered worldwide in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "371"
+      }
+    ]
+  },
+  {
+    "id": "train_23882",
+    "image": "ChartQA/train_0007233.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the mode value of 0-14 years approximately?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "No mode."
+      }
+    ]
+  },
+  {
+    "id": "train_23923",
+    "image": "ChartQA/train_0013279.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much did the Gambia's real GDP grow by in 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "7.24"
+      }
+    ]
+  },
+  {
+    "id": "train_23935",
+    "image": "ChartQA/train_0000810.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the percentage of respondents are not sure if local TV Newsrooms budgest grew in 2012?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "7"
+      }
+    ]
+  },
+  {
+    "id": "train_24069",
+    "image": "ChartQA/train_0007365.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which african region both 2020 babies genders are expected to live longer?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Northern Africa"
+      }
+    ]
+  },
+  {
+    "id": "train_24251",
+    "image": "ChartQA/train_0011607.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the net income of Morgan Stanley in dollars in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "11.18"
+      }
+    ]
+  },
+  {
+    "id": "train_24271",
+    "image": "ChartQA/train_0003344.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich age group is represented by the pink color?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "70+ years old"
+      }
+    ]
+  },
+  {
+    "id": "train_24291",
+    "image": "ChartQA/train_0016350.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Kenny Chesney's annual income between June 2018 and June 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "31"
+      }
+    ]
+  },
+  {
+    "id": "train_24304",
+    "image": "ChartQA/train_0012904.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much was income tax revenue in the United States in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1609"
+      }
+    ]
+  },
+  {
+    "id": "train_24325",
+    "image": "ChartQA/train_0026670.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was AT&T's total revenue in dollars in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "171.76"
+      }
+    ]
+  },
+  {
+    "id": "train_24382",
+    "image": "ChartQA/train_0004893.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many people waited within 1-10 mins?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "77"
+      }
+    ]
+  },
+  {
+    "id": "train_24442",
+    "image": "ChartQA/train_0023591.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho was second in the ranking of the 20 most profitable telecommunication companies in Norway as of August 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Telenor Norge AS"
+      }
+    ]
+  },
+  {
+    "id": "train_24455",
+    "image": "ChartQA/train_0005912.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the value of the highest blue bar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "13.05"
+      }
+    ]
+  },
+  {
+    "id": "train_24508",
+    "image": "ChartQA/train_0002471.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the occurrence of the Trust bar with 79 values?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "train_24517",
+    "image": "ChartQA/train_0021679.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Singapore's tourism contribution forecast to increase to in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "id": "train_24563",
+    "image": "ChartQA/train_0001623.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich of the following countries recorded the higher Adolescent birth rate in women, Laos or Botswana?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Laos"
+      }
+    ]
+  },
+  {
+    "id": "train_24565",
+    "image": "ChartQA/train_0005720.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many grades have equal number of male and female?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "train_24574",
+    "image": "ChartQA/train_0012164.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the number of passengers arriving and departing at airport terminals in the UK in 1992?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "105.66"
+      }
+    ]
+  },
+  {
+    "id": "train_24593",
+    "image": "ChartQA/train_0001648.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which year maximum number of hours were spent on Educational child care(Non working women)?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2003"
+      }
+    ]
+  },
+  {
+    "id": "train_24597",
+    "image": "ChartQA/train_0024799.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many enterprises were in Bulgaria's cocoa, chocolate and sugar confectionery industry in 2017?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "170"
+      }
+    ]
+  },
+  {
+    "id": "train_24613",
+    "image": "ChartQA/train_0018194.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the highest number of sexual assaults recorded in Spain in 2012/2013?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "39"
+      }
+    ]
+  },
+  {
+    "id": "train_24643",
+    "image": "ChartQA/train_0010498.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many hectares of peas were grown in England in June 2017?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "39150"
+      }
+    ]
+  },
+  {
+    "id": "train_24704",
+    "image": "ChartQA/train_0022460.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the estimated increase in defense outlays in the United States in 2031?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "915"
+      }
+    ]
+  },
+  {
+    "id": "train_24742",
+    "image": "ChartQA/train_0022119.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much did Iceland's population increase in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1.61"
+      }
+    ]
+  },
+  {
+    "id": "train_24850",
+    "image": "ChartQA/train_0011366.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the total revenue of Facebook in the first quarter of 2021?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "26171"
+      }
+    ]
+  },
+  {
+    "id": "train_24867",
+    "image": "ChartQA/train_0000283.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which year the gap is maximum between the people who says it is important to control gun ownership and those who says it is important to protect the rights americans to own guns?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1999"
+      }
+    ]
+  },
+  {
+    "id": "train_24945",
+    "image": "ChartQA/train_0017256.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the fertility rate in Lebanon in 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2.09"
+      }
+    ]
+  },
+  {
+    "id": "train_24964",
+    "image": "ChartQA/train_0023891.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the export value of avocados to the Netherlands in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "785772"
+      }
+    ]
+  },
+  {
+    "id": "train_24988",
+    "image": "ChartQA/train_0026790.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of Italian gas market volume did Eni account for in 2015?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "56.9"
+      }
+    ]
+  },
+  {
+    "id": "train_24998",
+    "image": "ChartQA/train_0017599.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the most popular soda drink for road trips?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Pepsi"
+      }
+    ]
+  },
+  {
+    "id": "train_25075",
+    "image": "ChartQA/train_0000789.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the sum of two lowest value in the Pie chart?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "43"
+      }
+    ]
+  },
+  {
+    "id": "train_25109",
+    "image": "ChartQA/train_0024192.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many free-standing luxury brands did Bloor Street West/Yorkville have?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "23"
+      }
+    ]
+  },
+  {
+    "id": "train_25249",
+    "image": "ChartQA/train_0023551.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the revenue of the World Gym Taiwan company in 2014?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "121.68"
+      }
+    ]
+  },
+  {
+    "id": "train_25299",
+    "image": "ChartQA/train_0014598.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the average compensation for neurological surgery in 2013?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "593500"
+      }
+    ]
+  },
+  {
+    "id": "train_25388",
+    "image": "ChartQA/train_0008593.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Aaron Finch's record-breaking score against Zimbabwe in July 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "172"
+      }
+    ]
+  },
+  {
+    "id": "train_25412",
+    "image": "ChartQA/train_0018975.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Kuehne + Nagel's worldwide revenue in Swiss francs in the fiscal year of 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "23812"
+      }
+    ]
+  },
+  {
+    "id": "train_25432",
+    "image": "ChartQA/train_0023633.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the average hourly earnings for full-time workers in the UK in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "7.4"
+      }
+    ]
+  },
+  {
+    "id": "train_25461",
+    "image": "ChartQA/train_0020517.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of Brunei Darussalam's GDP was spent in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "26.54"
+      }
+    ]
+  },
+  {
+    "id": "train_25469",
+    "image": "ChartQA/train_0022520.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Maxis Bhd's total revenue in 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "9192"
+      }
+    ]
+  },
+  {
+    "id": "train_25477",
+    "image": "ChartQA/train_0022888.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the at-risk-of-poverty threshold in Finland in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "12.3"
+      }
+    ]
+  },
+  {
+    "id": "train_25588",
+    "image": "ChartQA/train_0020111.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the range of Ford's market share between December 2016 and December 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "8.65"
+      }
+    ]
+  },
+  {
+    "id": "train_25608",
+    "image": "ChartQA/train_0003806.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many colored segments are there?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "train_25616",
+    "image": "ChartQA/train_0008885.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn what year was the lowest consumption expenditure in Italy recorded?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2013"
+      }
+    ]
+  },
+  {
+    "id": "train_25681",
+    "image": "ChartQA/train_0008460.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the population of Tampa-St. Petersburg-Clearwater in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3243963"
+      }
+    ]
+  },
+  {
+    "id": "train_25758",
+    "image": "ChartQA/train_0026248.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many people were killed in robberies in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "509"
+      }
+    ]
+  },
+  {
+    "id": "train_25816",
+    "image": "ChartQA/train_0017187.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Brazil's main export partner in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "China"
+      }
+    ]
+  },
+  {
+    "id": "train_25861",
+    "image": "ChartQA/train_0014557.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was ranked as the most active real estate market in January 2016?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "London Metro"
+      }
+    ]
+  },
+  {
+    "id": "train_25886",
+    "image": "ChartQA/train_0013815.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the Common Equity Tier 1 (CET1) ratio in 2021?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "34.5"
+      }
+    ]
+  },
+  {
+    "id": "train_25910",
+    "image": "ChartQA/train_0001632.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich year recorded the highest business density in Dominica?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2010"
+      }
+    ]
+  },
+  {
+    "id": "train_25959",
+    "image": "ChartQA/train_0008342.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much revenue did GlaxoSmithKline generate in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "24038"
+      }
+    ]
+  },
+  {
+    "id": "train_25961",
+    "image": "ChartQA/train_0002733.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the ratio(A: B) of green bars median and smallest gray bar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0.214583333"
+      }
+    ]
+  },
+  {
+    "id": "train_26007",
+    "image": "ChartQA/train_0026114.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the increase rate of digital books in Italy in 2017?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "3.2"
+      }
+    ]
+  },
+  {
+    "id": "train_26148",
+    "image": "ChartQA/train_0006081.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nThe highest share of female minus the lowest share of female across all the departments gives what result?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "23.8"
+      }
+    ]
+  },
+  {
+    "id": "train_26380",
+    "image": "ChartQA/train_0012507.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho has won the most games in White Sox history?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Ted Lyons"
+      }
+    ]
+  },
+  {
+    "id": "train_26411",
+    "image": "ChartQA/train_0002889.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the value of bad things because of lower wages and cost jobs in the U.S. higher than the Netherlands??\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ]
+  },
+  {
+    "id": "train_26423",
+    "image": "ChartQA/train_0013688.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich country had the highest number of adopted children?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "South Korea"
+      }
+    ]
+  },
+  {
+    "id": "train_26466",
+    "image": "ChartQA/train_0008823.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much was Germany's general government debt in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2053.03"
+      }
+    ]
+  },
+  {
+    "id": "train_26527",
+    "image": "ChartQA/train_0015536.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Pakistan's retail spending forecast to be in U.S. dollars in 2018?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "210.28"
+      }
+    ]
+  },
+  {
+    "id": "train_26633",
+    "image": "ChartQA/train_0025983.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the sales of beer in the Canadian province of Quebec in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "94.1"
+      }
+    ]
+  },
+  {
+    "id": "train_26670",
+    "image": "ChartQA/train_0018912.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen did the Chinese government announce that all residents in China had been relieved from extreme poverty?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2020"
+      }
+    ]
+  },
+  {
+    "id": "train_26741",
+    "image": "ChartQA/train_0024791.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn what year was the share of employees who were members of a trade union 32.4 percent?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1995"
+      }
+    ]
+  },
+  {
+    "id": "train_26765",
+    "image": "ChartQA/train_0024435.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the total U.S. import value of semiconductors and related devices in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "54.32"
+      }
+    ]
+  },
+  {
+    "id": "train_26846",
+    "image": "ChartQA/train_0007531.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many of Qdoba's restaurants were franchised?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "341"
+      }
+    ]
+  },
+  {
+    "id": "train_26847",
+    "image": "ChartQA/train_0026660.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the magnitude of the largest earthquake measured on the Richter scale?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "9.5"
+      }
+    ]
+  },
+  {
+    "id": "train_26887",
+    "image": "ChartQA/train_0004312.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat year is the start year represented in this data?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2014"
+      }
+    ]
+  },
+  {
+    "id": "train_26950",
+    "image": "ChartQA/train_0007905.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much money was projected to be spent on infrastructure between 2010 and 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "42"
+      }
+    ]
+  },
+  {
+    "id": "train_26966",
+    "image": "ChartQA/train_0019705.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the average number of mobile games played per day in the U.S. as of April 2016?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "1.3"
+      }
+    ]
+  },
+  {
+    "id": "train_27008",
+    "image": "ChartQA/train_0013805.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich financial services company was Nestl's second most valuable Swiss brand?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "UBS"
+      }
+    ]
+  },
+  {
+    "id": "train_27029",
+    "image": "ChartQA/train_0007153.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the total of bikini lines (standard or full) for the popular of over 30s?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "43"
+      }
+    ]
+  },
+  {
+    "id": "train_27084",
+    "image": "ChartQA/train_0011407.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the previous year's sales volume of whisky in Canada?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "46.82"
+      }
+    ]
+  },
+  {
+    "id": "train_27185",
+    "image": "ChartQA/train_0012362.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Honduras' Gini coefficient as of 2017?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "50.5"
+      }
+    ]
+  },
+  {
+    "id": "train_27316",
+    "image": "ChartQA/train_0000242.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the color of the graph orange, whose lowest value is 4?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "No"
+      }
+    ]
+  },
+  {
+    "id": "train_27352",
+    "image": "ChartQA/train_0027223.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of construction sector SMEs said they planned to grow in the following 12 months?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "47"
+      }
+    ]
+  },
+  {
+    "id": "train_27427",
+    "image": "ChartQA/train_0026217.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many patients needed a lung transplant in Italy in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "320"
+      }
+    ]
+  },
+  {
+    "id": "train_27458",
+    "image": "ChartQA/train_0005779.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the total percentage of economic sector in services and industry in 2010?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "68.19"
+      }
+    ]
+  },
+  {
+    "id": "train_27461",
+    "image": "ChartQA/train_0003432.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich disease is represented by pink color bar?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "HIV/AIDS"
+      }
+    ]
+  },
+  {
+    "id": "train_27476",
+    "image": "ChartQA/train_0007613.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich cable network group had an average of 14 minutes and 32 seconds of ad time per primetime hour?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "Warner Media"
+      }
+    ]
+  },
+  {
+    "id": "train_27588",
+    "image": "ChartQA/train_0011325.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Australia's birth rate in 1980?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "15.8"
+      }
+    ]
+  },
+  {
+    "id": "train_27680",
+    "image": "ChartQA/train_0026006.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen will a player be paid for playing in the Super Bowl?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2020"
+      }
+    ]
+  },
+  {
+    "id": "train_27746",
+    "image": "ChartQA/train_0000337.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which year, the gap between satisfied and dissatisfied becomes maximum?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "2014"
+      }
+    ]
+  },
+  {
+    "id": "train_27781",
+    "image": "ChartQA/train_0019704.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many days did Medicare recipients stay in skilled nursing facilities in fiscal year 2012?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "41.5"
+      }
+    ]
+  },
+  {
+    "id": "train_27845",
+    "image": "ChartQA/train_0015933.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much did the population of the European Union increase in 2019?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "0.16"
+      }
+    ]
+  },
+  {
+    "id": "train_27896",
+    "image": "ChartQA/train_0016853.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many billionaires were there in the U.S. in 2012?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "425"
+      }
+    ]
+  },
+  {
+    "id": "train_27913",
+    "image": "ChartQA/train_0024223.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the average salary for a player in the MLB in 2021?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "4.17"
+      }
+    ]
+  },
+  {
+    "id": "train_27962",
+    "image": "ChartQA/train_0016813.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many people were aged between 15 and 64 in 2020?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "967.76"
+      }
+    ]
+  },
+  {
+    "id": "train_28103",
+    "image": "ChartQA/train_0008472.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the market share of coffee pods and capsules for the HoReCa industry?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "68.2"
+      }
+    ]
+  },
+  {
+    "id": "train_28264",
+    "image": "ChartQA/train_0028077.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the consumer expenditure on live entertainment in the United States in 2013?\nAnswer the question using a single word or phrase."
+      },
+      {
+        "from": "gpt",
+        "value": "26.66"
+      }
+    ]
+  }
+]

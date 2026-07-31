@@ -1,0 +1,1 @@
+"""DISCO-HC method alias."""

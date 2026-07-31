@@ -1,0 +1,7002 @@
+[
+  {
+    "question_id": "65737",
+    "image": "InfographicVQA/20406.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhich gift idea in the picture has a colour combination of white and black"
+      },
+      {
+        "from": "gpt",
+        "value": "stripped umbrellas"
+      }
+    ]
+  },
+  {
+    "question_id": "65757",
+    "image": "InfographicVQA/20405.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nin which colour is the occiptal lobe shown, grey or white?"
+      },
+      {
+        "from": "gpt",
+        "value": "white"
+      }
+    ]
+  },
+  {
+    "question_id": "65770",
+    "image": "InfographicVQA/20472.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the colour of the sword held by the black figure, red or blue"
+      },
+      {
+        "from": "gpt",
+        "value": "red"
+      }
+    ]
+  },
+  {
+    "question_id": "65818",
+    "image": "InfographicVQA/20458.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nFalls are common among people of which of the category infants, senior citizen, middle aged?"
+      },
+      {
+        "from": "gpt",
+        "value": "senior citizen"
+      }
+    ]
+  },
+  {
+    "question_id": "65863",
+    "image": "InfographicVQA/20447.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich airport was voted the third best?"
+      },
+      {
+        "from": "gpt",
+        "value": "Pierre Trudeau [Montreal]"
+      }
+    ]
+  },
+  {
+    "question_id": "65887",
+    "image": "InfographicVQA/34306.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many Indirect Jobs are available in Australia?"
+      },
+      {
+        "from": "gpt",
+        "value": "341,000"
+      }
+    ]
+  },
+  {
+    "question_id": "65944",
+    "image": "InfographicVQA/20475.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which fictional work is the drug Ephemerol mentioned?"
+      },
+      {
+        "from": "gpt",
+        "value": "scanners"
+      }
+    ]
+  },
+  {
+    "question_id": "66066",
+    "image": "InfographicVQA/20429.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the colour of blood droplets, red or green"
+      },
+      {
+        "from": "gpt",
+        "value": "red"
+      }
+    ]
+  },
+  {
+    "question_id": "66083",
+    "image": "InfographicVQA/34415.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is written in the arrow"
+      },
+      {
+        "from": "gpt",
+        "value": "4 years"
+      }
+    ]
+  },
+  {
+    "question_id": "66089",
+    "image": "InfographicVQA/34334.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nhow many access points are there"
+      },
+      {
+        "from": "gpt",
+        "value": "8"
+      }
+    ]
+  },
+  {
+    "question_id": "66146",
+    "image": "InfographicVQA/34353.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich color shows the percentage of people who fall between the age group 50 and 64, blue, green, orange or yellow?"
+      },
+      {
+        "from": "gpt",
+        "value": "yellow"
+      }
+    ]
+  },
+  {
+    "question_id": "66281",
+    "image": "InfographicVQA/34390.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many types of Diabetes are listed ?"
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "question_id": "66326",
+    "image": "InfographicVQA/34365.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich is the capital city of Western Australia(WA)?"
+      },
+      {
+        "from": "gpt",
+        "value": "PERTH"
+      }
+    ]
+  },
+  {
+    "question_id": "66330",
+    "image": "InfographicVQA/34365.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the population growth rate in Victoria?"
+      },
+      {
+        "from": "gpt",
+        "value": "1.8%"
+      }
+    ]
+  },
+  {
+    "question_id": "66364",
+    "image": "InfographicVQA/34421.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat has the lowest pricing"
+      },
+      {
+        "from": "gpt",
+        "value": "science fiction"
+      }
+    ]
+  },
+  {
+    "question_id": "66390",
+    "image": "InfographicVQA/34242.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat things are considered as diverse & can change over time?"
+      },
+      {
+        "from": "gpt",
+        "value": "Illness, injury or disability"
+      }
+    ]
+  },
+  {
+    "question_id": "66425",
+    "image": "InfographicVQA/34345.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the color of the cross shown in the info graphic- yellow, white, red, orange?"
+      },
+      {
+        "from": "gpt",
+        "value": "white"
+      }
+    ]
+  },
+  {
+    "question_id": "66426",
+    "image": "InfographicVQA/34213.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat materials can the rest of the world use for free?"
+      },
+      {
+        "from": "gpt",
+        "value": "internet materials."
+      }
+    ]
+  },
+  {
+    "question_id": "66440",
+    "image": "InfographicVQA/34054.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of adult population is divorced?"
+      },
+      {
+        "from": "gpt",
+        "value": "12"
+      }
+    ]
+  },
+  {
+    "question_id": "66458",
+    "image": "InfographicVQA/34449.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhich is the second top attraction shown"
+      },
+      {
+        "from": "gpt",
+        "value": "opera house"
+      }
+    ]
+  },
+  {
+    "question_id": "66570",
+    "image": "InfographicVQA/38984.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the colour of the map of the US- blue or red?"
+      },
+      {
+        "from": "gpt",
+        "value": "blue"
+      }
+    ]
+  },
+  {
+    "question_id": "66573",
+    "image": "InfographicVQA/39056.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho constitutes majority of Latinos in the US?"
+      },
+      {
+        "from": "gpt",
+        "value": "Mexican"
+      }
+    ]
+  },
+  {
+    "question_id": "66592",
+    "image": "InfographicVQA/38863.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nOn which year did Rocky Mountain National Park was established?"
+      },
+      {
+        "from": "gpt",
+        "value": "January 26, 1915"
+      }
+    ]
+  },
+  {
+    "question_id": "66677",
+    "image": "InfographicVQA/39078.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nhow many renewable sources are enlisted in the table?"
+      },
+      {
+        "from": "gpt",
+        "value": "5"
+      }
+    ]
+  },
+  {
+    "question_id": "66792",
+    "image": "InfographicVQA/39180.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the population density of Memphis?"
+      },
+      {
+        "from": "gpt",
+        "value": "2,072"
+      }
+    ]
+  },
+  {
+    "question_id": "66809",
+    "image": "InfographicVQA/39021.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much water is used up by a 60W bulb if it is left on?"
+      },
+      {
+        "from": "gpt",
+        "value": "5 gallons"
+      }
+    ]
+  },
+  {
+    "question_id": "66866",
+    "image": "InfographicVQA/38976.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is color of the region Mid- Atlantic, yellow, green or purple ?"
+      },
+      {
+        "from": "gpt",
+        "value": "yellow"
+      }
+    ]
+  },
+  {
+    "question_id": "66890",
+    "image": "InfographicVQA/39042.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many images of American Presidents are give?"
+      },
+      {
+        "from": "gpt",
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "question_id": "66900",
+    "image": "InfographicVQA/38916.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the percentage decrease in alcohol use between the year 2002 and 2014?"
+      },
+      {
+        "from": "gpt",
+        "value": "6%"
+      }
+    ]
+  },
+  {
+    "question_id": "66933",
+    "image": "InfographicVQA/39221.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich place in America has the second highest percentage of Household income?"
+      },
+      {
+        "from": "gpt",
+        "value": "Chicago, IL"
+      }
+    ]
+  },
+  {
+    "question_id": "66955",
+    "image": "InfographicVQA/38845.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the colour in which the states are written, yellow or red?"
+      },
+      {
+        "from": "gpt",
+        "value": "yellow"
+      }
+    ]
+  },
+  {
+    "question_id": "67080",
+    "image": "InfographicVQA/39129.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich is the iconic drink in North Dakota and Iowa?"
+      },
+      {
+        "from": "gpt",
+        "value": "BUSCH LIGHT"
+      }
+    ]
+  },
+  {
+    "question_id": "67109",
+    "image": "InfographicVQA/38833.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nAfter business location, where is the shooting rate high"
+      },
+      {
+        "from": "gpt",
+        "value": "educational institution"
+      }
+    ]
+  },
+  {
+    "question_id": "67130",
+    "image": "InfographicVQA/38831.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhich symbol was finalised first"
+      },
+      {
+        "from": "gpt",
+        "value": "national flag"
+      }
+    ]
+  },
+  {
+    "question_id": "67201",
+    "image": "InfographicVQA/39186.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho like to exercise"
+      },
+      {
+        "from": "gpt",
+        "value": "Ruth Bader Ginsburg"
+      }
+    ]
+  },
+  {
+    "question_id": "67219",
+    "image": "InfographicVQA/39181.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich item occupies the larger acreage in the  cropland  among human food,  idle, or wheat exports?"
+      },
+      {
+        "from": "gpt",
+        "value": "human food"
+      }
+    ]
+  },
+  {
+    "question_id": "67333",
+    "image": "InfographicVQA/38930.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhere the monster Skunk Apes is found?"
+      },
+      {
+        "from": "gpt",
+        "value": "Southern Florida"
+      }
+    ]
+  },
+  {
+    "question_id": "67344",
+    "image": "InfographicVQA/39158.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is name of the state in second row fourth column of the table?"
+      },
+      {
+        "from": "gpt",
+        "value": "Connecticut"
+      }
+    ]
+  },
+  {
+    "question_id": "67495",
+    "image": "InfographicVQA/39074.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat was the total voter turn out for age below 21"
+      },
+      {
+        "from": "gpt",
+        "value": "48,5"
+      }
+    ]
+  },
+  {
+    "question_id": "67544",
+    "image": "InfographicVQA/39041.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the north to south extent of USA?"
+      },
+      {
+        "from": "gpt",
+        "value": "1,700 miles"
+      }
+    ]
+  },
+  {
+    "question_id": "67559",
+    "image": "InfographicVQA/39041.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which state is Carver Museum is located?"
+      },
+      {
+        "from": "gpt",
+        "value": "Alabama"
+      }
+    ]
+  },
+  {
+    "question_id": "67622",
+    "image": "InfographicVQA/39068.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many types of school grants have been listed?"
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "question_id": "67665",
+    "image": "InfographicVQA/39161.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nby how much has the expense on the war on drugs grown"
+      },
+      {
+        "from": "gpt",
+        "value": "31x"
+      }
+    ]
+  },
+  {
+    "question_id": "67702",
+    "image": "InfographicVQA/39100.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many Yellowfin Tuna is listed?"
+      },
+      {
+        "from": "gpt",
+        "value": "0.3 million"
+      }
+    ]
+  },
+  {
+    "question_id": "67843",
+    "image": "InfographicVQA/39133.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the rate of unemployment among young veterans?"
+      },
+      {
+        "from": "gpt",
+        "value": "30.2%"
+      }
+    ]
+  },
+  {
+    "question_id": "67856",
+    "image": "InfographicVQA/38918.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich Coast produces the lowest barrels per day,  Midwest, Rockies, or East Coast ?"
+      },
+      {
+        "from": "gpt",
+        "value": "East Coast"
+      }
+    ]
+  },
+  {
+    "question_id": "68107",
+    "image": "InfographicVQA/30385.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the average words per answer?"
+      },
+      {
+        "from": "gpt",
+        "value": "4.13"
+      }
+    ]
+  },
+  {
+    "question_id": "68108",
+    "image": "InfographicVQA/30385.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the average words per article?"
+      },
+      {
+        "from": "gpt",
+        "value": "616"
+      }
+    ]
+  },
+  {
+    "question_id": "68113",
+    "image": "InfographicVQA/30338.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is thought by parents as a reason for childhood obesity?"
+      },
+      {
+        "from": "gpt",
+        "value": "TV ads promoting junk food"
+      }
+    ]
+  },
+  {
+    "question_id": "68141",
+    "image": "InfographicVQA/30033.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the fourth predominant shirt colour?"
+      },
+      {
+        "from": "gpt",
+        "value": "red"
+      }
+    ]
+  },
+  {
+    "question_id": "68287",
+    "image": "InfographicVQA/30217.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the difference in price between NFL and NHL?"
+      },
+      {
+        "from": "gpt",
+        "value": "$117.29"
+      }
+    ]
+  },
+  {
+    "question_id": "68336",
+    "image": "InfographicVQA/30358.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the domain name for australia"
+      },
+      {
+        "from": "gpt",
+        "value": ".au"
+      }
+    ]
+  },
+  {
+    "question_id": "68361",
+    "image": "InfographicVQA/38946.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the estimated percentage of computers sold in the U.S. for business purposes?"
+      },
+      {
+        "from": "gpt",
+        "value": "74%"
+      }
+    ]
+  },
+  {
+    "question_id": "68405",
+    "image": "InfographicVQA/30459.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage sees a likelihood of LGBTs moving to suburbs from urban areas?"
+      },
+      {
+        "from": "gpt",
+        "value": "29%"
+      }
+    ]
+  },
+  {
+    "question_id": "68408",
+    "image": "InfographicVQA/30284.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the suicide rate in LGBT homeless youth?"
+      },
+      {
+        "from": "gpt",
+        "value": "62%"
+      }
+    ]
+  },
+  {
+    "question_id": "68562",
+    "image": "InfographicVQA/30401.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of jobseekers do not use LinkedIn to find work?"
+      },
+      {
+        "from": "gpt",
+        "value": "62%"
+      }
+    ]
+  },
+  {
+    "question_id": "68624",
+    "image": "InfographicVQA/30354.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich type of Asian owned business in U.S has the second highest number?"
+      },
+      {
+        "from": "gpt",
+        "value": "Professional, scientific, and technical services"
+      }
+    ]
+  },
+  {
+    "question_id": "68644",
+    "image": "InfographicVQA/30359.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nhow much percentage has the under 20 population reduced in 60 years"
+      },
+      {
+        "from": "gpt",
+        "value": "9"
+      }
+    ]
+  },
+  {
+    "question_id": "68683",
+    "image": "InfographicVQA/30154.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the colour of the book image, white or black"
+      },
+      {
+        "from": "gpt",
+        "value": "black"
+      }
+    ]
+  },
+  {
+    "question_id": "68760",
+    "image": "InfographicVQA/30171.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nCalculate the total percentage of engineers involved in the advanced manufacturing process?"
+      },
+      {
+        "from": "gpt",
+        "value": "108%"
+      }
+    ]
+  },
+  {
+    "question_id": "68783",
+    "image": "InfographicVQA/30021.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn Deep Learning for Reinforcement Learning what is required to test your model?"
+      },
+      {
+        "from": "gpt",
+        "value": "open AI gym"
+      }
+    ]
+  },
+  {
+    "question_id": "68849",
+    "image": "InfographicVQA/30110.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the number of deaths of children  per year as a result of bullying in the U.S., according to the CDC?"
+      },
+      {
+        "from": "gpt",
+        "value": "4,400"
+      }
+    ]
+  },
+  {
+    "question_id": "68879",
+    "image": "InfographicVQA/30072.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the average cost for a family of four"
+      },
+      {
+        "from": "gpt",
+        "value": "$80"
+      }
+    ]
+  },
+  {
+    "question_id": "68931",
+    "image": "InfographicVQA/30124.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nhow many do not believe in the bible"
+      },
+      {
+        "from": "gpt",
+        "value": "19%"
+      }
+    ]
+  },
+  {
+    "question_id": "68947",
+    "image": "InfographicVQA/30083.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat has been the wage and salary compensation earned by core arts workers in 2012"
+      },
+      {
+        "from": "gpt",
+        "value": "$311.9 billion"
+      }
+    ]
+  },
+  {
+    "question_id": "69044",
+    "image": "InfographicVQA/30046.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nBy how much will AI based analytics market grow?"
+      },
+      {
+        "from": "gpt",
+        "value": "$ 70 billion"
+      }
+    ]
+  },
+  {
+    "question_id": "69220",
+    "image": "InfographicVQA/30148.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich IT risks cause the least financial damage to the business?"
+      },
+      {
+        "from": "gpt",
+        "value": "Natural or manmade disaster"
+      }
+    ]
+  },
+  {
+    "question_id": "69293",
+    "image": "InfographicVQA/30038.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is percentage difference in credits being denied due insufficient collateral and personal credit history?"
+      },
+      {
+        "from": "gpt",
+        "value": "1%"
+      }
+    ]
+  },
+  {
+    "question_id": "69401",
+    "image": "InfographicVQA/10368.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of 204 covid19+ cases have digestive problems as primary complaint?"
+      },
+      {
+        "from": "gpt",
+        "value": "49%"
+      }
+    ]
+  },
+  {
+    "question_id": "69501",
+    "image": "InfographicVQA/10179.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nMaximum how many members can take part in fitness activity?"
+      },
+      {
+        "from": "gpt",
+        "value": "up to six"
+      }
+    ]
+  },
+  {
+    "question_id": "69522",
+    "image": "InfographicVQA/10141.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat amount has been donated as cash?"
+      },
+      {
+        "from": "gpt",
+        "value": "$7+ MILLION"
+      }
+    ]
+  },
+  {
+    "question_id": "69546",
+    "image": "InfographicVQA/10122.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the highest annual mean temperature in Australia in degree celcius?"
+      },
+      {
+        "from": "gpt",
+        "value": "+1.52"
+      }
+    ]
+  },
+  {
+    "question_id": "69576",
+    "image": "InfographicVQA/10566.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nBy what colour is countries with death rate less than 5 shown- red, green or grey?"
+      },
+      {
+        "from": "gpt",
+        "value": "green"
+      }
+    ]
+  },
+  {
+    "question_id": "69595",
+    "image": "InfographicVQA/10314.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the employee count of SME"
+      },
+      {
+        "from": "gpt",
+        "value": "up to  250"
+      }
+    ]
+  },
+  {
+    "question_id": "69651",
+    "image": "InfographicVQA/30210.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of annual growth is observed for the online retail sales of  smart phones in Australia in 2014?"
+      },
+      {
+        "from": "gpt",
+        "value": "14%"
+      }
+    ]
+  },
+  {
+    "question_id": "69653",
+    "image": "InfographicVQA/30210.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the online retail sales of smartphones in Australia in the year 2014?"
+      },
+      {
+        "from": "gpt",
+        "value": "$21b"
+      }
+    ]
+  },
+  {
+    "question_id": "69696",
+    "image": "InfographicVQA/10474.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhy mirrors are used in staircase?"
+      },
+      {
+        "from": "gpt",
+        "value": "to see round corners in 1450"
+      }
+    ]
+  },
+  {
+    "question_id": "69818",
+    "image": "InfographicVQA/10262.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich mask offers good protection the wearer and limited protection for others"
+      },
+      {
+        "from": "gpt",
+        "value": "FFP2 & FFP3 with Exh. Valve"
+      }
+    ]
+  },
+  {
+    "question_id": "69909",
+    "image": "InfographicVQA/10066.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of UK employers think that hiring will return to pre-Covid-19 levels within 10-12 months as of Q2 2020?"
+      },
+      {
+        "from": "gpt",
+        "value": "11%"
+      }
+    ]
+  },
+  {
+    "question_id": "69921",
+    "image": "InfographicVQA/10162.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich country has the second least number of confirmed Covid-19 cases as of April 28, 2020?"
+      },
+      {
+        "from": "gpt",
+        "value": "Russia"
+      }
+    ]
+  },
+  {
+    "question_id": "69956",
+    "image": "InfographicVQA/10358.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of the public are saying that the U.S. has done a bad job dealing with coronavirus in France?"
+      },
+      {
+        "from": "gpt",
+        "value": "84"
+      }
+    ]
+  },
+  {
+    "question_id": "69964",
+    "image": "InfographicVQA/10447.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat plan by the people will help revive local economy ?"
+      },
+      {
+        "from": "gpt",
+        "value": "buy more goods from local stores"
+      }
+    ]
+  },
+  {
+    "question_id": "69967",
+    "image": "InfographicVQA/10335.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nStop smoking comes under which action point"
+      },
+      {
+        "from": "gpt",
+        "value": "to manage underlying conditions"
+      }
+    ]
+  },
+  {
+    "question_id": "69988",
+    "image": "InfographicVQA/30573.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the second least shipped product?"
+      },
+      {
+        "from": "gpt",
+        "value": "Grains, Alcohol and Tobacco"
+      }
+    ]
+  },
+  {
+    "question_id": "69999",
+    "image": "InfographicVQA/30495.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the HH net worth of Generation X?"
+      },
+      {
+        "from": "gpt",
+        "value": "$565,954"
+      }
+    ]
+  },
+  {
+    "question_id": "70000",
+    "image": "InfographicVQA/30495.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the HH net worth of Generation Y?"
+      },
+      {
+        "from": "gpt",
+        "value": "$261,819"
+      }
+    ]
+  },
+  {
+    "question_id": "70063",
+    "image": "InfographicVQA/30703.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of employees working in the health care & social assistance services live in regional Australia in 2018?"
+      },
+      {
+        "from": "gpt",
+        "value": "33%"
+      }
+    ]
+  },
+  {
+    "question_id": "70134",
+    "image": "InfographicVQA/30562.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the projected growth rate of spending on games in Australia?"
+      },
+      {
+        "from": "gpt",
+        "value": "8%"
+      }
+    ]
+  },
+  {
+    "question_id": "70137",
+    "image": "InfographicVQA/30562.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the average age of an Australian gamer?"
+      },
+      {
+        "from": "gpt",
+        "value": "32 years old"
+      }
+    ]
+  },
+  {
+    "question_id": "70210",
+    "image": "InfographicVQA/30523.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many days were taken by amazon to collect the money from customers?"
+      },
+      {
+        "from": "gpt",
+        "value": "19.87 days"
+      }
+    ]
+  },
+  {
+    "question_id": "70228",
+    "image": "InfographicVQA/30615.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of homeless LGB youth attempted suicide?"
+      },
+      {
+        "from": "gpt",
+        "value": "62%"
+      }
+    ]
+  },
+  {
+    "question_id": "70239",
+    "image": "InfographicVQA/30617.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich floor levels in Burj Khalifa constitute the Armani Hotel?"
+      },
+      {
+        "from": "gpt",
+        "value": "Levels 9-16"
+      }
+    ]
+  },
+  {
+    "question_id": "70246",
+    "image": "InfographicVQA/30549.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of Blacks and Hispanic or Latino combined represent LGBT in Oct. 2016?"
+      },
+      {
+        "from": "gpt",
+        "value": "37%"
+      }
+    ]
+  },
+  {
+    "question_id": "70260",
+    "image": "InfographicVQA/30542.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the increase in visa fees for application lodged offshore from 2004 to june 2016 ?"
+      },
+      {
+        "from": "gpt",
+        "value": "$5,620.00"
+      }
+    ]
+  },
+  {
+    "question_id": "70272",
+    "image": "InfographicVQA/30627.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many more people found their job through Facebook than through twitter?"
+      },
+      {
+        "from": "gpt",
+        "value": "40%"
+      }
+    ]
+  },
+  {
+    "question_id": "70371",
+    "image": "InfographicVQA/30537.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of educators Agree creative expression is must for students?"
+      },
+      {
+        "from": "gpt",
+        "value": "33%"
+      }
+    ]
+  },
+  {
+    "question_id": "70403",
+    "image": "InfographicVQA/30482.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the third challenged faced by LGBT people in legal proceedings?"
+      },
+      {
+        "from": "gpt",
+        "value": "Discrimination in Jury Selection and by Juries"
+      }
+    ]
+  },
+  {
+    "question_id": "70444",
+    "image": "InfographicVQA/30595.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of urban users in India do online shopping?"
+      },
+      {
+        "from": "gpt",
+        "value": "50%"
+      }
+    ]
+  },
+  {
+    "question_id": "70455",
+    "image": "InfographicVQA/30673.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the population of Izmir City?"
+      },
+      {
+        "from": "gpt",
+        "value": "4.0 Million"
+      }
+    ]
+  },
+  {
+    "question_id": "70476",
+    "image": "InfographicVQA/30644.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nCyworld is found in which country"
+      },
+      {
+        "from": "gpt",
+        "value": "South Korea"
+      }
+    ]
+  },
+  {
+    "question_id": "70569",
+    "image": "InfographicVQA/30638.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the percentage of faculty members in Boise State University according to the 2016 library survey?"
+      },
+      {
+        "from": "gpt",
+        "value": "20%"
+      }
+    ]
+  },
+  {
+    "question_id": "70604",
+    "image": "InfographicVQA/30502.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the difference in ticket price between capital bowl and holiday bowl?"
+      },
+      {
+        "from": "gpt",
+        "value": "$18"
+      }
+    ]
+  },
+  {
+    "question_id": "70677",
+    "image": "InfographicVQA/30652.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of Australians may have a diverse sexual orientation, sex or gender identity?"
+      },
+      {
+        "from": "gpt",
+        "value": "11%"
+      }
+    ]
+  },
+  {
+    "question_id": "70697",
+    "image": "InfographicVQA/30571.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much more money is given in Iceland than Italy per capita?"
+      },
+      {
+        "from": "gpt",
+        "value": "€3,961"
+      }
+    ]
+  },
+  {
+    "question_id": "70715",
+    "image": "InfographicVQA/30553.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich was the lowest grossing 007 film?"
+      },
+      {
+        "from": "gpt",
+        "value": "license to kill"
+      }
+    ]
+  },
+  {
+    "question_id": "70819",
+    "image": "InfographicVQA/30679.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is written on the lamp"
+      },
+      {
+        "from": "gpt",
+        "value": "Arabian Nights themed"
+      }
+    ]
+  },
+  {
+    "question_id": "70919",
+    "image": "InfographicVQA/38512.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhich points talks about sanitation"
+      },
+      {
+        "from": "gpt",
+        "value": "6"
+      }
+    ]
+  },
+  {
+    "question_id": "70959",
+    "image": "InfographicVQA/38586.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich is the United Nations mission in Kosovo?"
+      },
+      {
+        "from": "gpt",
+        "value": "UNMIK"
+      }
+    ]
+  },
+  {
+    "question_id": "71009",
+    "image": "InfographicVQA/38505.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many aspects of the economy does the  Macroeconomic policies concentrate on ?"
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "question_id": "71038",
+    "image": "InfographicVQA/45543.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many regions has Africa been divided into ?"
+      },
+      {
+        "from": "gpt",
+        "value": "6"
+      }
+    ]
+  },
+  {
+    "question_id": "71046",
+    "image": "InfographicVQA/45543.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the decrease in FDI in Africa in the year 2010-11 from the year 2009 ?"
+      },
+      {
+        "from": "gpt",
+        "value": "$ 9 billion"
+      }
+    ]
+  },
+  {
+    "question_id": "71062",
+    "image": "InfographicVQA/38449.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many nations do not have a membership at UN ?"
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "question_id": "71089",
+    "image": "InfographicVQA/38557.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many countries have 3% of the world's population?"
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "question_id": "71187",
+    "image": "InfographicVQA/45514.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the colour of ice in climate change , yellow or blue"
+      },
+      {
+        "from": "gpt",
+        "value": "blue"
+      }
+    ]
+  },
+  {
+    "question_id": "71204",
+    "image": "InfographicVQA/45518.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat are the # that can be used in Instagram"
+      },
+      {
+        "from": "gpt",
+        "value": "# WED2015, #WorldEnvironment Day"
+      }
+    ]
+  },
+  {
+    "question_id": "71258",
+    "image": "InfographicVQA/38493.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the increase in median household income from 2009 to 2011?"
+      },
+      {
+        "from": "gpt",
+        "value": "$1,928"
+      }
+    ]
+  },
+  {
+    "question_id": "71307",
+    "image": "InfographicVQA/38542.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich year saw the total attendance go below 500?"
+      },
+      {
+        "from": "gpt",
+        "value": "2009"
+      }
+    ]
+  },
+  {
+    "question_id": "71411",
+    "image": "InfographicVQA/38609.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn the GDP per capita graph, which group shows highest increase from 2002-2006?"
+      },
+      {
+        "from": "gpt",
+        "value": "Developed world"
+      }
+    ]
+  },
+  {
+    "question_id": "71426",
+    "image": "InfographicVQA/38648.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich country has reported least number of casualties between 1948-2015?"
+      },
+      {
+        "from": "gpt",
+        "value": "Ireland"
+      }
+    ]
+  },
+  {
+    "question_id": "71479",
+    "image": "InfographicVQA/38593.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich year has the second lowest CPRD approvals ?"
+      },
+      {
+        "from": "gpt",
+        "value": "2013"
+      }
+    ]
+  },
+  {
+    "question_id": "71488",
+    "image": "InfographicVQA/45553.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat benefit is highlighted by the microphone image"
+      },
+      {
+        "from": "gpt",
+        "value": "public speaking"
+      }
+    ]
+  },
+  {
+    "question_id": "71496",
+    "image": "InfographicVQA/38522.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat process does the question mark imply"
+      },
+      {
+        "from": "gpt",
+        "value": "define the problem"
+      }
+    ]
+  },
+  {
+    "question_id": "71531",
+    "image": "InfographicVQA/38532.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the median annual salary of the fourth job listed among the top 5 jobs in US?"
+      },
+      {
+        "from": "gpt",
+        "value": "$141,000"
+      }
+    ]
+  },
+  {
+    "question_id": "71587",
+    "image": "InfographicVQA/31130.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage decrease in the Municipal waste disposal to landfill has occurred in Ireland in the last 10 year?"
+      },
+      {
+        "from": "gpt",
+        "value": "53%"
+      }
+    ]
+  },
+  {
+    "question_id": "71619",
+    "image": "InfographicVQA/31176.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the color of the stars present in the logo of the NFC - Red, White, Blue or Yellow?"
+      },
+      {
+        "from": "gpt",
+        "value": "White"
+      }
+    ]
+  },
+  {
+    "question_id": "71671",
+    "image": "InfographicVQA/31157.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich area has the highest head count in 2017 ?"
+      },
+      {
+        "from": "gpt",
+        "value": "Queensland"
+      }
+    ]
+  },
+  {
+    "question_id": "71681",
+    "image": "InfographicVQA/31097.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many farmers markets is shown in the image?"
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "question_id": "71919",
+    "image": "InfographicVQA/30844.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich are the locations where Class A rents are in the range 70-80?"
+      },
+      {
+        "from": "gpt",
+        "value": "Dubai Silicon Oasis, Al Jadaff / Umm Ramool / Al Qusais"
+      }
+    ]
+  },
+  {
+    "question_id": "72006",
+    "image": "InfographicVQA/30780.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat does majority of respondents think about the role of design to business success as per the survey?"
+      },
+      {
+        "from": "gpt",
+        "value": "VERY IMPORTANT"
+      }
+    ]
+  },
+  {
+    "question_id": "72026",
+    "image": "InfographicVQA/30716.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich size of enterprises in canada have highest percentage of online businesses sales?"
+      },
+      {
+        "from": "gpt",
+        "value": "Large"
+      }
+    ]
+  },
+  {
+    "question_id": "72049",
+    "image": "InfographicVQA/30806.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the dress colour of Ronaldo, white or red"
+      },
+      {
+        "from": "gpt",
+        "value": "white"
+      }
+    ]
+  },
+  {
+    "question_id": "72056",
+    "image": "InfographicVQA/30853.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat common offering is provided by all digital education platform for all teachers?"
+      },
+      {
+        "from": "gpt",
+        "value": "Worldwide Audience"
+      }
+    ]
+  },
+  {
+    "question_id": "72068",
+    "image": "InfographicVQA/30791.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the highest percentage share of web visit on Wednesday?"
+      },
+      {
+        "from": "gpt",
+        "value": "15.4%"
+      }
+    ]
+  },
+  {
+    "question_id": "72106",
+    "image": "InfographicVQA/30719.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many countries have a majority of people agreeing to same sex marriage?"
+      },
+      {
+        "from": "gpt",
+        "value": "5"
+      }
+    ]
+  },
+  {
+    "question_id": "72287",
+    "image": "InfographicVQA/30760.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of SMEs are prioritising investment in Hardware technologies this year in UK?"
+      },
+      {
+        "from": "gpt",
+        "value": "33%"
+      }
+    ]
+  },
+  {
+    "question_id": "72305",
+    "image": "InfographicVQA/30748.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen was the first U.S. higher education institution started?"
+      },
+      {
+        "from": "gpt",
+        "value": "1636"
+      }
+    ]
+  },
+  {
+    "question_id": "72348",
+    "image": "InfographicVQA/30736.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of IT decision makers think that managing & analyzing the resulting real-time data is the biggest challenge in M2M as per the survey?"
+      },
+      {
+        "from": "gpt",
+        "value": "65%"
+      }
+    ]
+  },
+  {
+    "question_id": "72381",
+    "image": "InfographicVQA/30860.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of children in America go to school by walking in 2000?"
+      },
+      {
+        "from": "gpt",
+        "value": "12.5%"
+      }
+    ]
+  },
+  {
+    "question_id": "72410",
+    "image": "InfographicVQA/30824.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many out of five persons do not record some games and special events?"
+      },
+      {
+        "from": "gpt",
+        "value": "4 IN 5"
+      }
+    ]
+  },
+  {
+    "question_id": "72467",
+    "image": "InfographicVQA/30777.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat color represents poor grades in the pie chart, blue, orange or green?"
+      },
+      {
+        "from": "gpt",
+        "value": "orange"
+      }
+    ]
+  },
+  {
+    "question_id": "72539",
+    "image": "InfographicVQA/30740.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the increase in percentage of LGBT taking a flu shot when they had LGBT friendly provider?"
+      },
+      {
+        "from": "gpt",
+        "value": "18%"
+      }
+    ]
+  },
+  {
+    "question_id": "72547",
+    "image": "InfographicVQA/30892.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of enterprises are in the process of  implementing parallel software development such as Hadoop as per the survey in 2011?"
+      },
+      {
+        "from": "gpt",
+        "value": "9%"
+      }
+    ]
+  },
+  {
+    "question_id": "72590",
+    "image": "InfographicVQA/30840.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich country has 1-year survival rate above 60%?"
+      },
+      {
+        "from": "gpt",
+        "value": "Australia"
+      }
+    ]
+  },
+  {
+    "question_id": "72645",
+    "image": "InfographicVQA/30817.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich is the second most in-demand college major in the U.S. colleges?"
+      },
+      {
+        "from": "gpt",
+        "value": "COMPUTER AND INFORMATION SCIENCES"
+      }
+    ]
+  },
+  {
+    "question_id": "72651",
+    "image": "InfographicVQA/30735.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich device registered the highest growth in Electronics, Imaging and Telecommunication devices, Notebooks, or LCD televisions?"
+      },
+      {
+        "from": "gpt",
+        "value": "LCD televisions"
+      }
+    ]
+  },
+  {
+    "question_id": "72813",
+    "image": "InfographicVQA/38377.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich National Park in UK has second highest no of visitors per year?"
+      },
+      {
+        "from": "gpt",
+        "value": "Yorkshire Dales"
+      }
+    ]
+  },
+  {
+    "question_id": "72948",
+    "image": "InfographicVQA/30989.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the total number of icons in this infographic?"
+      },
+      {
+        "from": "gpt",
+        "value": "13"
+      }
+    ]
+  },
+  {
+    "question_id": "72962",
+    "image": "InfographicVQA/30979.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich era of movies showed drug use in a negative perspective?"
+      },
+      {
+        "from": "gpt",
+        "value": "production code era"
+      }
+    ]
+  },
+  {
+    "question_id": "72963",
+    "image": "InfographicVQA/30979.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich was a notable movie of the 'Just say No' era?"
+      },
+      {
+        "from": "gpt",
+        "value": "Scarface"
+      }
+    ]
+  },
+  {
+    "question_id": "73005",
+    "image": "InfographicVQA/38419.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat number of injuries were not by the self employed?"
+      },
+      {
+        "from": "gpt",
+        "value": "27 OUT OF 39"
+      }
+    ]
+  },
+  {
+    "question_id": "73079",
+    "image": "InfographicVQA/38321.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow long the heat wave lasted in UK which caused the death of 2000 people in 2003?"
+      },
+      {
+        "from": "gpt",
+        "value": "ten day"
+      }
+    ]
+  },
+  {
+    "question_id": "73107",
+    "image": "InfographicVQA/38309.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich two cities are below the UK average?"
+      },
+      {
+        "from": "gpt",
+        "value": "Aberystwyth, Coventry"
+      }
+    ]
+  },
+  {
+    "question_id": "73112",
+    "image": "InfographicVQA/38309.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich parameter is both best and worst part of the job for a majority of people?"
+      },
+      {
+        "from": "gpt",
+        "value": "Pay"
+      }
+    ]
+  },
+  {
+    "question_id": "73124",
+    "image": "InfographicVQA/38397.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of expectant mothers are immunized?"
+      },
+      {
+        "from": "gpt",
+        "value": "74%"
+      }
+    ]
+  },
+  {
+    "question_id": "73193",
+    "image": "InfographicVQA/38297.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many waste generation sources are give in the graph?"
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "question_id": "73289",
+    "image": "InfographicVQA/38444.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the population of employees in UK manufacturing sector in 2013?"
+      },
+      {
+        "from": "gpt",
+        "value": "2.6m"
+      }
+    ]
+  },
+  {
+    "question_id": "73294",
+    "image": "InfographicVQA/38399.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the amount of expenditure incurred on staff in the year 2012-13  ?"
+      },
+      {
+        "from": "gpt",
+        "value": "£15.4 bn"
+      }
+    ]
+  },
+  {
+    "question_id": "73352",
+    "image": "InfographicVQA/11026.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the first symptom observed in patient after admitting in Hospital?"
+      },
+      {
+        "from": "gpt",
+        "value": "Shortness of breadth"
+      }
+    ]
+  },
+  {
+    "question_id": "73400",
+    "image": "InfographicVQA/38427.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich continent has the highest percentage of students studying abroad ?"
+      },
+      {
+        "from": "gpt",
+        "value": "Asia"
+      }
+    ]
+  },
+  {
+    "question_id": "73475",
+    "image": "InfographicVQA/38422.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many people in the state of Georgia are affected by epilepsy?"
+      },
+      {
+        "from": "gpt",
+        "value": "150,000"
+      }
+    ]
+  },
+  {
+    "question_id": "73538",
+    "image": "InfographicVQA/38416.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the other name for fishing with a rod ?"
+      },
+      {
+        "from": "gpt",
+        "value": "Angling"
+      }
+    ]
+  },
+  {
+    "question_id": "73587",
+    "image": "InfographicVQA/38032.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the average retirement age of people in Norway?"
+      },
+      {
+        "from": "gpt",
+        "value": "67"
+      }
+    ]
+  },
+  {
+    "question_id": "73605",
+    "image": "InfographicVQA/38043.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of people working as an IT administrator in UK felt stressed at work?"
+      },
+      {
+        "from": "gpt",
+        "value": "68.7%"
+      }
+    ]
+  },
+  {
+    "question_id": "73658",
+    "image": "InfographicVQA/38138.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich country is the third most popular destination for international students?"
+      },
+      {
+        "from": "gpt",
+        "value": "Germany"
+      }
+    ]
+  },
+  {
+    "question_id": "73689",
+    "image": "InfographicVQA/38031.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many factors that make a good walking experience are listed in the infographic?"
+      },
+      {
+        "from": "gpt",
+        "value": "9"
+      }
+    ]
+  },
+  {
+    "question_id": "73759",
+    "image": "InfographicVQA/38025.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the third most used social media by 50-64 year olds?"
+      },
+      {
+        "from": "gpt",
+        "value": "Google+"
+      }
+    ]
+  },
+  {
+    "question_id": "73772",
+    "image": "InfographicVQA/38332.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nthe percentage of fall in visiting visas grants for Russia is?"
+      },
+      {
+        "from": "gpt",
+        "value": "27%"
+      }
+    ]
+  },
+  {
+    "question_id": "73823",
+    "image": "InfographicVQA/38244.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the percentage of small businesses that do not have a business continuity plan?"
+      },
+      {
+        "from": "gpt",
+        "value": "73%"
+      }
+    ]
+  },
+  {
+    "question_id": "73916",
+    "image": "InfographicVQA/37990.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the number of reigning cats (in millions) in UK?"
+      },
+      {
+        "from": "gpt",
+        "value": "8"
+      }
+    ]
+  },
+  {
+    "question_id": "73920",
+    "image": "InfographicVQA/38140.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the average rate of homeless people in Birmingham city in 2017?"
+      },
+      {
+        "from": "gpt",
+        "value": "0.13"
+      }
+    ]
+  },
+  {
+    "question_id": "73929",
+    "image": "InfographicVQA/38152.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the average salary in Glasgow  city of Scotland in 2014?"
+      },
+      {
+        "from": "gpt",
+        "value": "£30.066"
+      }
+    ]
+  },
+  {
+    "question_id": "73935",
+    "image": "InfographicVQA/37994.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat % of women are affected by depression"
+      },
+      {
+        "from": "gpt",
+        "value": "25"
+      }
+    ]
+  },
+  {
+    "question_id": "73963",
+    "image": "InfographicVQA/38141.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the image used to show the importance of punctuality in Kazakhstan - an hourglass, a flag or a bride ?"
+      },
+      {
+        "from": "gpt",
+        "value": "A Bride"
+      }
+    ]
+  },
+  {
+    "question_id": "74132",
+    "image": "InfographicVQA/38213.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich location has the highest number of entrepreneurs?"
+      },
+      {
+        "from": "gpt",
+        "value": "Greater London"
+      }
+    ]
+  },
+  {
+    "question_id": "74192",
+    "image": "InfographicVQA/38146.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich city in UK has the highest total spend on short-term housing from 09/10 -12/13?"
+      },
+      {
+        "from": "gpt",
+        "value": "LONDON"
+      }
+    ]
+  },
+  {
+    "question_id": "74245",
+    "image": "InfographicVQA/38001.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of UK people have gluten allergy according to the 2014 Yougov report?"
+      },
+      {
+        "from": "gpt",
+        "value": "10%"
+      }
+    ]
+  },
+  {
+    "question_id": "74258",
+    "image": "InfographicVQA/38099.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many jobs does cultural economy creates in England"
+      },
+      {
+        "from": "gpt",
+        "value": "694,700"
+      }
+    ]
+  },
+  {
+    "question_id": "74289",
+    "image": "InfographicVQA/38000.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat has been the total spend in million on parenting and family resources and food & cooking"
+      },
+      {
+        "from": "gpt",
+        "value": "14.1"
+      }
+    ]
+  },
+  {
+    "question_id": "74340",
+    "image": "InfographicVQA/38050.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the number of pregnant ladies icons in this infographic?"
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "question_id": "74360",
+    "image": "InfographicVQA/37893.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many words are there in the list that are used more than 50 times?"
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "question_id": "74402",
+    "image": "InfographicVQA/38214.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich was the sixth most popular destination for the migrants?"
+      },
+      {
+        "from": "gpt",
+        "value": "New Zealand"
+      }
+    ]
+  },
+  {
+    "question_id": "74427",
+    "image": "InfographicVQA/38236.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich airlines will move to the North terminal?"
+      },
+      {
+        "from": "gpt",
+        "value": "Virgin Atlantic"
+      }
+    ]
+  },
+  {
+    "question_id": "74483",
+    "image": "InfographicVQA/38180.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich two regions receive the same number of visitors as per the map?"
+      },
+      {
+        "from": "gpt",
+        "value": "England, London"
+      }
+    ]
+  },
+  {
+    "question_id": "74519",
+    "image": "InfographicVQA/38218.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of senior citizens use smartphone in the UK?"
+      },
+      {
+        "from": "gpt",
+        "value": "9%"
+      }
+    ]
+  },
+  {
+    "question_id": "74565",
+    "image": "InfographicVQA/38216.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the fifth reason for people to take drugs as listed in the infographic?"
+      },
+      {
+        "from": "gpt",
+        "value": "natural rebellion"
+      }
+    ]
+  },
+  {
+    "question_id": "74614",
+    "image": "InfographicVQA/38220.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many Adults are suffering from Asthma in Scotland ?"
+      },
+      {
+        "from": "gpt",
+        "value": "296,000"
+      }
+    ]
+  },
+  {
+    "question_id": "74639",
+    "image": "InfographicVQA/38186.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich region has the higher number of children sponsored in 2012 - Liverpool or Manchester?"
+      },
+      {
+        "from": "gpt",
+        "value": "Manchester"
+      }
+    ]
+  },
+  {
+    "question_id": "74693",
+    "image": "InfographicVQA/38184.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich age group people are the most happiest"
+      },
+      {
+        "from": "gpt",
+        "value": "50-65"
+      }
+    ]
+  },
+  {
+    "question_id": "74745",
+    "image": "InfographicVQA/38245.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho established the British Dynamite Company in Scotland?"
+      },
+      {
+        "from": "gpt",
+        "value": "Alfred Nobel"
+      }
+    ]
+  },
+  {
+    "question_id": "74768",
+    "image": "InfographicVQA/38254.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of google users does not support conservative or UKIP?"
+      },
+      {
+        "from": "gpt",
+        "value": "75"
+      }
+    ]
+  },
+  {
+    "question_id": "74781",
+    "image": "InfographicVQA/38187.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage the menopause can double a women's risk of osteoporotic fracture?"
+      },
+      {
+        "from": "gpt",
+        "value": "50%"
+      }
+    ]
+  },
+  {
+    "question_id": "74866",
+    "image": "InfographicVQA/38196.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is written on the van"
+      },
+      {
+        "from": "gpt",
+        "value": "Rac"
+      }
+    ]
+  },
+  {
+    "question_id": "74904",
+    "image": "InfographicVQA/37950.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich is the European Country which ranks second in consumption of plastic straws?"
+      },
+      {
+        "from": "gpt",
+        "value": "Germany"
+      }
+    ]
+  },
+  {
+    "question_id": "74911",
+    "image": "InfographicVQA/38253.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many non-UK born residents (in thousands) are from Ireland in 2011?"
+      },
+      {
+        "from": "gpt",
+        "value": "407"
+      }
+    ]
+  },
+  {
+    "question_id": "75019",
+    "image": "InfographicVQA/37868.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of UK people are unaware of instagram as of January 2014?"
+      },
+      {
+        "from": "gpt",
+        "value": "34%"
+      }
+    ]
+  },
+  {
+    "question_id": "75117",
+    "image": "InfographicVQA/38189.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many recycle bins are shown here?"
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "question_id": "75121",
+    "image": "InfographicVQA/37870.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of respondents feel their career has suffered for putting family first?"
+      },
+      {
+        "from": "gpt",
+        "value": "16%, 3%"
+      }
+    ]
+  },
+  {
+    "question_id": "75195",
+    "image": "InfographicVQA/37964.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the second myth given in the graphics?"
+      },
+      {
+        "from": "gpt",
+        "value": "diabetics should eat special diabetic foods."
+      }
+    ]
+  },
+  {
+    "question_id": "75242",
+    "image": "InfographicVQA/37965.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much would it cost (in pounds) to install a new boiler?"
+      },
+      {
+        "from": "gpt",
+        "value": "2100"
+      }
+    ]
+  },
+  {
+    "question_id": "75254",
+    "image": "InfographicVQA/31268.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much the Deep Learning Market has grown from the year 2016 to 2022 in US Dollars?"
+      },
+      {
+        "from": "gpt",
+        "value": "1,686.1"
+      }
+    ]
+  },
+  {
+    "question_id": "75267",
+    "image": "InfographicVQA/31258.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nFor which item New York spends second least amount of cash?"
+      },
+      {
+        "from": "gpt",
+        "value": "Transportation"
+      }
+    ]
+  },
+  {
+    "question_id": "75353",
+    "image": "InfographicVQA/31259.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich gender dominates the cinema loyalty members?"
+      },
+      {
+        "from": "gpt",
+        "value": "Women"
+      }
+    ]
+  },
+  {
+    "question_id": "75410",
+    "image": "InfographicVQA/31272.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich sector had the highest offer value?"
+      },
+      {
+        "from": "gpt",
+        "value": "Real estate"
+      }
+    ]
+  },
+  {
+    "question_id": "75412",
+    "image": "InfographicVQA/31237.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich is the second most top grossing movies of all time?"
+      },
+      {
+        "from": "gpt",
+        "value": "JAWS"
+      }
+    ]
+  },
+  {
+    "question_id": "75478",
+    "image": "InfographicVQA/31332.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nin which colour is the midfielder shown, pink or yellow"
+      },
+      {
+        "from": "gpt",
+        "value": "yellow"
+      }
+    ]
+  },
+  {
+    "question_id": "75512",
+    "image": "InfographicVQA/31323.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the difference in % between the lowest growth rate and the highest growth rate"
+      },
+      {
+        "from": "gpt",
+        "value": "4.5"
+      }
+    ]
+  },
+  {
+    "question_id": "75562",
+    "image": "InfographicVQA/37887.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn the generosity ranking, which nations have given less than one Big Mac?"
+      },
+      {
+        "from": "gpt",
+        "value": "Kenya, China"
+      }
+    ]
+  },
+  {
+    "question_id": "75581",
+    "image": "InfographicVQA/31275.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many people in the U.S. died each year because of medical errors?"
+      },
+      {
+        "from": "gpt",
+        "value": "195,000"
+      }
+    ]
+  },
+  {
+    "question_id": "75594",
+    "image": "InfographicVQA/37896.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the per capita GDP of UK in the year 2014 (in pounds)?"
+      },
+      {
+        "from": "gpt",
+        "value": "25'739"
+      }
+    ]
+  },
+  {
+    "question_id": "75695",
+    "image": "InfographicVQA/31388.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of Female Australians have their account in Internet?"
+      },
+      {
+        "from": "gpt",
+        "value": "49%"
+      }
+    ]
+  },
+  {
+    "question_id": "75728",
+    "image": "InfographicVQA/31459.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of NFL fans on twitter are of the age group 35-44 in the U.S.?"
+      },
+      {
+        "from": "gpt",
+        "value": "28%"
+      }
+    ]
+  },
+  {
+    "question_id": "75741",
+    "image": "InfographicVQA/31518.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of breakroom sink faucet handles is prone to contamination?"
+      },
+      {
+        "from": "gpt",
+        "value": "75%"
+      }
+    ]
+  },
+  {
+    "question_id": "75813",
+    "image": "InfographicVQA/31418.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which year quantity of e-wastage is the highest?"
+      },
+      {
+        "from": "gpt",
+        "value": "2016"
+      }
+    ]
+  },
+  {
+    "question_id": "75820",
+    "image": "InfographicVQA/31446.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich invention was introduced at Buffalo Pan-American exposition?"
+      },
+      {
+        "from": "gpt",
+        "value": "The X-ray machine"
+      }
+    ]
+  },
+  {
+    "question_id": "75959",
+    "image": "InfographicVQA/31435.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many stars after Game Over"
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "question_id": "76077",
+    "image": "InfographicVQA/31360.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich Australian University comes in fourth among the Top 5 based on International students in Australian Universities 2010?"
+      },
+      {
+        "from": "gpt",
+        "value": "University of Melbourne"
+      }
+    ]
+  },
+  {
+    "question_id": "76081",
+    "image": "InfographicVQA/37879.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhich sector has the highest average rates of pay among the given sectors?"
+      },
+      {
+        "from": "gpt",
+        "value": "mechanical"
+      }
+    ]
+  },
+  {
+    "question_id": "76101",
+    "image": "InfographicVQA/31374.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the inverse of the percentage of millennial's who use social media for getting news?"
+      },
+      {
+        "from": "gpt",
+        "value": "32"
+      }
+    ]
+  },
+  {
+    "question_id": "76341",
+    "image": "InfographicVQA/31555.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the relation between opportunity cost and profit margin?"
+      },
+      {
+        "from": "gpt",
+        "value": "opportunity cost X2 = profit margin"
+      }
+    ]
+  },
+  {
+    "question_id": "76344",
+    "image": "InfographicVQA/31222.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the number of contributors and articles in the encyclopedia of Social work?"
+      },
+      {
+        "from": "gpt",
+        "value": "700+"
+      }
+    ]
+  },
+  {
+    "question_id": "76412",
+    "image": "InfographicVQA/31548.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich color represents the Apparel industry in the graph, blue, pink, or green?"
+      },
+      {
+        "from": "gpt",
+        "value": "blue"
+      }
+    ]
+  },
+  {
+    "question_id": "76440",
+    "image": "InfographicVQA/31513.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the download speed for 1KB using Cable Turbo, 0.004, 0.0004, or .4?"
+      },
+      {
+        "from": "gpt",
+        "value": "0.004 sec"
+      }
+    ]
+  },
+  {
+    "question_id": "76487",
+    "image": "InfographicVQA/31626.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich company name is mentioned in the logo having an image of a red hat?"
+      },
+      {
+        "from": "gpt",
+        "value": "Pizza Hut"
+      }
+    ]
+  },
+  {
+    "question_id": "76495",
+    "image": "InfographicVQA/31641.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat do most people think about who is at fault if a driverless car hits a person?"
+      },
+      {
+        "from": "gpt",
+        "value": "The driverless car manufacturer"
+      }
+    ]
+  },
+  {
+    "question_id": "76512",
+    "image": "InfographicVQA/31631.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich is the area in Northern Ireland where the number of companies formed is between 500 - 1000?"
+      },
+      {
+        "from": "gpt",
+        "value": "Newry and Mourne"
+      }
+    ]
+  },
+  {
+    "question_id": "76516",
+    "image": "InfographicVQA/31685.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of U.S.students have access to all kind of digital technologies at their home?"
+      },
+      {
+        "from": "gpt",
+        "value": "18%"
+      }
+    ]
+  },
+  {
+    "question_id": "76593",
+    "image": "InfographicVQA/31655.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the average annual rent in AED for a 2BR apartment in Jebel Ali Village?"
+      },
+      {
+        "from": "gpt",
+        "value": "85"
+      }
+    ]
+  },
+  {
+    "question_id": "76600",
+    "image": "InfographicVQA/31633.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many short routes have moderate difficulty levels while cycling?"
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "question_id": "76684",
+    "image": "InfographicVQA/31693.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the total population of prisoners in Russia?"
+      },
+      {
+        "from": "gpt",
+        "value": "673818"
+      }
+    ]
+  },
+  {
+    "question_id": "76755",
+    "image": "InfographicVQA/31619.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the topic of the STEM story of 24 years old?"
+      },
+      {
+        "from": "gpt",
+        "value": "4th Gr. teacher"
+      }
+    ]
+  },
+  {
+    "question_id": "76799",
+    "image": "InfographicVQA/31648.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nAt what age, a baby can interpret a person's actions?"
+      },
+      {
+        "from": "gpt",
+        "value": "10 months"
+      }
+    ]
+  },
+  {
+    "question_id": "76873",
+    "image": "InfographicVQA/31700.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat according to pediatricians has an adverse impact on children?"
+      },
+      {
+        "from": "gpt",
+        "value": "violent media"
+      }
+    ]
+  },
+  {
+    "question_id": "77069",
+    "image": "InfographicVQA/31738.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many goals were scored by away team?"
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "question_id": "77099",
+    "image": "InfographicVQA/10426.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many items listed under resources?"
+      },
+      {
+        "from": "gpt",
+        "value": "5"
+      }
+    ]
+  },
+  {
+    "question_id": "77193",
+    "image": "InfographicVQA/31750.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many sources are listed at the bottom?"
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "question_id": "77216",
+    "image": "InfographicVQA/31803.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage would not want to have online privacy ?"
+      },
+      {
+        "from": "gpt",
+        "value": "46%"
+      }
+    ]
+  },
+  {
+    "question_id": "77220",
+    "image": "InfographicVQA/31810.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which year has the search term \"street food\" increased?"
+      },
+      {
+        "from": "gpt",
+        "value": "2012"
+      }
+    ]
+  },
+  {
+    "question_id": "77303",
+    "image": "InfographicVQA/10264.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many of the children who did not enjoy being homeschooled fell behind on their works?"
+      },
+      {
+        "from": "gpt",
+        "value": "22%"
+      }
+    ]
+  },
+  {
+    "question_id": "77311",
+    "image": "InfographicVQA/31805.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the income generated by the coffee industry in the U.S. in 2015?"
+      },
+      {
+        "from": "gpt",
+        "value": "$68.5 billion"
+      }
+    ]
+  },
+  {
+    "question_id": "77319",
+    "image": "InfographicVQA/10351.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the share of employees in Spain who had claimed their job retention support?"
+      },
+      {
+        "from": "gpt",
+        "value": "18%"
+      }
+    ]
+  },
+  {
+    "question_id": "77341",
+    "image": "InfographicVQA/10251.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the median age of the population in USA?"
+      },
+      {
+        "from": "gpt",
+        "value": "38.5"
+      }
+    ]
+  },
+  {
+    "question_id": "77361",
+    "image": "InfographicVQA/10392.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich symptom do occur sometimes in the Flu?"
+      },
+      {
+        "from": "gpt",
+        "value": "Runny or stuffy nose"
+      }
+    ]
+  },
+  {
+    "question_id": "77430",
+    "image": "InfographicVQA/10349.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of people would only return to a shopping mall after a vaccine for Covid-19 has become available?"
+      },
+      {
+        "from": "gpt",
+        "value": "22%"
+      }
+    ]
+  },
+  {
+    "question_id": "77545",
+    "image": "InfographicVQA/10422.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much is the total grants (in pounds) offered by the Response & Resilience Fund in the UK due to the COVID-19 crisis?"
+      },
+      {
+        "from": "gpt",
+        "value": "375,000"
+      }
+    ]
+  },
+  {
+    "question_id": "77569",
+    "image": "InfographicVQA/10277.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of women felt lonely during the lockdown period?"
+      },
+      {
+        "from": "gpt",
+        "value": "28%"
+      }
+    ]
+  },
+  {
+    "question_id": "77591",
+    "image": "InfographicVQA/37911.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many cycles are in this infographic?"
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "question_id": "77741",
+    "image": "InfographicVQA/10107.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many images for Do's are listed in the infographic under the heading \"During the working day\"?"
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "question_id": "77853",
+    "image": "InfographicVQA/10083.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many Covid-19 deaths were reported in UAE as of February 12, 2020?"
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "question_id": "77913",
+    "image": "InfographicVQA/10034.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of US consumers have bought more products online?"
+      },
+      {
+        "from": "gpt",
+        "value": "55%"
+      }
+    ]
+  },
+  {
+    "question_id": "77998",
+    "image": "InfographicVQA/10209.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat % of australians have Asthma in Queensland and Victoria"
+      },
+      {
+        "from": "gpt",
+        "value": "23"
+      }
+    ]
+  },
+  {
+    "question_id": "78033",
+    "image": "InfographicVQA/10443.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the total count in Million of specialist consultations and mental health consultations"
+      },
+      {
+        "from": "gpt",
+        "value": "3.4"
+      }
+    ]
+  },
+  {
+    "question_id": "78050",
+    "image": "InfographicVQA/10114.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich country has the highest risk index with regard to vulnerable groups?"
+      },
+      {
+        "from": "gpt",
+        "value": "Iran"
+      }
+    ]
+  },
+  {
+    "question_id": "78086",
+    "image": "InfographicVQA/10205.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nOn what percentage of firms did covid-19 have 'no impact'?"
+      },
+      {
+        "from": "gpt",
+        "value": "2%"
+      }
+    ]
+  },
+  {
+    "question_id": "78098",
+    "image": "InfographicVQA/10108.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the rate of past infections in participants over the age of 70?"
+      },
+      {
+        "from": "gpt",
+        "value": "5.4%"
+      }
+    ]
+  },
+  {
+    "question_id": "78113",
+    "image": "InfographicVQA/10489.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the third symptom of Covid-19?"
+      },
+      {
+        "from": "gpt",
+        "value": "New, Persistent dry cough"
+      }
+    ]
+  },
+  {
+    "question_id": "78124",
+    "image": "InfographicVQA/10075.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of respondents want, compassionate and supportive ads, for local communities?"
+      },
+      {
+        "from": "gpt",
+        "value": "47%"
+      }
+    ]
+  },
+  {
+    "question_id": "78191",
+    "image": "InfographicVQA/10455.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of employees have access to occupational health?"
+      },
+      {
+        "from": "gpt",
+        "value": "52%"
+      }
+    ]
+  },
+  {
+    "question_id": "78223",
+    "image": "InfographicVQA/10113.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich factor lead more to have positive perception about the industry?"
+      },
+      {
+        "from": "gpt",
+        "value": "realization of the important of life and health insurance"
+      }
+    ]
+  },
+  {
+    "question_id": "78285",
+    "image": "InfographicVQA/10558.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many Covid-19 cases were reported in Harris County jail in Houston, Texas as of June 16, 2020?"
+      },
+      {
+        "from": "gpt",
+        "value": "1,283"
+      }
+    ]
+  },
+  {
+    "question_id": "78301",
+    "image": "InfographicVQA/10615.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow long is the quarantine extension in Paraguay?"
+      },
+      {
+        "from": "gpt",
+        "value": "July 19"
+      }
+    ]
+  },
+  {
+    "question_id": "78328",
+    "image": "InfographicVQA/10548.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nOn which day did the number of cases cross 100 in US?"
+      },
+      {
+        "from": "gpt",
+        "value": "March 2"
+      }
+    ]
+  },
+  {
+    "question_id": "78480",
+    "image": "InfographicVQA/10540.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhere have recoveries of Nepalis been reported"
+      },
+      {
+        "from": "gpt",
+        "value": "Nepal, Australia, UAE"
+      }
+    ]
+  },
+  {
+    "question_id": "78493",
+    "image": "InfographicVQA/10554.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of students in America felt not at all connected to their school community during COVID-19 as per the survey?"
+      },
+      {
+        "from": "gpt",
+        "value": "22"
+      }
+    ]
+  },
+  {
+    "question_id": "78552",
+    "image": "InfographicVQA/10495.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of clients were operational above 68% with work-at-home business continuity solution in the Philippines during COVID-19?"
+      },
+      {
+        "from": "gpt",
+        "value": "80%"
+      }
+    ]
+  },
+  {
+    "question_id": "78670",
+    "image": "InfographicVQA/11469.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\npermanently ceased trading is being depicted in which colour, grey or blue"
+      },
+      {
+        "from": "gpt",
+        "value": "grey"
+      }
+    ]
+  },
+  {
+    "question_id": "78683",
+    "image": "InfographicVQA/11386.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich city is the second highest affected"
+      },
+      {
+        "from": "gpt",
+        "value": "City of Elgin"
+      }
+    ]
+  },
+  {
+    "question_id": "78829",
+    "image": "InfographicVQA/11429.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many imported cases were there on April 3?"
+      },
+      {
+        "from": "gpt",
+        "value": "9"
+      }
+    ]
+  },
+  {
+    "question_id": "78872",
+    "image": "InfographicVQA/31664.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the procedure after harvest in the process of food production?"
+      },
+      {
+        "from": "gpt",
+        "value": "wash and prepare"
+      }
+    ]
+  },
+  {
+    "question_id": "79001",
+    "image": "InfographicVQA/11434.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the expected change in time allocation (in percentage) by people of South Africa for watching live news?"
+      },
+      {
+        "from": "gpt",
+        "value": "above 50"
+      }
+    ]
+  },
+  {
+    "question_id": "79062",
+    "image": "InfographicVQA/11332.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many counties have reported only one death each?"
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "question_id": "79120",
+    "image": "InfographicVQA/11549.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the difference in Confirmed cases and Active cases according to the infographic?"
+      },
+      {
+        "from": "gpt",
+        "value": "75"
+      }
+    ]
+  },
+  {
+    "question_id": "79171",
+    "image": "InfographicVQA/11566.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nBlue line is for which region"
+      },
+      {
+        "from": "gpt",
+        "value": "European Union"
+      }
+    ]
+  },
+  {
+    "question_id": "79296",
+    "image": "InfographicVQA/11506.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat colour represents the COVID-19 deaths, red or green"
+      },
+      {
+        "from": "gpt",
+        "value": "red"
+      }
+    ]
+  },
+  {
+    "question_id": "79335",
+    "image": "InfographicVQA/11533.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich are the countries that have confirmed cases between 25000 and 50000?"
+      },
+      {
+        "from": "gpt",
+        "value": "US, Spain"
+      }
+    ]
+  },
+  {
+    "question_id": "79338",
+    "image": "InfographicVQA/10630.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was created to ensure health coverage access to all Americans?"
+      },
+      {
+        "from": "gpt",
+        "value": "Affordable Care Act"
+      }
+    ]
+  },
+  {
+    "question_id": "79391",
+    "image": "InfographicVQA/10740.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of Canadian youth aged 15 to 30 years were not concerned about their health during the COVID-19 as per the survey?"
+      },
+      {
+        "from": "gpt",
+        "value": "79.0%"
+      }
+    ]
+  },
+  {
+    "question_id": "79468",
+    "image": "InfographicVQA/10725.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow long one should wash their hands in order to prevent the spread of COVID-19?"
+      },
+      {
+        "from": "gpt",
+        "value": "20 Seconds"
+      }
+    ]
+  },
+  {
+    "question_id": "79489",
+    "image": "InfographicVQA/10647.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of cancer patients reported delay of more than two weeks in cancer care due to the impact of COVID-19?"
+      },
+      {
+        "from": "gpt",
+        "value": "27%"
+      }
+    ]
+  },
+  {
+    "question_id": "79518",
+    "image": "InfographicVQA/10674.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nOn which day of March Mexico crossed the 500 margin?"
+      },
+      {
+        "from": "gpt",
+        "value": "3/10"
+      }
+    ]
+  },
+  {
+    "question_id": "79520",
+    "image": "InfographicVQA/10679.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the opinion of majority of the Americans regarding use of location tracking to limit spread of disease?"
+      },
+      {
+        "from": "gpt",
+        "value": "Not make a difference"
+      }
+    ]
+  },
+  {
+    "question_id": "79527",
+    "image": "InfographicVQA/10732.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the incubation period"
+      },
+      {
+        "from": "gpt",
+        "value": "2-14 days"
+      }
+    ]
+  },
+  {
+    "question_id": "79614",
+    "image": "InfographicVQA/10695.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich are the last three contributors mentioned?"
+      },
+      {
+        "from": "gpt",
+        "value": "World Bank, European commission, China"
+      }
+    ]
+  },
+  {
+    "question_id": "79657",
+    "image": "InfographicVQA/10751.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many active clinical trials are there in Alberta?"
+      },
+      {
+        "from": "gpt",
+        "value": "1318"
+      }
+    ]
+  },
+  {
+    "question_id": "79673",
+    "image": "InfographicVQA/10694.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich age group has the highest number of respondents?"
+      },
+      {
+        "from": "gpt",
+        "value": "Age 30 to 45"
+      }
+    ]
+  },
+  {
+    "question_id": "79737",
+    "image": "InfographicVQA/10949.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich region has the lowest percentage of mask usage?"
+      },
+      {
+        "from": "gpt",
+        "value": "Manipur, India"
+      }
+    ]
+  },
+  {
+    "question_id": "79819",
+    "image": "InfographicVQA/10904.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much is the expected reduction in the global manufacturing industry in the year 2020?"
+      },
+      {
+        "from": "gpt",
+        "value": "7.5%"
+      }
+    ]
+  },
+  {
+    "question_id": "79881",
+    "image": "InfographicVQA/10990.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of confirmed cases above 60 years of age are estimated to die?"
+      },
+      {
+        "from": "gpt",
+        "value": "26%"
+      }
+    ]
+  },
+  {
+    "question_id": "79932",
+    "image": "InfographicVQA/10943.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich place had the least number of cases among the ones listed?"
+      },
+      {
+        "from": "gpt",
+        "value": "Gujarat"
+      }
+    ]
+  },
+  {
+    "question_id": "79937",
+    "image": "InfographicVQA/11009.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many actions with risk factor 4?"
+      },
+      {
+        "from": "gpt",
+        "value": "6"
+      }
+    ]
+  },
+  {
+    "question_id": "79950",
+    "image": "InfographicVQA/11008.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many packages are introduced before April 3?"
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "question_id": "79970",
+    "image": "InfographicVQA/11020.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many currency icons are shown?"
+      },
+      {
+        "from": "gpt",
+        "value": "11"
+      }
+    ]
+  },
+  {
+    "question_id": "79992",
+    "image": "InfographicVQA/10851.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich states have more than 50 million people during lockdown?"
+      },
+      {
+        "from": "gpt",
+        "value": "Maharashtra, Rajasthan, Bihar"
+      }
+    ]
+  },
+  {
+    "question_id": "80062",
+    "image": "InfographicVQA/10912.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nBy how much is the 'use of of artificial intelligence in education' expected to increase?"
+      },
+      {
+        "from": "gpt",
+        "value": "48%"
+      }
+    ]
+  },
+  {
+    "question_id": "80123",
+    "image": "InfographicVQA/10846.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many indirect employment by the mineral sector"
+      },
+      {
+        "from": "gpt",
+        "value": "208,000"
+      }
+    ]
+  },
+  {
+    "question_id": "80189",
+    "image": "InfographicVQA/10832.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nFor how long are you expected to rub your hands with soap?"
+      },
+      {
+        "from": "gpt",
+        "value": "20 sec."
+      }
+    ]
+  },
+  {
+    "question_id": "80549",
+    "image": "InfographicVQA/10838.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of businesses have 1-9 employees?"
+      },
+      {
+        "from": "gpt",
+        "value": "83%"
+      }
+    ]
+  },
+  {
+    "question_id": "80610",
+    "image": "InfographicVQA/11314.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich Facebook account is mentioned?"
+      },
+      {
+        "from": "gpt",
+        "value": "@wvinpl"
+      }
+    ]
+  },
+  {
+    "question_id": "80654",
+    "image": "InfographicVQA/11234.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich are the ways through which one can get corona virus?"
+      },
+      {
+        "from": "gpt",
+        "value": "germs from other people, surfaces"
+      }
+    ]
+  },
+  {
+    "question_id": "80758",
+    "image": "InfographicVQA/70107.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the general principle to be followed after direct contact with ill people or their environment?"
+      },
+      {
+        "from": "gpt",
+        "value": "Frequent handwashing"
+      }
+    ]
+  },
+  {
+    "question_id": "80787",
+    "image": "InfographicVQA/70001.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many symptoms of coronovirus is shown"
+      },
+      {
+        "from": "gpt",
+        "value": "6"
+      }
+    ]
+  },
+  {
+    "question_id": "80809",
+    "image": "InfographicVQA/70155.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich is the type of corona virus which might get transfer into humans?"
+      },
+      {
+        "from": "gpt",
+        "value": "animal coronaviruses"
+      }
+    ]
+  },
+  {
+    "question_id": "80811",
+    "image": "InfographicVQA/70155.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich indication of corona is listed second in the infographic?"
+      },
+      {
+        "from": "gpt",
+        "value": "sore throat"
+      }
+    ]
+  },
+  {
+    "question_id": "80861",
+    "image": "InfographicVQA/11315.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nShipment of which product is more impacted by Covid-19 - smart phones or smart watches?"
+      },
+      {
+        "from": "gpt",
+        "value": "smart watches"
+      }
+    ]
+  },
+  {
+    "question_id": "81081",
+    "image": "InfographicVQA/70169.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nList the first three symptoms of COVID-19."
+      },
+      {
+        "from": "gpt",
+        "value": "Fever, Cough, Difficulty breathing"
+      }
+    ]
+  },
+  {
+    "question_id": "81100",
+    "image": "InfographicVQA/70205.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the incubation period of the COVID-19 virus?"
+      },
+      {
+        "from": "gpt",
+        "value": "14 days"
+      }
+    ]
+  },
+  {
+    "question_id": "81209",
+    "image": "InfographicVQA/70333.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the 4AM Hack"
+      },
+      {
+        "from": "gpt",
+        "value": "\"I work when others sleep.\""
+      }
+    ]
+  },
+  {
+    "question_id": "81291",
+    "image": "InfographicVQA/70212.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat are the precautionary measures to be taken other than avoiding the sick people inorder to prevent the spread of coronavirus?"
+      },
+      {
+        "from": "gpt",
+        "value": "WASH YOUR HANDS, DON'T TOUCH FACE"
+      }
+    ]
+  },
+  {
+    "question_id": "81498",
+    "image": "InfographicVQA/70538.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWHich date and month was the impacted leaners less than 0.3b"
+      },
+      {
+        "from": "gpt",
+        "value": "25, Feb"
+      }
+    ]
+  },
+  {
+    "question_id": "81582",
+    "image": "InfographicVQA/70587.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the ratio of people dying in the 70-79 age group?"
+      },
+      {
+        "from": "gpt",
+        "value": "1 in 12"
+      }
+    ]
+  },
+  {
+    "question_id": "81619",
+    "image": "InfographicVQA/70586.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich is the second health practice listed in the infographic?"
+      },
+      {
+        "from": "gpt",
+        "value": "Be Physically Active"
+      }
+    ]
+  },
+  {
+    "question_id": "81628",
+    "image": "InfographicVQA/70459.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich country was more prepared for a pandemic in 2019 among the given countries?"
+      },
+      {
+        "from": "gpt",
+        "value": "China"
+      }
+    ]
+  },
+  {
+    "question_id": "81649",
+    "image": "InfographicVQA/70489.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nPeople of which age group has the second-highest risk in the corona?"
+      },
+      {
+        "from": "gpt",
+        "value": "70 to 79 years old"
+      }
+    ]
+  },
+  {
+    "question_id": "81677",
+    "image": "InfographicVQA/70429.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nBy how much more, is the percentage of respondents in manufacturing sector higher than education sector?"
+      },
+      {
+        "from": "gpt",
+        "value": "6%"
+      }
+    ]
+  },
+  {
+    "question_id": "81744",
+    "image": "InfographicVQA/70553.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the number of confirmed cases in the European region?"
+      },
+      {
+        "from": "gpt",
+        "value": "361,031"
+      }
+    ]
+  },
+  {
+    "question_id": "81772",
+    "image": "InfographicVQA/70542.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nAccording to this survey results, what percentage of people feel lonely?"
+      },
+      {
+        "from": "gpt",
+        "value": "24%"
+      }
+    ]
+  },
+  {
+    "question_id": "81845",
+    "image": "InfographicVQA/70415.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of the total population mainly speak an immigrant language at home in Montreal city of Canada?"
+      },
+      {
+        "from": "gpt",
+        "value": "16.5%"
+      }
+    ]
+  },
+  {
+    "question_id": "81922",
+    "image": "InfographicVQA/32021.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich is the least paying industry other then the admin/office support in Australia?"
+      },
+      {
+        "from": "gpt",
+        "value": "Customer Service"
+      }
+    ]
+  },
+  {
+    "question_id": "81925",
+    "image": "InfographicVQA/32021.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich job in Australia demands the longest average working hours per week?"
+      },
+      {
+        "from": "gpt",
+        "value": "Machinery Operators and Drivers"
+      }
+    ]
+  },
+  {
+    "question_id": "81983",
+    "image": "InfographicVQA/32242.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nAt which location is the Fiesta Bowl scheduled to be played?"
+      },
+      {
+        "from": "gpt",
+        "value": "Phoenix, AZ"
+      }
+    ]
+  },
+  {
+    "question_id": "82034",
+    "image": "InfographicVQA/31955.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which US state 61 restaurants were closed in 3-months for failing health inspections?"
+      },
+      {
+        "from": "gpt",
+        "value": "LA"
+      }
+    ]
+  },
+  {
+    "question_id": "82096",
+    "image": "InfographicVQA/32009.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many HR responsibilities mentioned in this infographic?"
+      },
+      {
+        "from": "gpt",
+        "value": "5"
+      }
+    ]
+  },
+  {
+    "question_id": "82219",
+    "image": "InfographicVQA/32008.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of designers use Carbonite and Box.net for storage?"
+      },
+      {
+        "from": "gpt",
+        "value": "3%"
+      }
+    ]
+  },
+  {
+    "question_id": "82227",
+    "image": "InfographicVQA/31970.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is written on the yellow shopping bag?"
+      },
+      {
+        "from": "gpt",
+        "value": "Black Friday"
+      }
+    ]
+  },
+  {
+    "question_id": "82285",
+    "image": "InfographicVQA/31889.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat % of people polled do not truest teachers to deliver a good education to their children"
+      },
+      {
+        "from": "gpt",
+        "value": "37"
+      }
+    ]
+  },
+  {
+    "question_id": "82294",
+    "image": "InfographicVQA/32239.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho has better chances of winning the game on Thanksgiving, Dallas or Detroit?"
+      },
+      {
+        "from": "gpt",
+        "value": "Dallas"
+      }
+    ]
+  },
+  {
+    "question_id": "82307",
+    "image": "InfographicVQA/31972.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage play video games as seniors?"
+      },
+      {
+        "from": "gpt",
+        "value": "57%"
+      }
+    ]
+  },
+  {
+    "question_id": "82313",
+    "image": "InfographicVQA/31899.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the total average percentage of direct health care costs in Republic of Ireland and Northern Ireland?"
+      },
+      {
+        "from": "gpt",
+        "value": "25%"
+      }
+    ]
+  },
+  {
+    "question_id": "82393",
+    "image": "InfographicVQA/32607.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the percentage of exports to Thailand and Singapore combined?"
+      },
+      {
+        "from": "gpt",
+        "value": "11"
+      }
+    ]
+  },
+  {
+    "question_id": "82422",
+    "image": "InfographicVQA/32178.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat are the three technologies that may help costumers to pay the bills in 2014?"
+      },
+      {
+        "from": "gpt",
+        "value": "wireless Bluetooth, finger printing"
+      }
+    ]
+  },
+  {
+    "question_id": "82439",
+    "image": "InfographicVQA/32429.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of Americans wash hands with soap after handling raw or poultry?"
+      },
+      {
+        "from": "gpt",
+        "value": "87%"
+      }
+    ]
+  },
+  {
+    "question_id": "82496",
+    "image": "InfographicVQA/32420.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many guests can be accommodated in Ski Dubai at a time?"
+      },
+      {
+        "from": "gpt",
+        "value": "1500 guests"
+      }
+    ]
+  },
+  {
+    "question_id": "82526",
+    "image": "InfographicVQA/32405.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many species of marine turtle are there in the world?"
+      },
+      {
+        "from": "gpt",
+        "value": "7"
+      }
+    ]
+  },
+  {
+    "question_id": "82613",
+    "image": "InfographicVQA/32342.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of shared services are located in Ireland and Northern Ireland?"
+      },
+      {
+        "from": "gpt",
+        "value": "30.7%"
+      }
+    ]
+  },
+  {
+    "question_id": "82631",
+    "image": "InfographicVQA/32477.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the population growth rate in Sydney?"
+      },
+      {
+        "from": "gpt",
+        "value": "1.73%"
+      }
+    ]
+  },
+  {
+    "question_id": "82677",
+    "image": "InfographicVQA/32688.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many food items are shown here?"
+      },
+      {
+        "from": "gpt",
+        "value": "5"
+      }
+    ]
+  },
+  {
+    "question_id": "82700",
+    "image": "InfographicVQA/32346.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the number of suits worn by Spider-Man and IronMan, taken together?"
+      },
+      {
+        "from": "gpt",
+        "value": "57"
+      }
+    ]
+  },
+  {
+    "question_id": "82709",
+    "image": "InfographicVQA/32575.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of the gamers in Australia use a mobile phone to play games in 2014?"
+      },
+      {
+        "from": "gpt",
+        "value": "47%"
+      }
+    ]
+  },
+  {
+    "question_id": "82735",
+    "image": "InfographicVQA/32488.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich has the highest share in online grocery shopping in the U.S?"
+      },
+      {
+        "from": "gpt",
+        "value": "Interested in buying groceries online for either home delivery or in-store pickup"
+      }
+    ]
+  },
+  {
+    "question_id": "82783",
+    "image": "InfographicVQA/32662.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the percentage of Australians aged 65+ years in 1987?"
+      },
+      {
+        "from": "gpt",
+        "value": "11%"
+      }
+    ]
+  },
+  {
+    "question_id": "82799",
+    "image": "InfographicVQA/32690.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the total number of college graduates in Sub-Saharan Africa?"
+      },
+      {
+        "from": "gpt",
+        "value": "4K"
+      }
+    ]
+  },
+  {
+    "question_id": "82800",
+    "image": "InfographicVQA/32690.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much is the total college enrolment in East Asia and the Pacific?"
+      },
+      {
+        "from": "gpt",
+        "value": "506K"
+      }
+    ]
+  },
+  {
+    "question_id": "83019",
+    "image": "InfographicVQA/32918.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich were the two schools that participated in the Rose Bowl series"
+      },
+      {
+        "from": "gpt",
+        "value": "USC, TCU"
+      }
+    ]
+  },
+  {
+    "question_id": "83042",
+    "image": "InfographicVQA/32995.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much was the after-tax income of a middle income family higher than that of a low income family in 1990($)?"
+      },
+      {
+        "from": "gpt",
+        "value": "32000"
+      }
+    ]
+  },
+  {
+    "question_id": "83070",
+    "image": "InfographicVQA/32993.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of respondents spend less than 2 hours per week on blogs in 2014 as per the survey?"
+      },
+      {
+        "from": "gpt",
+        "value": "52%"
+      }
+    ]
+  },
+  {
+    "question_id": "83110",
+    "image": "InfographicVQA/33878.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of the movies are from Vietnam?"
+      },
+      {
+        "from": "gpt",
+        "value": "11%"
+      }
+    ]
+  },
+  {
+    "question_id": "83124",
+    "image": "InfographicVQA/33878.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich distributor has the lowest distribution share?"
+      },
+      {
+        "from": "gpt",
+        "value": "SaigonMedia"
+      }
+    ]
+  },
+  {
+    "question_id": "83131",
+    "image": "InfographicVQA/32933.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nfor whom is the young flyers programme for"
+      },
+      {
+        "from": "gpt",
+        "value": "members aged two to 16"
+      }
+    ]
+  },
+  {
+    "question_id": "83135",
+    "image": "InfographicVQA/33098.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the total number of internet users in 2004 for countries shown in the Asian continent"
+      },
+      {
+        "from": "gpt",
+        "value": "172000000"
+      }
+    ]
+  },
+  {
+    "question_id": "83157",
+    "image": "InfographicVQA/33767.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nin smart technology, what type of board is the tutor pointing at"
+      },
+      {
+        "from": "gpt",
+        "value": "interactive whiteboards"
+      }
+    ]
+  },
+  {
+    "question_id": "83216",
+    "image": "InfographicVQA/33301.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of current job advertisements in Australia are not online?"
+      },
+      {
+        "from": "gpt",
+        "value": "17"
+      }
+    ]
+  },
+  {
+    "question_id": "83218",
+    "image": "InfographicVQA/32746.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of the population of Hawaii has below 5th grade level of literacy?"
+      },
+      {
+        "from": "gpt",
+        "value": "15% to 20%"
+      }
+    ]
+  },
+  {
+    "question_id": "83220",
+    "image": "InfographicVQA/32746.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many adults in the U.S. cannot read?"
+      },
+      {
+        "from": "gpt",
+        "value": "42 MILLION"
+      }
+    ]
+  },
+  {
+    "question_id": "83319",
+    "image": "InfographicVQA/32929.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of egg yolk comprises of fat?"
+      },
+      {
+        "from": "gpt",
+        "value": "35%"
+      }
+    ]
+  },
+  {
+    "question_id": "83386",
+    "image": "InfographicVQA/33927.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the payment of Nick Saban and Bob Stoops, taken together?"
+      },
+      {
+        "from": "gpt",
+        "value": "$12.6 million"
+      }
+    ]
+  },
+  {
+    "question_id": "83417",
+    "image": "InfographicVQA/33950.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of businesses seek sales rep with industry knowledge and experience as their third choice?"
+      },
+      {
+        "from": "gpt",
+        "value": "14%"
+      }
+    ]
+  },
+  {
+    "question_id": "83443",
+    "image": "InfographicVQA/33871.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich are the desserts served with condensed milk in Phillipines?"
+      },
+      {
+        "from": "gpt",
+        "value": "Halo-halo, Iskrambol"
+      }
+    ]
+  },
+  {
+    "question_id": "83465",
+    "image": "InfographicVQA/33675.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the amount of toxic chemicals needed for the production of a single computer?"
+      },
+      {
+        "from": "gpt",
+        "value": "22 kg"
+      }
+    ]
+  },
+  {
+    "question_id": "83516",
+    "image": "InfographicVQA/33782.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich is the second variety of data sensors transmit in this infographic?"
+      },
+      {
+        "from": "gpt",
+        "value": "weather"
+      }
+    ]
+  },
+  {
+    "question_id": "83567",
+    "image": "InfographicVQA/32761.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which stadium, the NFL Championship game XLVIII were conducted in 2014?"
+      },
+      {
+        "from": "gpt",
+        "value": "METLIFE STADIUM"
+      }
+    ]
+  },
+  {
+    "question_id": "83610",
+    "image": "InfographicVQA/33926.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the second point mentioned under how IoT users keep data safe?"
+      },
+      {
+        "from": "gpt",
+        "value": "encrypt stored data"
+      }
+    ]
+  },
+  {
+    "question_id": "83657",
+    "image": "InfographicVQA/33824.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich type of food should one eat most in the food pyramid, carbohydrates, fiber, proteins, or fats? ?"
+      },
+      {
+        "from": "gpt",
+        "value": "carbohydrates"
+      }
+    ]
+  },
+  {
+    "question_id": "83714",
+    "image": "InfographicVQA/31945.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which sector is the responsive design 40%?"
+      },
+      {
+        "from": "gpt",
+        "value": "Auto"
+      }
+    ]
+  },
+  {
+    "question_id": "83885",
+    "image": "InfographicVQA/33909.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the difference between Obese and Overweight rates in Latino and black?"
+      },
+      {
+        "from": "gpt",
+        "value": "6.4%"
+      }
+    ]
+  },
+  {
+    "question_id": "83979",
+    "image": "InfographicVQA/32784.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich social media tools were the least used in 2008-2009?"
+      },
+      {
+        "from": "gpt",
+        "value": "Twitter, LinkedIn"
+      }
+    ]
+  },
+  {
+    "question_id": "84038",
+    "image": "InfographicVQA/33144.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of people above 55 years use desktops connected to internet?"
+      },
+      {
+        "from": "gpt",
+        "value": "43%"
+      }
+    ]
+  },
+  {
+    "question_id": "84070",
+    "image": "InfographicVQA/33838.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the percentage of new opportunities, 79%, 46%, or  52%?"
+      },
+      {
+        "from": "gpt",
+        "value": "52%"
+      }
+    ]
+  },
+  {
+    "question_id": "84162",
+    "image": "InfographicVQA/32792.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen was SIM CITY introduced"
+      },
+      {
+        "from": "gpt",
+        "value": "1989"
+      }
+    ]
+  },
+  {
+    "question_id": "84164",
+    "image": "InfographicVQA/32792.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many years after SIM CIty was Math Blaster introduced"
+      },
+      {
+        "from": "gpt",
+        "value": "5"
+      }
+    ]
+  },
+  {
+    "question_id": "84238",
+    "image": "InfographicVQA/41973.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich were the cricket teams who participated in the 1999 World Cup Finals?"
+      },
+      {
+        "from": "gpt",
+        "value": "Australia, Pakistan"
+      }
+    ]
+  },
+  {
+    "question_id": "84292",
+    "image": "InfographicVQA/33903.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich trophy is awarded to the winning team of National Football League's championship game?"
+      },
+      {
+        "from": "gpt",
+        "value": "Vince Lombardi Trophy"
+      }
+    ]
+  },
+  {
+    "question_id": "84340",
+    "image": "InfographicVQA/41874.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen was the first ODI scheduled between India & Pakistan in 2012-2013?"
+      },
+      {
+        "from": "gpt",
+        "value": "Sun Dec 30"
+      }
+    ]
+  },
+  {
+    "question_id": "84392",
+    "image": "InfographicVQA/41794.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat % of refund will be used on food by people over $100k income"
+      },
+      {
+        "from": "gpt",
+        "value": "27%"
+      }
+    ]
+  },
+  {
+    "question_id": "84395",
+    "image": "InfographicVQA/41740.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the best Indian poker player after Aditya Agarwal as of December 17, 2014?"
+      },
+      {
+        "from": "gpt",
+        "value": "Taha Maruf"
+      }
+    ]
+  },
+  {
+    "question_id": "84544",
+    "image": "InfographicVQA/41804.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many times did India win the world cup?"
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "question_id": "84594",
+    "image": "InfographicVQA/41695.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many teams in Pool B has 8 points?"
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "question_id": "84666",
+    "image": "InfographicVQA/42102.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much protein is in the chicken?"
+      },
+      {
+        "from": "gpt",
+        "value": "2.5 lb"
+      }
+    ]
+  },
+  {
+    "question_id": "84736",
+    "image": "InfographicVQA/41739.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich car brand is not available in India, Lexus, Audi, or BMW?"
+      },
+      {
+        "from": "gpt",
+        "value": "Lexus"
+      }
+    ]
+  },
+  {
+    "question_id": "84862",
+    "image": "InfographicVQA/41719.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many team names are there having \"Kings\" in it?"
+      },
+      {
+        "from": "gpt",
+        "value": "9"
+      }
+    ]
+  },
+  {
+    "question_id": "84895",
+    "image": "InfographicVQA/41655.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich books have been read by both male and female equally"
+      },
+      {
+        "from": "gpt",
+        "value": "All the light we cannot see, Life of Pi, The Goldfinch"
+      }
+    ]
+  },
+  {
+    "question_id": "84932",
+    "image": "InfographicVQA/41685.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen was the novel titled 'Heart of Darkness' published?"
+      },
+      {
+        "from": "gpt",
+        "value": "1899"
+      }
+    ]
+  },
+  {
+    "question_id": "84937",
+    "image": "InfographicVQA/41292.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the total number of public libraries and government libraries?"
+      },
+      {
+        "from": "gpt",
+        "value": "9962"
+      }
+    ]
+  },
+  {
+    "question_id": "84969",
+    "image": "InfographicVQA/41541.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the next step after designing e-book template?"
+      },
+      {
+        "from": "gpt",
+        "value": "design and implement interactive design for all interactivity types"
+      }
+    ]
+  },
+  {
+    "question_id": "85185",
+    "image": "InfographicVQA/41452.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen was the book 'Mary Poppins' published?"
+      },
+      {
+        "from": "gpt",
+        "value": "1934"
+      }
+    ]
+  },
+  {
+    "question_id": "85208",
+    "image": "InfographicVQA/41524.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many science genre books were published in 2008?"
+      },
+      {
+        "from": "gpt",
+        "value": "14,100"
+      }
+    ]
+  },
+  {
+    "question_id": "85321",
+    "image": "InfographicVQA/41454.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the market share of downloaded audio in 2012?"
+      },
+      {
+        "from": "gpt",
+        "value": "3%"
+      }
+    ]
+  },
+  {
+    "question_id": "85357",
+    "image": "InfographicVQA/41396.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many books banned because of a violent nature?"
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "question_id": "85414",
+    "image": "InfographicVQA/42438.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of liberals understand the benefits of the environment?"
+      },
+      {
+        "from": "gpt",
+        "value": "92%"
+      }
+    ]
+  },
+  {
+    "question_id": "85467",
+    "image": "InfographicVQA/42327.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the total percentage of renewable sources of energy used by US?"
+      },
+      {
+        "from": "gpt",
+        "value": "12%"
+      }
+    ]
+  },
+  {
+    "question_id": "85475",
+    "image": "InfographicVQA/42177.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the 9th fact about oil spill in the list?"
+      },
+      {
+        "from": "gpt",
+        "value": "it causes deformities to fish larvae"
+      }
+    ]
+  },
+  {
+    "question_id": "85482",
+    "image": "InfographicVQA/42202.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the difference in total cost for green infancy vs typical infancy?"
+      },
+      {
+        "from": "gpt",
+        "value": "$2,261"
+      }
+    ]
+  },
+  {
+    "question_id": "85519",
+    "image": "InfographicVQA/42428.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the acronym for Genetically Modified Organisms"
+      },
+      {
+        "from": "gpt",
+        "value": "GMO"
+      }
+    ]
+  },
+  {
+    "question_id": "85602",
+    "image": "InfographicVQA/42233.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of bottled water is not filtered tap water?"
+      },
+      {
+        "from": "gpt",
+        "value": "60%"
+      }
+    ]
+  },
+  {
+    "question_id": "85650",
+    "image": "InfographicVQA/42137.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the percentage of solar energy usage in UK?"
+      },
+      {
+        "from": "gpt",
+        "value": "10%"
+      }
+    ]
+  },
+  {
+    "question_id": "85703",
+    "image": "InfographicVQA/42383.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the total number of households to benefit from the green deal plans?"
+      },
+      {
+        "from": "gpt",
+        "value": "134,133"
+      }
+    ]
+  },
+  {
+    "question_id": "85744",
+    "image": "InfographicVQA/42444.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of students in grades 3-5 are already interested in taking an online class according to the study?"
+      },
+      {
+        "from": "gpt",
+        "value": "25%"
+      }
+    ]
+  },
+  {
+    "question_id": "85767",
+    "image": "InfographicVQA/42235.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nFor which of the bags, are collection bins available at some supermarkets?"
+      },
+      {
+        "from": "gpt",
+        "value": "Soft plastic bag"
+      }
+    ]
+  },
+  {
+    "question_id": "85841",
+    "image": "InfographicVQA/42389.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of soil is not water?"
+      },
+      {
+        "from": "gpt",
+        "value": "75%"
+      }
+    ]
+  },
+  {
+    "question_id": "86014",
+    "image": "InfographicVQA/44949.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the average wage in the life sciences industry"
+      },
+      {
+        "from": "gpt",
+        "value": "$116,000"
+      }
+    ]
+  },
+  {
+    "question_id": "86060",
+    "image": "InfographicVQA/44826.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of college students undergraduate are males?"
+      },
+      {
+        "from": "gpt",
+        "value": "43"
+      }
+    ]
+  },
+  {
+    "question_id": "86144",
+    "image": "InfographicVQA/44973.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich countries have the least number of believers?"
+      },
+      {
+        "from": "gpt",
+        "value": "Russia, Spain"
+      }
+    ]
+  },
+  {
+    "question_id": "86149",
+    "image": "InfographicVQA/44798.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many ways does storytelling affect the brain?"
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "question_id": "86239",
+    "image": "InfographicVQA/40303.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of women love their jobs, but if given the choice would like to be stay-at-home moms?"
+      },
+      {
+        "from": "gpt",
+        "value": "22%"
+      }
+    ]
+  },
+  {
+    "question_id": "86312",
+    "image": "InfographicVQA/40663.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich industry has the highest percentage of women owned firms?"
+      },
+      {
+        "from": "gpt",
+        "value": "Professional services"
+      }
+    ]
+  },
+  {
+    "question_id": "86347",
+    "image": "InfographicVQA/40366.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of men believe that women are vainer than men, 56%, 78%, or 99%?"
+      },
+      {
+        "from": "gpt",
+        "value": "78%"
+      }
+    ]
+  },
+  {
+    "question_id": "86424",
+    "image": "InfographicVQA/40558.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the majority percentage of females in the manufacturing industry of Canada?"
+      },
+      {
+        "from": "gpt",
+        "value": "13.2%"
+      }
+    ]
+  },
+  {
+    "question_id": "86437",
+    "image": "InfographicVQA/40672.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much higher in % are home buyers single females than single males"
+      },
+      {
+        "from": "gpt",
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "question_id": "86472",
+    "image": "InfographicVQA/40232.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the gender gap among Police officers?"
+      },
+      {
+        "from": "gpt",
+        "value": "62%"
+      }
+    ]
+  },
+  {
+    "question_id": "86488",
+    "image": "InfographicVQA/40356.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of people tell their feelings due to hair loss to doctors and spouse, taken together?"
+      },
+      {
+        "from": "gpt",
+        "value": "64%"
+      }
+    ]
+  },
+  {
+    "question_id": "86506",
+    "image": "InfographicVQA/40404.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many presidential candidates are discussing maternal health, fair pay, paid sick leave?"
+      },
+      {
+        "from": "gpt",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "question_id": "86514",
+    "image": "InfographicVQA/40661.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the percentage of women in the legislative and judicial branches of government?"
+      },
+      {
+        "from": "gpt",
+        "value": "45%"
+      }
+    ]
+  },
+  {
+    "question_id": "86517",
+    "image": "InfographicVQA/40661.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the percentage of men in the executive and judicial branches of government?"
+      },
+      {
+        "from": "gpt",
+        "value": "130%"
+      }
+    ]
+  },
+  {
+    "question_id": "86601",
+    "image": "InfographicVQA/40561.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of respondents believed that the purpose of ads is to inspire young women?"
+      },
+      {
+        "from": "gpt",
+        "value": "56%"
+      }
+    ]
+  },
+  {
+    "question_id": "86730",
+    "image": "InfographicVQA/40458.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of women are stem graduates?"
+      },
+      {
+        "from": "gpt",
+        "value": "10%"
+      }
+    ]
+  },
+  {
+    "question_id": "86771",
+    "image": "InfographicVQA/40355.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much more in % is the salary of an average male executive  that a female executive"
+      },
+      {
+        "from": "gpt",
+        "value": "18%"
+      }
+    ]
+  },
+  {
+    "question_id": "86800",
+    "image": "InfographicVQA/40531.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the percentage increase seen in the female-owned businesses in the U.S.?"
+      },
+      {
+        "from": "gpt",
+        "value": "20.1%"
+      }
+    ]
+  },
+  {
+    "question_id": "86863",
+    "image": "InfographicVQA/40364.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of women are likely to choose the field of system administration?"
+      },
+      {
+        "from": "gpt",
+        "value": "10%"
+      }
+    ]
+  },
+  {
+    "question_id": "87016",
+    "image": "InfographicVQA/40637.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many sources are listed at the bottom?"
+      },
+      {
+        "from": "gpt",
+        "value": "6"
+      }
+    ]
+  },
+  {
+    "question_id": "87023",
+    "image": "InfographicVQA/40580.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich career did majority of female realtors have previously?"
+      },
+      {
+        "from": "gpt",
+        "value": "Management/Business/Financial"
+      }
+    ]
+  },
+  {
+    "question_id": "87045",
+    "image": "InfographicVQA/40245.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of the women entrepreneurs have college education?"
+      },
+      {
+        "from": "gpt",
+        "value": "9%"
+      }
+    ]
+  },
+  {
+    "question_id": "87062",
+    "image": "InfographicVQA/40284.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many industries are dominated by men?"
+      },
+      {
+        "from": "gpt",
+        "value": "11"
+      }
+    ]
+  },
+  {
+    "question_id": "87068",
+    "image": "InfographicVQA/41482.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of sexism and racism together are the reasons for challenges?"
+      },
+      {
+        "from": "gpt",
+        "value": "3%"
+      }
+    ]
+  },
+  {
+    "question_id": "87069",
+    "image": "InfographicVQA/41482.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of violence and suicide together are the reasons for challenges?"
+      },
+      {
+        "from": "gpt",
+        "value": "16%"
+      }
+    ]
+  },
+  {
+    "question_id": "87101",
+    "image": "InfographicVQA/40559.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many girls are in the group while hunting for men in the age of 18-21?"
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "question_id": "87124",
+    "image": "InfographicVQA/40237.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of women are computer network architects?"
+      },
+      {
+        "from": "gpt",
+        "value": "12%"
+      }
+    ]
+  },
+  {
+    "question_id": "87159",
+    "image": "InfographicVQA/40488.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of the world's work is not performed by women?"
+      },
+      {
+        "from": "gpt",
+        "value": "34%"
+      }
+    ]
+  },
+  {
+    "question_id": "87185",
+    "image": "InfographicVQA/40617.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of men are not diagnosed with mental illness?"
+      },
+      {
+        "from": "gpt",
+        "value": "83.1%"
+      }
+    ]
+  },
+  {
+    "question_id": "87242",
+    "image": "InfographicVQA/40285.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of women are not using social networks such as Facebook?"
+      },
+      {
+        "from": "gpt",
+        "value": "25%"
+      }
+    ]
+  },
+  {
+    "question_id": "87285",
+    "image": "InfographicVQA/40635.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the total contribution of women in consumer and business spending in the United States?"
+      },
+      {
+        "from": "gpt",
+        "value": "$ 7 trillion"
+      }
+    ]
+  },
+  {
+    "question_id": "87294",
+    "image": "InfographicVQA/40635.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of women identify themselves as primary household shoppers?"
+      },
+      {
+        "from": "gpt",
+        "value": "75%"
+      }
+    ]
+  },
+  {
+    "question_id": "87461",
+    "image": "InfographicVQA/43599.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the color code given to \"University Recruiting\"- red, green, blue, orange?"
+      },
+      {
+        "from": "gpt",
+        "value": "blue"
+      }
+    ]
+  },
+  {
+    "question_id": "87497",
+    "image": "InfographicVQA/43766.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn the image of the running female, which muscles are marked by the number 6?"
+      },
+      {
+        "from": "gpt",
+        "value": "Calves"
+      }
+    ]
+  },
+  {
+    "question_id": "87526",
+    "image": "InfographicVQA/43714.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is 19% of the americans disposal income on an average spent on"
+      },
+      {
+        "from": "gpt",
+        "value": "to keep a roof over their heads"
+      }
+    ]
+  },
+  {
+    "question_id": "87622",
+    "image": "InfographicVQA/43827.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of comic book readers read less comic books as per the survey conducted in June 2013?"
+      },
+      {
+        "from": "gpt",
+        "value": "21%"
+      }
+    ]
+  },
+  {
+    "question_id": "87642",
+    "image": "InfographicVQA/43538.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of all news readers aged 18-54 years access news on the web according to the survey?"
+      },
+      {
+        "from": "gpt",
+        "value": "52%"
+      }
+    ]
+  },
+  {
+    "question_id": "87653",
+    "image": "InfographicVQA/43627.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the number of weakly average audience for news radio in 2015?"
+      },
+      {
+        "from": "gpt",
+        "value": "36,812,258"
+      }
+    ]
+  },
+  {
+    "question_id": "87657",
+    "image": "InfographicVQA/43938.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many stadiums are opened after 1901?"
+      },
+      {
+        "from": "gpt",
+        "value": "7"
+      }
+    ]
+  },
+  {
+    "question_id": "87686",
+    "image": "InfographicVQA/43572.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the record set by Tom Burke in 400m race at Athens in 1896?"
+      },
+      {
+        "from": "gpt",
+        "value": "54.20"
+      }
+    ]
+  },
+  {
+    "question_id": "87689",
+    "image": "InfographicVQA/43585.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of newspaper revenue is from online and circulation, taken together?"
+      },
+      {
+        "from": "gpt",
+        "value": "27%"
+      }
+    ]
+  },
+  {
+    "question_id": "87784",
+    "image": "InfographicVQA/35766.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the percentage increase in the population of Africa?"
+      },
+      {
+        "from": "gpt",
+        "value": "23%"
+      }
+    ]
+  },
+  {
+    "question_id": "87850",
+    "image": "InfographicVQA/43138.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was Kobe Bryant's total earnings in his career?"
+      },
+      {
+        "from": "gpt",
+        "value": "$328,238,062"
+      }
+    ]
+  },
+  {
+    "question_id": "87915",
+    "image": "InfographicVQA/35707.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many Indian flags are in this infographic?"
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "question_id": "87917",
+    "image": "InfographicVQA/35877.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the percentage of inbound tourism by mode of air and rail transport, taken together?"
+      },
+      {
+        "from": "gpt",
+        "value": "53%"
+      }
+    ]
+  },
+  {
+    "question_id": "87945",
+    "image": "InfographicVQA/43094.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the average rebounds by Jordan Clarkson during 2014-2015 NBA season?"
+      },
+      {
+        "from": "gpt",
+        "value": "3.2"
+      }
+    ]
+  },
+  {
+    "question_id": "87970",
+    "image": "InfographicVQA/44274.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of schools in United States have not enrolled \"Fuel Up To Play 60\"?"
+      },
+      {
+        "from": "gpt",
+        "value": "0.25"
+      }
+    ]
+  },
+  {
+    "question_id": "87978",
+    "image": "InfographicVQA/43241.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which year was Mike Brown named as the NBA coach of the year?"
+      },
+      {
+        "from": "gpt",
+        "value": "2009"
+      }
+    ]
+  },
+  {
+    "question_id": "88003",
+    "image": "InfographicVQA/43093.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the shoe size of Shaquille O'Neal"
+      },
+      {
+        "from": "gpt",
+        "value": "23"
+      }
+    ]
+  },
+  {
+    "question_id": "88007",
+    "image": "InfographicVQA/43093.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the lowest ticket price printed"
+      },
+      {
+        "from": "gpt",
+        "value": "$23"
+      }
+    ]
+  },
+  {
+    "question_id": "88031",
+    "image": "InfographicVQA/43163.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nEarl Boykins belongs to which team"
+      },
+      {
+        "from": "gpt",
+        "value": "Houston Rockets"
+      }
+    ]
+  },
+  {
+    "question_id": "88046",
+    "image": "InfographicVQA/35991.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many religions are in Russia?"
+      },
+      {
+        "from": "gpt",
+        "value": "5"
+      }
+    ]
+  },
+  {
+    "question_id": "88060",
+    "image": "InfographicVQA/35888.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the population of British Columbia and Quebec, taken together?"
+      },
+      {
+        "from": "gpt",
+        "value": "13.14 M"
+      }
+    ]
+  },
+  {
+    "question_id": "88110",
+    "image": "InfographicVQA/35612.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the difference between the Asian senior population in 2040 and 2030?"
+      },
+      {
+        "from": "gpt",
+        "value": "2,197,412"
+      }
+    ]
+  },
+  {
+    "question_id": "88167",
+    "image": "InfographicVQA/43124.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho have the top 3 PPG?"
+      },
+      {
+        "from": "gpt",
+        "value": "James Chili' Harden, Damian Chili' Lillard, Stephen Chili' Curry"
+      }
+    ]
+  },
+  {
+    "question_id": "88393",
+    "image": "InfographicVQA/40576.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nin 2009, what % of companies that received venture backing did not have a female CEO or founder"
+      },
+      {
+        "from": "gpt",
+        "value": "89"
+      }
+    ]
+  },
+  {
+    "question_id": "88415",
+    "image": "InfographicVQA/35951.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of the ASEAN population had access to safe drinking water in 2017?"
+      },
+      {
+        "from": "gpt",
+        "value": "82.7%"
+      }
+    ]
+  },
+  {
+    "question_id": "88452",
+    "image": "InfographicVQA/44361.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho was 'Green Bay Packers' coach in 2016 NFL Pro Bowl?"
+      },
+      {
+        "from": "gpt",
+        "value": "MIKE MCCARTHY"
+      }
+    ]
+  },
+  {
+    "question_id": "88547",
+    "image": "InfographicVQA/44107.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich NFC division has travelled the least in the 2012 NFL season?"
+      },
+      {
+        "from": "gpt",
+        "value": "NORTH"
+      }
+    ]
+  },
+  {
+    "question_id": "88579",
+    "image": "InfographicVQA/44094.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho is the top employer on LinkedIn for former NFL players?"
+      },
+      {
+        "from": "gpt",
+        "value": "Stryker"
+      }
+    ]
+  },
+  {
+    "question_id": "88649",
+    "image": "InfographicVQA/44128.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the weight of the player as per the infographic?"
+      },
+      {
+        "from": "gpt",
+        "value": "227 lbs"
+      }
+    ]
+  },
+  {
+    "question_id": "88692",
+    "image": "InfographicVQA/35963.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich country has the highest fertility rate?"
+      },
+      {
+        "from": "gpt",
+        "value": "France"
+      }
+    ]
+  },
+  {
+    "question_id": "88702",
+    "image": "InfographicVQA/44117.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich NFL Team came in Fourth among the top 5 teams on hotel room revenue?"
+      },
+      {
+        "from": "gpt",
+        "value": "San Francisco 49ers"
+      }
+    ]
+  },
+  {
+    "question_id": "88778",
+    "image": "InfographicVQA/35667.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Slavic Population of Russians and Poles, taken together?"
+      },
+      {
+        "from": "gpt",
+        "value": "210"
+      }
+    ]
+  },
+  {
+    "question_id": "88871",
+    "image": "InfographicVQA/44071.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhen was MySpace and Napster released"
+      },
+      {
+        "from": "gpt",
+        "value": "1999"
+      }
+    ]
+  },
+  {
+    "question_id": "88882",
+    "image": "InfographicVQA/44003.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWHo was marked for Pro Bowl Selection three times"
+      },
+      {
+        "from": "gpt",
+        "value": "Michael Vick"
+      }
+    ]
+  },
+  {
+    "question_id": "88888",
+    "image": "InfographicVQA/44095.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich is the second-highest paid position in NFL?"
+      },
+      {
+        "from": "gpt",
+        "value": "Quarterback"
+      }
+    ]
+  },
+  {
+    "question_id": "89071",
+    "image": "InfographicVQA/35345.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhich political party most of the generation x prefer among democrats and republican?"
+      },
+      {
+        "from": "gpt",
+        "value": "democrats"
+      }
+    ]
+  },
+  {
+    "question_id": "89245",
+    "image": "InfographicVQA/35428.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho served as the US president during 2001-2009?"
+      },
+      {
+        "from": "gpt",
+        "value": "GEORGE BUSH"
+      }
+    ]
+  },
+  {
+    "question_id": "89252",
+    "image": "InfographicVQA/35344.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the percent of women elected in parliament in 2008?"
+      },
+      {
+        "from": "gpt",
+        "value": "30.8%"
+      }
+    ]
+  },
+  {
+    "question_id": "89280",
+    "image": "InfographicVQA/35479.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat was the highest average returns percent among the Democratic Presidencies?"
+      },
+      {
+        "from": "gpt",
+        "value": "16%"
+      }
+    ]
+  },
+  {
+    "question_id": "89325",
+    "image": "InfographicVQA/35510.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho had more Twitter followers in Florida?"
+      },
+      {
+        "from": "gpt",
+        "value": "CONNIE MACK"
+      }
+    ]
+  },
+  {
+    "question_id": "89456",
+    "image": "InfographicVQA/35454.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the new way called"
+      },
+      {
+        "from": "gpt",
+        "value": "the virtual precinct walking process"
+      }
+    ]
+  },
+  {
+    "question_id": "89534",
+    "image": "InfographicVQA/35422.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich Indian state has has the highest percent of people in the age group of 10-19 years?"
+      },
+      {
+        "from": "gpt",
+        "value": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "question_id": "89537",
+    "image": "InfographicVQA/35422.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of the people are in the age group of 10-14 years in Kerala?"
+      },
+      {
+        "from": "gpt",
+        "value": "8.4"
+      }
+    ]
+  },
+  {
+    "question_id": "89606",
+    "image": "InfographicVQA/35523.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwho has spend more of their social media time for speaking about economy?"
+      },
+      {
+        "from": "gpt",
+        "value": "Romney"
+      }
+    ]
+  },
+  {
+    "question_id": "89626",
+    "image": "InfographicVQA/35384.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of the millennials in the U.S. are Asian?"
+      },
+      {
+        "from": "gpt",
+        "value": "4.3%"
+      }
+    ]
+  },
+  {
+    "question_id": "89726",
+    "image": "InfographicVQA/35440.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of Americans do not support same sex marriage according to the survey?"
+      },
+      {
+        "from": "gpt",
+        "value": "55.4%"
+      }
+    ]
+  },
+  {
+    "question_id": "89751",
+    "image": "InfographicVQA/35520.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nOn which social media platform did the Democrats have the highest number of followers - Facebook, Twitter or Instagram?"
+      },
+      {
+        "from": "gpt",
+        "value": "Twitter"
+      }
+    ]
+  },
+  {
+    "question_id": "89847",
+    "image": "InfographicVQA/35386.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many religious figures somewhat support same-sex marriage?"
+      },
+      {
+        "from": "gpt",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "question_id": "89898",
+    "image": "InfographicVQA/35851.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the percentage of population of age 35 or above In New York city?"
+      },
+      {
+        "from": "gpt",
+        "value": "50.6%"
+      }
+    ]
+  },
+  {
+    "question_id": "89906",
+    "image": "InfographicVQA/35570.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage of people didn't lied about their age?"
+      },
+      {
+        "from": "gpt",
+        "value": "18%"
+      }
+    ]
+  },
+  {
+    "question_id": "89959",
+    "image": "InfographicVQA/35728.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the e-commerce market of Japan in 2010 according to the bar chart?"
+      },
+      {
+        "from": "gpt",
+        "value": "38"
+      }
+    ]
+  },
+  {
+    "question_id": "89981",
+    "image": "InfographicVQA/35687.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhat is the total percentage of population of India and Pakistan taken together?"
+      },
+      {
+        "from": "gpt",
+        "value": "20.48%"
+      }
+    ]
+  },
+  {
+    "question_id": "90008",
+    "image": "InfographicVQA/35790.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the median age of the Quebec population in 2011?"
+      },
+      {
+        "from": "gpt",
+        "value": "41"
+      }
+    ]
+  },
+  {
+    "question_id": "90045",
+    "image": "InfographicVQA/35930.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent was the population of children aged 0-14 in 2005?"
+      },
+      {
+        "from": "gpt",
+        "value": "17.7%"
+      }
+    ]
+  },
+  {
+    "question_id": "90104",
+    "image": "InfographicVQA/35849.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nFrom which country second-lowest no of immigrants reached in the period 2011-2016?"
+      },
+      {
+        "from": "gpt",
+        "value": "France"
+      }
+    ]
+  },
+  {
+    "question_id": "90108",
+    "image": "InfographicVQA/35849.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many people from South Korea migrated to Canada in the period 2011-2016?"
+      },
+      {
+        "from": "gpt",
+        "value": "21,710"
+      }
+    ]
+  },
+  {
+    "question_id": "90161",
+    "image": "InfographicVQA/35549.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich country is expecting a progressive increase in its population from 2015- 2050?"
+      },
+      {
+        "from": "gpt",
+        "value": "Nigeria"
+      }
+    ]
+  },
+  {
+    "question_id": "90273",
+    "image": "InfographicVQA/35775.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the percent change in the population of Williams County in North Dakota during 2000-2010?"
+      },
+      {
+        "from": "gpt",
+        "value": "13.3%"
+      }
+    ]
+  },
+  {
+    "question_id": "90280",
+    "image": "InfographicVQA/35841.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nwhich region is has more population - South Asia or Sub-Saharan Africa?"
+      },
+      {
+        "from": "gpt",
+        "value": "South Asia"
+      }
+    ]
+  },
+  {
+    "question_id": "90522",
+    "image": "InfographicVQA/43011.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of U.S. parents waited too long between MMR vaccine doses for their children according to the survey?"
+      },
+      {
+        "from": "gpt",
+        "value": "45%"
+      }
+    ]
+  },
+  {
+    "question_id": "90567",
+    "image": "InfographicVQA/39952.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho had more soldiers - France, Germany or Belgium?"
+      },
+      {
+        "from": "gpt",
+        "value": "Germany"
+      }
+    ]
+  },
+  {
+    "question_id": "90576",
+    "image": "InfographicVQA/39952.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many British shells were fired?"
+      },
+      {
+        "from": "gpt",
+        "value": "86,000,000"
+      }
+    ]
+  },
+  {
+    "question_id": "90649",
+    "image": "InfographicVQA/39977.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many Americans were killed in the US combat mission in Afghanistan?"
+      },
+      {
+        "from": "gpt",
+        "value": "2,216"
+      }
+    ]
+  },
+  {
+    "question_id": "90786",
+    "image": "InfographicVQA/39880.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the code name of the atomic bomb dropped on Nagasaki?"
+      },
+      {
+        "from": "gpt",
+        "value": "\"Fat Man\""
+      }
+    ]
+  },
+  {
+    "question_id": "90789",
+    "image": "InfographicVQA/39880.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich country has the largest number of nuclear weapon reserves in the world?"
+      },
+      {
+        "from": "gpt",
+        "value": "RUSSIA"
+      }
+    ]
+  },
+  {
+    "question_id": "90821",
+    "image": "InfographicVQA/39939.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWho had more casualties in the battle of New Orleans, Americans or British?"
+      },
+      {
+        "from": "gpt",
+        "value": "British"
+      }
+    ]
+  },
+  {
+    "question_id": "91079",
+    "image": "InfographicVQA/39944.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many lawmakers voted against every anti-choice measure brought before them?"
+      },
+      {
+        "from": "gpt",
+        "value": "170"
+      }
+    ]
+  },
+  {
+    "question_id": "91142",
+    "image": "InfographicVQA/40055.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhere do majority of of the clicks for keywords with commercial intent lead to?"
+      },
+      {
+        "from": "gpt",
+        "value": "Sponsored results"
+      }
+    ]
+  },
+  {
+    "question_id": "92182",
+    "image": "InfographicVQA/41191.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nvictory at which game does the trophy indicate"
+      },
+      {
+        "from": "gpt",
+        "value": "jepoardy"
+      }
+    ]
+  },
+  {
+    "question_id": "93076",
+    "image": "InfographicVQA/44773.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich step of the beginner's data science learning plan is to be taken during the month of September to October ?"
+      },
+      {
+        "from": "gpt",
+        "value": "Building Your Profile"
+      }
+    ]
+  },
+  {
+    "question_id": "95098",
+    "image": "InfographicVQA/10598.jpeg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich of these is of lowest COVID-19 risk - playing golf, playing basketball or playing tennis?"
+      },
+      {
+        "from": "gpt",
+        "value": "playing tennis"
+      }
+    ]
+  }
+]

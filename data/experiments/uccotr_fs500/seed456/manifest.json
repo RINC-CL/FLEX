@@ -1,0 +1,178 @@
+{
+  "experiment": "uccotr_fs500",
+  "seed": 456,
+  "sample_size": 500,
+  "tasks": [
+    {
+      "task_id": 0,
+      "name": "ImageNet-R",
+      "source_train_path": "/path/to/datasets/UCIT/UCIT/ImageNet-R/train.json",
+      "source_train_size": 23998,
+      "sample_size": 500,
+      "sample_indices_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/00_ImageNet-R/sample_indices.json",
+      "train_500_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/00_ImageNet-R/train_500.json"
+    },
+    {
+      "task_id": 1,
+      "name": "ArxivQA",
+      "source_train_path": "/path/to/datasets/UCIT/UCIT/ArxivQA/train_4w.json",
+      "source_train_size": 40000,
+      "sample_size": 500,
+      "sample_indices_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/01_ArxivQA/sample_indices.json",
+      "train_500_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/01_ArxivQA/train_500.json"
+    },
+    {
+      "task_id": 2,
+      "name": "Vizcap",
+      "source_train_path": "/path/to/datasets/UCIT/UCIT/VizWiz/train.json",
+      "source_train_size": 40000,
+      "sample_size": 500,
+      "sample_indices_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/02_Vizcap/sample_indices.json",
+      "train_500_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/02_Vizcap/train_500.json"
+    },
+    {
+      "task_id": 3,
+      "name": "IconQA",
+      "source_train_path": "/path/to/datasets/UCIT/UCIT/IconQA/train.json",
+      "source_train_size": 29859,
+      "sample_size": 500,
+      "sample_indices_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/03_IconQA/sample_indices.json",
+      "train_500_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/03_IconQA/train_500.json"
+    },
+    {
+      "task_id": 4,
+      "name": "CLEVR",
+      "source_train_path": "/path/to/datasets/UCIT/UCIT/CLEVR/train_4w.json",
+      "source_train_size": 40000,
+      "sample_size": 500,
+      "sample_indices_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/04_CLEVR/sample_indices.json",
+      "train_500_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/04_CLEVR/train_500.json"
+    },
+    {
+      "task_id": 5,
+      "name": "Flickr30k",
+      "source_train_path": "/path/to/datasets/UCIT/UCIT/Flickr30k/train_brief_4w.json",
+      "source_train_size": 40000,
+      "sample_size": 500,
+      "sample_indices_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/05_Flickr30k/sample_indices.json",
+      "train_500_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/05_Flickr30k/train_500.json"
+    },
+    {
+      "task_id": 6,
+      "name": "ScienceQA",
+      "source_train_path": "/path/to/datasets/CoIN/playground/Instructions_Original/ScienceQA/train.json",
+      "source_train_size": 12726,
+      "sample_size": 500,
+      "sample_indices_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/06_ScienceQA/sample_indices.json",
+      "train_500_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/06_ScienceQA/train_500.json"
+    },
+    {
+      "task_id": 7,
+      "name": "TextVQA",
+      "source_train_path": "/path/to/datasets/CoIN/playground/Instructions_Original/TextVQA/train.json",
+      "source_train_size": 34602,
+      "sample_size": 500,
+      "sample_indices_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/07_TextVQA/sample_indices.json",
+      "train_500_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/07_TextVQA/train_500.json"
+    },
+    {
+      "task_id": 8,
+      "name": "GQA",
+      "source_train_path": "/path/to/datasets/CoIN/playground/Instructions_Original/GQA/train.json",
+      "source_train_size": 72140,
+      "sample_size": 500,
+      "sample_indices_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/08_GQA/sample_indices.json",
+      "train_500_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/08_GQA/train_500.json"
+    },
+    {
+      "task_id": 9,
+      "name": "Grounding",
+      "source_train_path": "/path/to/datasets/CoIN/playground/Instructions_Original/Grounding/train.json",
+      "source_train_size": 55885,
+      "sample_size": 500,
+      "sample_indices_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/09_Grounding/sample_indices.json",
+      "train_500_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/09_Grounding/train_500.json"
+    },
+    {
+      "task_id": 10,
+      "name": "VQAv2",
+      "source_train_path": "/path/to/datasets/CoIN/playground/Instructions_Original/VQAv2/train.json",
+      "source_train_size": 82783,
+      "sample_size": 500,
+      "sample_indices_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/10_VQAv2/sample_indices.json",
+      "train_500_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/10_VQAv2/train_500.json"
+    },
+    {
+      "task_id": 11,
+      "name": "OCRVQA",
+      "source_train_path": "/path/to/datasets/CoIN/playground/Instructions_Original/OCRVQA/train.json",
+      "source_train_size": 165348,
+      "sample_size": 500,
+      "sample_indices_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/11_OCRVQA/sample_indices.json",
+      "train_500_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/11_OCRVQA/train_500.json"
+    },
+    {
+      "task_id": 12,
+      "name": "PMCVQA",
+      "source_train_path": "/path/to/datasets/TriGap/instructions/PMCVQA/train.json",
+      "source_train_size": 40000,
+      "sample_size": 500,
+      "sample_indices_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/12_PMCVQA/sample_indices.json",
+      "train_500_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/12_PMCVQA/train_500.json"
+    },
+    {
+      "task_id": 13,
+      "name": "DocVQA",
+      "source_train_path": "/path/to/datasets/TriGap/instructions/DocVQA/train.json",
+      "source_train_size": 30000,
+      "sample_size": 500,
+      "sample_indices_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/13_DocVQA/sample_indices.json",
+      "train_500_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/13_DocVQA/train_500.json"
+    },
+    {
+      "task_id": 14,
+      "name": "ChartQA",
+      "source_train_path": "/path/to/datasets/TriGap/instructions/ChartQA/train.json",
+      "source_train_size": 25000,
+      "sample_size": 500,
+      "sample_indices_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/14_ChartQA/sample_indices.json",
+      "train_500_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/14_ChartQA/train_500.json"
+    },
+    {
+      "task_id": 15,
+      "name": "InfographicVQA",
+      "source_train_path": "/path/to/datasets/TriGap/instructions/InfographicVQA/train.json",
+      "source_train_size": 20000,
+      "sample_size": 500,
+      "sample_indices_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/15_InfographicVQA/sample_indices.json",
+      "train_500_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/15_InfographicVQA/train_500.json"
+    },
+    {
+      "task_id": 16,
+      "name": "Roadside",
+      "source_train_path": "/path/to/datasets/TriGap/instructions/Roadside/train.json",
+      "source_train_size": 30023,
+      "sample_size": 500,
+      "sample_indices_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/16_Roadside/sample_indices.json",
+      "train_500_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/16_Roadside/train_500.json"
+    },
+    {
+      "task_id": 17,
+      "name": "ChemVQA",
+      "source_train_path": "/path/to/datasets/TriGap/instructions/ChemVQA/train.json",
+      "source_train_size": 15392,
+      "sample_size": 500,
+      "sample_indices_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/17_ChemVQA/sample_indices.json",
+      "train_500_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/17_ChemVQA/train_500.json"
+    },
+    {
+      "task_id": 18,
+      "name": "FloodNetVQA",
+      "source_train_path": "/path/to/datasets/TriGap/instructions/FloodNetVQA/train.json",
+      "source_train_size": 5898,
+      "sample_size": 500,
+      "sample_indices_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/18_FloodNetVQA/sample_indices.json",
+      "train_500_path": "/path/to/repo/data/experiments/uccotr_fs500/seed456/18_FloodNetVQA/train_500.json"
+    }
+  ]
+}
