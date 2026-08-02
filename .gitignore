@@ -210,17 +210,13 @@ __marimo__/
 Thumbs.db
 desktop.ini
 
-# Local paper drafts / scratch (not part of the codebase)
-AAAI2027/
-AAAI2027.zip
+# Local drafts / scratch (not part of the codebase)
 30failure/
 tmp/
 
 # Local notes & handoff drafts under docs/ (tracked site files stay as-is)
-docs/aaai2027*
 docs/flex_*
 docs/s4.8_flex_benchmark/
-docs/tfpv3_main_table_handoff.md
 
 *.tmp
 *.temp
