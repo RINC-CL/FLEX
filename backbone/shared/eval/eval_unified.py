@@ -920,9 +920,9 @@ class GQAEvaluator(BaseEvaluator):
         )
 
 
-class TFPEvaluator(BaseEvaluator):
-    name = "tfp"
-    help_text = "Evaluate TextFingerprintBench-style QA results without external judges"
+class FLEXEvaluator(BaseEvaluator):
+    name = "flex"
+    help_text = "Evaluate FLEX-style QA results without external judges"
 
     def add_arguments(self, parser: Any) -> None:
         parser.add_argument("--annotation-file", required=True)
@@ -931,12 +931,12 @@ class TFPEvaluator(BaseEvaluator):
         parser.add_argument("--dataset", type=str, default=None)
         parser.add_argument(
             "--metric",
-            choices=["exact", "choice", "multi_vqa", "relaxed", "anls", "finvis", "ocr_exact"],
+            choices=["exact", "choice", "multi_vqa", "relaxed", "anls", "finvis", "ocr_exact", "mapqa"],
             default=None,
         )
 
     def evaluate(self, args: Any) -> Dict[str, Any]:
-        from scripts.experiments.textfingerprintbench.eval_tfp import DATASET_METRIC, evaluate
+        from backbone.shared.eval.eval_flex import DATASET_METRIC, evaluate
 
         dataset = args.dataset or Path(args.annotation_file).parent.name
         metric = args.metric or DATASET_METRIC.get(dataset, "exact")
@@ -955,7 +955,7 @@ class TFPEvaluator(BaseEvaluator):
         write_text_result(args.output_dir, summary)
         if args.output_dir:
             ensure_dir(args.output_dir)
-            with open(os.path.join(args.output_dir, "tfp_eval.json"), "w", encoding="utf-8") as f:
+            with open(os.path.join(args.output_dir, "flex_eval.json"), "w", encoding="utf-8") as f:
                 json.dump(result, f, ensure_ascii=False, indent=2)
         return result
 
@@ -971,7 +971,7 @@ def build_registry() -> EvaluatorRegistry:
     registry.register(ScienceQAEvaluator())
     registry.register(GqaCoinEvaluator())
     registry.register(GQAEvaluator())
-    registry.register(TFPEvaluator())
+    registry.register(FLEXEvaluator())
 
     # UCIT evaluators
     from .eval_ucit import (

@@ -3,13 +3,13 @@ requires = ["setuptools>=61", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "prism"
+name = "flex-mcit"
 version = "0.1.0"
-description = "PRISM: Multimodal Continual Instruction Tuning Toolbox"
+description = "FLEX and soft task-as-class expert routing for multimodal continual instruction tuning"
 readme = "README.md"
 requires-python = ">=3.10"
 authors = [
-  { name = "Anonymous Authors" },
+  { name = "RINC-CL Contributors" },
 ]
 
 # PyTorch is installed separately (CUDA-specific wheels). See requirements/torch.txt.

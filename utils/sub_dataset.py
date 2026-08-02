@@ -37,18 +37,12 @@ def apply_use_sub_dataset_to_task(
     benchmark: str,
 ) -> Dict[str, Any]:
     """
-    Only when ``benchmark == ucit`` or ``uccotr`` UCIT segment rewrite paths (CoIN / TriGap keep canonical json names).
+    Only when ``benchmark == ucit`` rewrite paths (CoIN / TriGap / FLEX keep canonical json names).
     Config files should use names **without** ``_sub``; with ``use_sub_dataset=True`` append ``_sub``.
     """
     t = copy.deepcopy(task)
     bm = str(benchmark).strip().lower()
-    if bm == "ucit":
-        apply_sub = True
-    elif bm == "uccotr":
-        apply_sub = str(t.get("source_benchmark", "")).lower() == "ucit"
-    else:
-        return t
-    if not apply_sub:
+    if bm != "ucit":
         return t
     for key in _TASK_JSON_PATH_KEYS:
         if key not in t or t[key] is None:

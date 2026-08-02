@@ -31,7 +31,7 @@ INFER_DEFAULTS = {
     "batch_size": 12,
 }
 
-from config.benchmarks.UCCOTR import compose_train_batch_sizes, trigap_batch_slice
+from config.benchmarks.FLEX import FLEX_TRAIN_BATCH_SIZES
 
 TRAIN_BATCH_SIZES = {
     "coin": {
@@ -46,11 +46,7 @@ TRAIN_BATCH_SIZES = {
     },
     "ucit": {i: 6 for i in range(6)},
 }
-TRAIN_BATCH_SIZES["uccotr"] = compose_train_batch_sizes(
-    TRAIN_BATCH_SIZES["ucit"],
-    TRAIN_BATCH_SIZES["coin"],
-    trigap_batch_slice(TRAIN_BATCH_SIZES.get("trigap")),
-)
+TRAIN_BATCH_SIZES["flex"] = dict(FLEX_TRAIN_BATCH_SIZES)
 
 METHOD_CONFIG = {
     "lora_dropout": 0.05,
@@ -71,10 +67,6 @@ METHOD_CONFIG_BY_BENCHMARK = {
         "lora_alpha": 96,
     },
     "trigap": {
-        "lora_r": 80,
-        "lora_alpha": 160,
-    },
-    "uccotr": {
         "lora_r": 80,
         "lora_alpha": 160,
     },

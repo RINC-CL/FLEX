@@ -47,9 +47,7 @@ INFER_DEFAULTS = {
 
 TRAIN_GRADIENT_ACCUMULATION_STEPS = 1
 
-from config.benchmarks.UCCOTR import compose_train_batch_sizes, trigap_batch_slice
-from config.benchmarks.TFPv2 import TFPV2_TRAIN_BATCH_SIZES
-from config.benchmarks.TFPv3 import TFPV3_TRAIN_BATCH_SIZES
+from config.benchmarks.FLEX import FLEX_TRAIN_BATCH_SIZES
 
 TRAIN_BATCH_SIZES = {
     "coin": {
@@ -84,13 +82,7 @@ TRAIN_BATCH_SIZES = {
         9: 4,
     },
 }
-TRAIN_BATCH_SIZES["uccotr"] = compose_train_batch_sizes(
-    TRAIN_BATCH_SIZES["ucit"],
-    TRAIN_BATCH_SIZES["coin"],
-    trigap_batch_slice(TRAIN_BATCH_SIZES.get("trigap")),
-)
-TRAIN_BATCH_SIZES["tfpv2"] = dict(TFPV2_TRAIN_BATCH_SIZES)
-TRAIN_BATCH_SIZES["tfpv3"] = dict(TFPV3_TRAIN_BATCH_SIZES)
+TRAIN_BATCH_SIZES["flex"] = dict(FLEX_TRAIN_BATCH_SIZES)
 
 # Method parameters (used by method factory / integrations if needed)
 METHOD_CONFIG = {
@@ -126,17 +118,8 @@ METHOD_CONFIG_BY_BENCHMARK = {
         "lora_r": 80,
         "lora_alpha": 160,
     },
-    "uccotr": {
-        "lora_r": 80,
-        "lora_alpha": 160,
-    },
-    "tfpv2": {
-        # 35 TFPv2 tasks, rank 8 per expert.
-        "lora_r": 280,
-        "lora_alpha": 560,
-    },
-    "tfpv3": {
-        # 34 formal TFPv3 tasks, rank 8 per expert.
+    "flex": {
+        # 34 FLEX tasks, rank 8 per expert.
         "lora_r": 272,
         "lora_alpha": 544,
     },

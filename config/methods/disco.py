@@ -36,25 +36,14 @@ INFER_DEFAULTS = {
     "text_tower": DEFAULT_TEXT_TOWER_PATH,
 }
 
-from config.benchmarks.TFP import TFP_TRAIN_BATCH_SIZES
-from config.benchmarks.TFPv2 import TFPV2_TRAIN_BATCH_SIZES
-from config.benchmarks.TFPv3 import TFPV3_TRAIN_BATCH_SIZES
-from config.benchmarks.UCCOTR import compose_train_batch_sizes, trigap_batch_slice
+from config.benchmarks.FLEX import FLEX_TRAIN_BATCH_SIZES
 
 TRAIN_BATCH_SIZES = {
     "coin": {i: 8 for i in range(8)},
     "ucit": {i: 6 for i in range(6)},
 }
-TRAIN_BATCH_SIZES["uccotr"] = compose_train_batch_sizes(
-    TRAIN_BATCH_SIZES["ucit"],
-    TRAIN_BATCH_SIZES["coin"],
-    trigap_batch_slice(TRAIN_BATCH_SIZES.get("trigap"), fallback=6),
-)
-TRAIN_BATCH_SIZES["tfp"] = dict(TFP_TRAIN_BATCH_SIZES)
-TRAIN_BATCH_SIZES["tfpv2"] = dict(TFPV2_TRAIN_BATCH_SIZES)
-TRAIN_BATCH_SIZES["tfpv3"] = dict(TFPV3_TRAIN_BATCH_SIZES)
+TRAIN_BATCH_SIZES["flex"] = dict(FLEX_TRAIN_BATCH_SIZES)
 
-_TFPV2_DISCO_EXPERT_NUM = int(os.environ.get("PRISM_TFPV2_DISCO_EXPERT_NUM", "35"))
 
 METHOD_CONFIG = {
     # Adapt both attention and FFN projections, matching the actual historical
@@ -96,24 +85,8 @@ METHOD_CONFIG_BY_BENCHMARK = {
         "lora_r": 80,
         "lora_alpha": 160,
     },
-    "uccotr": {
-        # 19 UCCOTR tasks after dropping ImageNet; keep per-expert rank at 8.
-        "lora_r": 152,
-        "lora_alpha": 304,
-    },
-    "tfp": {
-        # 40 formal TFP tasks after dropping ImageNet-R, rank 8 per expert.
-        "lora_r": 320,
-        "lora_alpha": 640,
-    },
-    "tfpv2": {
-        # 35 TFPv2 tasks by default, rank 8 per expert.  When continuing
-        # from the legacy TFP Task4 checkpoint, set PRISM_TFPV2_DISCO_EXPERT_NUM=41.
-        "lora_r": _TFPV2_DISCO_EXPERT_NUM * 8,
-        "lora_alpha": _TFPV2_DISCO_EXPERT_NUM * 16,
-    },
-    "tfpv3": {
-        # 34 formal TFPv3 tasks, rank 8 per expert.
+    "flex": {
+        # 34 FLEX tasks, rank 8 per expert.
         "lora_r": 272,
         "lora_alpha": 544,
     },

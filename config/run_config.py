@@ -7,14 +7,14 @@ Rule:
 """
 
 TRAIN_DEFAULTS = {
-    "benchmark": "ucit",
+    "benchmark": "flex",
     "gpus": "0,1",
     "port": 29602,
-    "backbone": "internvl",
+    "backbone": "llava",
     # True → training subprocess gets PYPRISM_LOG_LEVEL=DEBUG (see run.py / train.py). Does not change batch size.
     "debug": False,
     # hide_llava, olora, replay_lora, ...
-    "method": "same",
+    "method": "purelora",
     # UCIT: when True, append _sub to train/test/eval *.json paths (canonical names in config/benchmarks/UCIT.py).
     "use_sub_dataset": False,
 }
@@ -50,13 +50,13 @@ TRAIN_PRECISION = "bf16"
 INFER_PRECISION = "bf16"
 
 INFER_DEFAULTS = {
-    "benchmark": "ucit",
+    "benchmark": "flex",
     "gpus": "0,1",
-    "backbone": "internvl",
-    "checkpoint_task": "5",
-    "checkpoint_suffix": "_internvl",
+    "backbone": "llava",
+    "checkpoint_task": "33",
+    "checkpoint_suffix": "_llava",
     "stage": "last",
-    "method": "same",
+    "method": "purelora",
     "temperature": "0",
     "use_sub_dataset": False,
     "accel_eval": False,

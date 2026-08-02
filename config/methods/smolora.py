@@ -31,23 +31,20 @@ INFER_DEFAULTS = {
     "text_tower": DEFAULT_TEXT_TOWER_PATH,
 }
 
-from config.benchmarks.UCCOTR import compose_train_batch_sizes, trigap_batch_slice
+from config.benchmarks.FLEX import FLEX_TRAIN_BATCH_SIZES
 
 TRAIN_BATCH_SIZES = {
     "coin": {i: 8 for i in range(8)},
     "ucit": {i: 8 for i in range(6)},
 }
-TRAIN_BATCH_SIZES["uccotr"] = compose_train_batch_sizes(
-    TRAIN_BATCH_SIZES["ucit"],
-    TRAIN_BATCH_SIZES["coin"],
-    trigap_batch_slice(TRAIN_BATCH_SIZES.get("trigap")),
-)
+TRAIN_BATCH_SIZES["flex"] = dict(FLEX_TRAIN_BATCH_SIZES)
 
 METHOD_CONFIG = {
     "smolora_expert_num": 8,
     "ins_emb_path": None,
     "smolora_builtin_sentence_ins_emb": True,
-    "smolora_sentence_transformer_model": "/root/.cache/modelscope/hub/models/sentence-transformers/all-MiniLM-L6-v2",
+    # Public model ID; set this to a local snapshot path if running offline.
+    "smolora_sentence_transformer_model": "sentence-transformers/all-MiniLM-L6-v2",
     "smolora_clip_no_grad": True,
     "ins_type": 0,
     "lora_dropout": 0.05,
@@ -64,10 +61,6 @@ METHOD_CONFIG_BY_BENCHMARK = {
         "lora_alpha": 192,
     },
     "trigap": {
-        "lora_r": 80,
-        "lora_alpha": 160,
-    },
-    "uccotr": {
         "lora_r": 80,
         "lora_alpha": 160,
     },

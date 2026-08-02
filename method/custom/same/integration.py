@@ -45,7 +45,7 @@ def ensure_peft_extension_registered() -> None:
     _PEFT_EXT_REGISTERED = True
 
 
-@CLMethodFactory.register("same", "same_fs500")
+@CLMethodFactory.register("same")
 class SameIntegration(RouterIntegration):
     def initialize_model(self, model) -> None:
         super().initialize_model(model)

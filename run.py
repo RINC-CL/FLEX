@@ -306,22 +306,10 @@ def _benchmark_dir_name(benchmark: str) -> str:
         return "CoIN_10Type_TextVQAInstrEval"
     elif benchmark == "ucit":
         return "UCIT"
-    elif benchmark == "tfp":
-        return "TFP"
-    elif benchmark == "tfpv2":
-        return "TFPv2"
-    elif benchmark == "tfpv3":
-        return "TFPv3"
-    elif benchmark == "tfpv3_tqa":
-        return "TFPv3_TQA"
-    elif benchmark.lower() in ("uccotr", "uccotr_fs500"):
-        return "UCCOTR"
-    elif benchmark.lower() == "uccotr_tfp":
-        return "UCCOTR_TFP"
-    elif benchmark.lower() == "uccotr_tfp_acl_50k":
-        return "UCCOTR_TFP_ACL_50K"
-    elif benchmark.lower() == "uccotr_tfp_acl_full":
-        return "UCCOTR_TFP_ACL_FULL"
+    elif benchmark == "trigap":
+        return "TriGap"
+    elif benchmark == "flex":
+        return "FLEX"
     else:
         return benchmark
 
@@ -343,17 +331,8 @@ def _method_dir_name(method: str) -> str:
 
 
 def _result_task_dir_name(benchmark: str, task: dict) -> str:
-    """Result folder name; UCCOTR uses ``{task_id:02d}_{name}`` for ordered browsing."""
-    if str(benchmark).lower() in (
-        "tfp",
-        "tfpv2",
-        "tfpv3",
-        "tfpv3_tqa",
-        "uccotr",
-        "uccotr_tfp",
-        "uccotr_tfp_acl_50k",
-        "uccotr_tfp_acl_full",
-    ):
+    """Result folder name; FLEX uses ``{task_id:02d}_{name}`` for ordered browsing."""
+    if str(benchmark).lower() == "flex":
         return f"{int(task['cur_task']):02d}_{task['name']}"
     return str(task["name"]).strip()
 
@@ -398,8 +377,8 @@ def _resolve_infer_log_path(
     """
     Infer run log path.
 
-    UCCOTR multi-task runs: ``{y}_to_{range}_{stamp}/{y}_to_{task}.txt``
-    Single-task (or non-UCCOTR): flat ``{y}_to_{task}_{stamp}.txt``
+    Multi-task runs: ``{y}_to_{range}_{stamp}/{y}_to_{task}.txt``
+    Single-task: flat ``{y}_to_{task}_{stamp}.txt``
     """
     base = _infer_output_log_dir(backbone_id=backbone_id, benchmark=benchmark, method=method)
     if is_zeroshot:
@@ -411,7 +390,7 @@ def _resolve_infer_log_path(
         multi_dir = f"{y}_to_{_format_task_id_range(task_ids)}_{stamp}"
         multi_file = f"{y}_to_{task_id}.txt"
 
-    if str(benchmark).lower() in ("uccotr", "uccotr_tfp") and len(task_ids) > 1:
+    if False and len(task_ids) > 1:  # reserved multi-task log grouping
         log_dir = base / multi_dir
         log_dir.mkdir(parents=True, exist_ok=True)
         return log_dir / multi_file
@@ -725,18 +704,6 @@ def _build_env() -> dict[str, str]:
     return env
 
 
-def _resolve_fs500_seed(args: argparse.Namespace) -> int | None:
-    raw = getattr(args, "fs500_seed", None)
-    if raw is not None:
-        return int(raw)
-    env = os.environ.get("PRISM_FS500_SEED", "").strip()
-    return int(env) if env else None
-
-
-def _apply_fs500_seed_env(args: argparse.Namespace) -> None:
-    seed = _resolve_fs500_seed(args)
-    if seed is not None:
-        os.environ["PRISM_FS500_SEED"] = str(int(seed))
 
 
 def _get_task_config(
@@ -745,7 +712,6 @@ def _get_task_config(
     *,
     use_sub_dataset: bool,
     backbone: str | None = None,
-    fs500_seed: int | None = None,
 ) -> dict:
     from config.benchmarks import BENCHMARKS  # type: ignore
     from utils.sub_dataset import apply_use_sub_dataset_to_task  # type: ignore
@@ -758,11 +724,6 @@ def _get_task_config(
     raw = dict(tasks[task_id])
     raw = apply_checkpoint_suffix_to_task(raw, get_checkpoint_suffix(backbone))
     raw = apply_use_sub_dataset_to_task(raw, use_sub_dataset=use_sub_dataset, benchmark=benchmark)
-    if str(benchmark).strip().lower() == "uccotr_fs500":
-        from utils.fs500_experiment import apply_fs500_train_path, fs500_seed_from_env
-
-        seed = int(fs500_seed) if fs500_seed is not None else fs500_seed_from_env()
-        raw = apply_fs500_train_path(raw, seed=seed)
     if raw.get("cur_task") == 0 and raw.get("previous_task") is None:
         raw["pretrain_mm_mlp_adapter"] = get_paths(backbone)["PRETRAIN_MM_PROJECTOR"]
     return raw
@@ -972,7 +933,6 @@ def _run_accel_train(
             task_id,
             use_sub_dataset=bool(args.use_sub_dataset),
             backbone=backbone_id,
-            fs500_seed=_resolve_fs500_seed(args),
         )
         bs = None
         bench_bs: dict = {}
@@ -1159,39 +1119,39 @@ EVAL_TASK_MAP = {
     "Vizcap": "vizcap",
     "ChartQA": "chartqa",
     "DocVQA": "docvqa",
-    "DocVQA_v2": "tfp",
+    "DocVQA_v2": "flex",
     "InfographicVQA": "infographicvqa",
     "PMCVQA": "pmcvqa",
     "Roadside": "roadside",
     "ChemVQA": "chemvqa",
     "FloodNetVQA": "floodnetvqa",
-    "AI2D": "tfp",
-    "AI2D_v2": "tfp",
-    "AOKVQA": "tfp",
-    "OKVQA": "tfp",
-    "ArtVQA": "tfp",
-    "FashionVQA": "tfp",
-    "FoodVQA": "tfp",
-    "MathVista": "tfp",
-    "MathVista_v2": "tfp",
-    "PathVQA": "tfp",
-    "PlantVillageVQA": "tfp",
-    "RSVQA": "tfp",
-    "SLAKE": "tfp",
-    "VQARAD": "tfp",
-    "ACL_OCR": "tfp",
-    "ACL_OCR_v2": "tfp",
-    "ACL_Math": "tfp",
-    "ACL_VP": "tfp",
-    "DCL_RS": "tfp",
-    "DCL_Med": "tfp",
-    "DCL_Sci": "tfp",
-    "DCL_Fin": "tfp",
-    "DCL_AD": "tfp",
-    "VQAMed2019": "tfp",
-    "MapQA": "tfp",
-    "StockQA": "tfp",
-    "TQA": "tfp",
+    "AI2D": "flex",
+    "AI2D_v2": "flex",
+    "AOKVQA": "flex",
+    "OKVQA": "flex",
+    "ArtVQA": "flex",
+    "FashionVQA": "flex",
+    "FoodVQA": "flex",
+    "MathVista": "flex",
+    "MathVista_v2": "flex",
+    "PathVQA": "flex",
+    "PlantVillageVQA": "flex",
+    "RSVQA": "flex",
+    "SLAKE": "flex",
+    "VQARAD": "flex",
+    "ACL_OCR": "flex",
+    "ACL_OCR_v2": "flex",
+    "ACL_Math": "flex",
+    "ACL_VP": "flex",
+    "DCL_RS": "flex",
+    "DCL_Med": "flex",
+    "DCL_Sci": "flex",
+    "DCL_Fin": "flex",
+    "DCL_AD": "flex",
+    "VQAMed2019": "flex",
+    "MapQA": "flex",
+    "StockQA": "flex",
+    "TQA": "flex",
 }
 
 
@@ -1214,16 +1174,14 @@ def _method_collects_lora_match(method: str) -> bool:
         return True
     return m in {
         "disco",
-        "disco_base_0715",
-        "disco_hc",
+                "disco_hc",
         "disco_fecam",
         "disco_ranpac",
         "disco_hcsoinn",
         "disco_purelora_stage1",
         "disco_ddas",
         "same",
-        "same_fs500",
-        "same_hc",
+                "same_hc",
         "same_ranpac",
         "same_hcsoinn",
         "same_ddas",
@@ -1250,7 +1208,7 @@ def _method_collects_lora_match(method: str) -> bool:
 
 def _lora_match_log_prefix(method: str) -> str:
     m = str(method).strip().lower()
-    if m in {"same", "same_fs500", "same_hc", "same_ranpac", "same_hcsoinn", "same_ddas"}:
+    if m in {"same", "same_hc", "same_ranpac", "same_hcsoinn", "same_ddas"}:
         return "[SAME-LoRA-match]"
     if m in {
         "hide_llava",
@@ -1267,8 +1225,7 @@ def _lora_match_log_prefix(method: str) -> str:
         return "[PureLoRA-match]"
     if m in {
         "disco",
-        "disco_base_0715",
-        "disco_hc",
+                "disco_hc",
         "disco_fecam",
         "disco_ranpac",
         "disco_hcsoinn",
@@ -1941,8 +1898,8 @@ def _run_evaluation(task: dict, *, result_file: Path, output_dir: Path):
     if eval_task is None:
         raise SystemExit(f"No evaluation task mapping for {task['name']}")
 
-    if eval_task == "tfp":
-        from scripts.experiments.textfingerprintbench.eval_tfp import DATASET_METRIC, evaluate
+    if eval_task == "flex":
+        from backbone.shared.eval.eval_flex import DATASET_METRIC, evaluate
 
         dataset = str(task["name"])
         annotation_file = Path(str(task.get("eval_annotation_path") or task.get("test_data_path")))
@@ -1960,7 +1917,7 @@ def _run_evaluation(task: dict, *, result_file: Path, output_dir: Path):
         )
         print(summary)
         (output_dir / "Result.text").write_text(summary, encoding="utf-8")
-        (output_dir / "tfp_eval.json").write_text(
+        (output_dir / "flex_eval.json").write_text(
             json.dumps(result, ensure_ascii=False, indent=2),
             encoding="utf-8",
         )
@@ -1992,7 +1949,6 @@ def _infer_y_label(model_path: str, checkpoint_task: str) -> str:
 
 
 def cmd_train(args: argparse.Namespace) -> int:
-    _apply_fs500_seed_env(args)
     if str(getattr(args, "method", "") or "").strip().lower() == "zeroshot":
         raise SystemExit(
             "method 'zeroshot' is inference-only (plain LLaVA baseline, no CL training). "
@@ -2063,7 +2019,6 @@ def cmd_train(args: argparse.Namespace) -> int:
             task_id,
             use_sub_dataset=bool(args.use_sub_dataset),
             backbone=backbone_id,
-            fs500_seed=_resolve_fs500_seed(args),
         )
         bs = None
         bench_bs: dict = {}
@@ -2150,8 +2105,7 @@ def cmd_train(args: argparse.Namespace) -> int:
         _log_line(f"log: {log_path}", log_file=log_path, mirror=mirror)
         if str(args.method).strip().lower() in {
             "disco",
-            "disco_base_0715",
-            "disco_hc",
+                        "disco_hc",
             "disco_fecam",
             "disco_ranpac",
             "disco_hcsoinn",
@@ -2210,7 +2164,6 @@ def cmd_train(args: argparse.Namespace) -> int:
 
 
 def cmd_infer(args: argparse.Namespace) -> int:
-    _apply_fs500_seed_env(args)
     # benchmark configs are imported in *this* process
     env = _build_env()
     env["PYPRISM_LOG_LEVEL"] = "DEBUG" if bool(getattr(args, "debug", False)) else "INFER"
@@ -2297,7 +2250,6 @@ def cmd_infer(args: argparse.Namespace) -> int:
                 task_id,
                 use_sub_dataset=bool(args.use_sub_dataset),
                 backbone=backbone_id,
-                fs500_seed=_resolve_fs500_seed(args),
             )
             task = _apply_question_file_override(task, question_file_override)
             eval_task_id_for_routing = (
@@ -2307,7 +2259,7 @@ def cmd_infer(args: argparse.Namespace) -> int:
             )
 
             # output/<backbone>/infer/<benchmark>/<method>/
-            # UCCOTR multi-task: logs under {y}_to_{range}_{stamp}/; single-task stays flat.
+            # Multi-task: logs under {y}_to_{range}_{stamp}/; single-task stays flat.
             log_path = _resolve_infer_log_path(
                 backbone_id=backbone_id,
                 benchmark=args.benchmark,
@@ -2385,8 +2337,7 @@ def cmd_infer(args: argparse.Namespace) -> int:
 
                 if str(args.method).strip().lower() in {
                     "disco",
-                    "disco_base_0715",
-                    "disco_hc",
+                                        "disco_hc",
                     "disco_fecam",
                     "disco_ranpac",
                     "disco_hcsoinn",
@@ -2404,8 +2355,7 @@ def cmd_infer(args: argparse.Namespace) -> int:
             _disco_eval_lora_line: str | None = None
             if str(args.method).strip().lower() in {
                 "disco",
-                "disco_base_0715",
-                "disco_hc",
+                                "disco_hc",
                 "disco_fecam",
                 "disco_ranpac",
                 "disco_hcsoinn",
@@ -2693,7 +2643,7 @@ def cmd_infer(args: argparse.Namespace) -> int:
                 eval_task = EVAL_TASK_MAP.get(task["name"])
                 if eval_task is None:
                     raise RuntimeError(f"No evaluation task mapping for {task['name']}")
-                if eval_task == "tfp":
+                if eval_task == "flex":
                     _run_evaluation(task, result_file=eval_file, output_dir=result_dir)
                     rc = 0
                 else:
@@ -2718,8 +2668,7 @@ def cmd_infer(args: argparse.Namespace) -> int:
 
                 if str(args.method).strip().lower() in {
                     "disco",
-                    "disco_base_0715",
-                    "disco_hc",
+                                        "disco_hc",
                     "disco_fecam",
                     "disco_ranpac",
                     "disco_hcsoinn",
@@ -2838,12 +2787,6 @@ def main() -> None:
     p_train.set_defaults(**{k: v for k, v in cfg["TRAIN_DEFAULTS"].items() if k != "handler"})
     p_train.set_defaults(train_flag_overrides=cfg["TRAIN_FLAG_OVERRIDES"])
     p_train.set_defaults(train_extra_args=cfg["TRAIN_EXTRA_ARGS"])
-    p_train.add_argument(
-        "--fs500-seed",
-        type=int,
-        default=None,
-        help="FS500 experiment: sampling seed (sets PRISM_FS500_SEED; used with --benchmark uccotr_fs500).",
-    )
     p_train.set_defaults(handler=cmd_train)
 
     p_infer = sub.add_parser("infer", help="Infer+eval tasks")
@@ -2950,12 +2893,6 @@ def main() -> None:
             "SAME optimal-oracle：读取 task_id -> task-end router mixture 的 JSON，"
             "按 eval_task_id 固定 mixture 进行推理。"
         ),
-    )
-    p_infer.add_argument(
-        "--fs500-seed",
-        type=int,
-        default=None,
-        help="FS500 experiment: sampling seed (sets PRISM_FS500_SEED).",
     )
     p_infer.set_defaults(**{k: v for k, v in cfg["INFER_DEFAULTS"].items() if k != "handler"})
     p_infer.set_defaults(handler=cmd_infer)

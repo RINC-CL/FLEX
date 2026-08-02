@@ -169,7 +169,7 @@ def _job_to_namespace(job: AccelChunkJob, cfg: AccelModelConfig) -> Namespace:
         optimal_oracle_weights_path=cfg.optimal_oracle_weights_path,
     )
     if job.ui_method == "scienceqa":
-        # UCCOTR ScienceQA eval only scores the option letter; the long ScienceQA
+        # ScienceQA eval only scores the option letter; the long ScienceQA
         # default is for reasoning-style generation and makes accel-eval crawl.
         ns.max_new_tokens = 16
         ns.mm_text_select_layer = ""

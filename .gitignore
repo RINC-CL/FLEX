@@ -7,7 +7,10 @@ logs/
 checkpoints/
 */checkpoints/
 **/results/
-data/
+# Large local datasets (keep tracked FLEX docs under data/FLEX/)
+data/**
+!data/FLEX/
+!data/FLEX/**
 output/
 
 # Local experiment protocols, logs, figures, and generated analysis artifacts.
