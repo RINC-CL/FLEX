@@ -6,7 +6,9 @@ training toolkit for multimodal continual instruction tuning (MCIT).
 
 - **Code:** [RINC-CL/FLEX](https://github.com/RINC-CL/FLEX)
 - **FLEX instruction data:** [Hugging Face · yhyet/FLEX](https://huggingface.co/datasets/yhyet/FLEX)
-- **Figure:** [open the main figure](docs/assets/images/flex-main-figure.pdf)
+- **Figure PDF:** [open the high-resolution figure](docs/assets/images/flex-main-figure.pdf)
+
+[![FLEX main figure](docs/assets/images/flex-main-figure.png)](docs/assets/images/flex-main-figure.pdf)
 
 The repository releases instruction JSON only. Images are not redistributed;
 download them from the original dataset providers listed in
