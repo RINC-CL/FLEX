@@ -1,0 +1,2 @@
+"""SAME-HC method alias."""
+

@@ -1,0 +1,659 @@
+{
+  "name": "FLEX",
+  "full_name": "Fingerprint-reduced Long-horizon EXpert-routing benchmark",
+  "version": "1.0.1",
+  "num_tasks": 34,
+  "cli_id": "flex",
+  "release_date": "2026-08-01",
+  "huggingface": {
+    "dataset_repo": "https://huggingface.co/datasets/yhyet/FLEX",
+    "instructions_zip": "https://huggingface.co/datasets/yhyet/FLEX/resolve/main/FLEX_instructions.zip"
+  },
+  "sampling": {
+    "seed": 20260629,
+    "train_cap": 10000,
+    "test_cap": 3000,
+    "notes": [
+      "ImageNet200_*: 30k train / 3k test per shard (not capped at 10k).",
+      "When a source has fewer than the cap, keep all samples.",
+      "StockQA reuses the prior DCL_Fin split; TQA replaces DCL_Sci."
+    ]
+  },
+  "totals": {
+    "train_samples": 388856,
+    "test_samples": 85037
+  },
+  "task_order": [
+    "ImageNet200_1",
+    "ImageNet200_2",
+    "ImageNet200_3",
+    "ImageNet200_4",
+    "ImageNet200_5",
+    "ArxivQA",
+    "Vizcap",
+    "IconQA",
+    "CLEVR",
+    "Flickr30k",
+    "ScienceQA",
+    "TextVQA",
+    "GQA",
+    "VQAv2",
+    "OCRVQA",
+    "PMCVQA",
+    "DocVQA_v2",
+    "ChartQA",
+    "InfographicVQA",
+    "Roadside",
+    "ChemVQA",
+    "FloodNetVQA",
+    "AI2D_v2",
+    "AOKVQA",
+    "OKVQA",
+    "ArtVQA",
+    "MathVista_v2",
+    "PathVQA",
+    "PlantVillageVQA",
+    "SLAKE",
+    "VQARAD",
+    "ACL_OCR_v2",
+    "TQA",
+    "StockQA"
+  ],
+  "tasks": [
+    {
+      "task_id": 0,
+      "name": "ImageNet200_1",
+      "train_samples": 30000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_COIN_ROOT",
+      "image_root_default": "/path/to/datasets/CoIN",
+      "image_kind": "coin",
+      "source_benchmark": "flex_imagenet",
+      "sample_image_path": "ImageNet_withlabel/ImageNet-1K/train/n01440764/n01440764_10074.JPEG",
+      "files": [
+        "train.json",
+        "test_3000.json",
+        "classes.json"
+      ],
+      "display_name": "ImageNet200_1"
+    },
+    {
+      "task_id": 1,
+      "name": "ImageNet200_2",
+      "train_samples": 30000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_COIN_ROOT",
+      "image_root_default": "/path/to/datasets/CoIN",
+      "image_kind": "coin",
+      "source_benchmark": "flex_imagenet",
+      "sample_image_path": "ImageNet_withlabel/ImageNet-1K/train/n02097474/n02097474_10124.JPEG",
+      "files": [
+        "train.json",
+        "test_3000.json",
+        "classes.json"
+      ],
+      "display_name": "ImageNet200_2"
+    },
+    {
+      "task_id": 2,
+      "name": "ImageNet200_3",
+      "train_samples": 30000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_COIN_ROOT",
+      "image_root_default": "/path/to/datasets/CoIN",
+      "image_kind": "coin",
+      "source_benchmark": "flex_imagenet",
+      "sample_image_path": "ImageNet_withlabel/ImageNet-1K/train/n02669723/n02669723_10007.JPEG",
+      "files": [
+        "train.json",
+        "test_3000.json",
+        "classes.json"
+      ],
+      "display_name": "ImageNet200_3"
+    },
+    {
+      "task_id": 3,
+      "name": "ImageNet200_4",
+      "train_samples": 30000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_COIN_ROOT",
+      "image_root_default": "/path/to/datasets/CoIN",
+      "image_kind": "coin",
+      "source_benchmark": "flex_imagenet",
+      "sample_image_path": "ImageNet_withlabel/ImageNet-1K/train/n03532672/n03532672_10823.JPEG",
+      "files": [
+        "train.json",
+        "test_3000.json",
+        "classes.json"
+      ],
+      "display_name": "ImageNet200_4"
+    },
+    {
+      "task_id": 4,
+      "name": "ImageNet200_5",
+      "train_samples": 30000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_COIN_ROOT",
+      "image_root_default": "/path/to/datasets/CoIN",
+      "image_kind": "coin",
+      "source_benchmark": "flex_imagenet",
+      "sample_image_path": "ImageNet_withlabel/ImageNet-1K/train/n04243546/n04243546_10045.JPEG",
+      "files": [
+        "train.json",
+        "test_3000.json",
+        "classes.json"
+      ],
+      "display_name": "ImageNet200_5"
+    },
+    {
+      "task_id": 5,
+      "name": "ArxivQA",
+      "train_samples": 10000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_UCIT_ROOT",
+      "image_root_default": "/path/to/datasets/UCIT/UCIT",
+      "image_kind": "ucit",
+      "source_benchmark": "ucit",
+      "sample_image_path": "ArxivQA/images/1508.03067_0.jpg",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "ArxivQA"
+    },
+    {
+      "task_id": 6,
+      "name": "Vizcap",
+      "train_samples": 10000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_COIN_ROOT",
+      "image_root_default": "/path/to/datasets/CoIN",
+      "image_kind": "coin",
+      "source_benchmark": "ucit",
+      "sample_image_path": "VizWiz/train/VizWiz_train_00000291.jpg",
+      "files": [
+        "train.json",
+        "test_3000.json",
+        "val_coco_type_3000.json"
+      ],
+      "display_name": "Vizcap"
+    },
+    {
+      "task_id": 7,
+      "name": "IconQA",
+      "train_samples": 10000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_UCIT_ROOT",
+      "image_root_default": "/path/to/datasets/UCIT/UCIT",
+      "image_kind": "ucit",
+      "source_benchmark": "ucit",
+      "sample_image_path": "IconQA/iconqa_data/iconqa/train/fill_in_blank/34550/image.png",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "IconQA"
+    },
+    {
+      "task_id": 8,
+      "name": "CLEVR",
+      "train_samples": 10000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_UCIT_ROOT",
+      "image_root_default": "/path/to/datasets/UCIT/UCIT",
+      "image_kind": "ucit",
+      "source_benchmark": "ucit",
+      "sample_image_path": "CLEVR/images/train/CLEVR_train_037571.png",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "CLEVR"
+    },
+    {
+      "task_id": 9,
+      "name": "Flickr30k",
+      "train_samples": 10000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_UCIT_ROOT",
+      "image_root_default": "/path/to/datasets/UCIT/UCIT",
+      "image_kind": "ucit",
+      "source_benchmark": "ucit",
+      "sample_image_path": "Flickr30k/train/823425327.jpg",
+      "files": [
+        "train.json",
+        "test_3000.json",
+        "val_coco_type_3000.json"
+      ],
+      "display_name": "Flickr30k"
+    },
+    {
+      "task_id": 10,
+      "name": "ScienceQA",
+      "train_samples": 10000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_COIN_ROOT",
+      "image_root_default": "/path/to/datasets/CoIN",
+      "image_kind": "coin",
+      "source_benchmark": "coin",
+      "sample_image_path": "ScienceQA/images/train/1/image.png",
+      "files": [
+        "train.json",
+        "test_3000.json",
+        "eval_annotation/pid_splits.json",
+        "eval_annotation/test.json"
+      ],
+      "display_name": "ScienceQA"
+    },
+    {
+      "task_id": 11,
+      "name": "TextVQA",
+      "train_samples": 10000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_COIN_ROOT",
+      "image_root_default": "/path/to/datasets/CoIN",
+      "image_kind": "coin",
+      "source_benchmark": "coin",
+      "sample_image_path": "TextVQA/train_images/006d10667d17b924.jpg",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "TextVQA"
+    },
+    {
+      "task_id": 12,
+      "name": "GQA",
+      "train_samples": 10000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_COIN_ROOT",
+      "image_root_default": "/path/to/datasets/CoIN",
+      "image_kind": "coin",
+      "source_benchmark": "coin",
+      "sample_image_path": "./GQA/images/2410353.jpg",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "GQA"
+    },
+    {
+      "task_id": 13,
+      "name": "VQAv2",
+      "train_samples": 10000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_COIN_ROOT",
+      "image_root_default": "/path/to/datasets/CoIN",
+      "image_kind": "coin",
+      "source_benchmark": "coin",
+      "sample_image_path": "./COCO2014/train2014/COCO_train2014_000000524311.jpg",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "VQAv2"
+    },
+    {
+      "task_id": 14,
+      "name": "OCRVQA",
+      "train_samples": 10000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_COIN_ROOT",
+      "image_root_default": "/path/to/datasets/CoIN",
+      "image_kind": "coin",
+      "source_benchmark": "coin",
+      "sample_image_path": "OCR-VQA/images/B00O80WCHC.jpg",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "OCRVQA"
+    },
+    {
+      "task_id": 15,
+      "name": "PMCVQA",
+      "train_samples": 10000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_TRIGAP_IMAGE_ROOT",
+      "image_root_default": "/path/to/datasets/TriGap/images",
+      "image_kind": "trigap",
+      "source_benchmark": "trigap",
+      "sample_image_path": "PMCVQA/PMC7898375_FIG4.jpg",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "PMCVQA"
+    },
+    {
+      "task_id": 16,
+      "name": "DocVQA_v2",
+      "train_samples": 10000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_TRIGAP_IMAGE_ROOT",
+      "image_root_default": "/path/to/datasets/TriGap/images",
+      "image_kind": "trigap",
+      "source_benchmark": "trigap",
+      "sample_image_path": "DocVQA/spdocvqa_images/xnbl0037_1.png",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "DocVQA"
+    },
+    {
+      "task_id": 17,
+      "name": "ChartQA",
+      "train_samples": 10000,
+      "test_samples": 2500,
+      "image_root_env": "PRISM_TRIGAP_IMAGE_ROOT",
+      "image_root_default": "/path/to/datasets/TriGap/images",
+      "image_kind": "trigap",
+      "source_benchmark": "trigap",
+      "sample_image_path": "ChartQA/train_0020952.jpg",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "ChartQA"
+    },
+    {
+      "task_id": 18,
+      "name": "InfographicVQA",
+      "train_samples": 10000,
+      "test_samples": 2801,
+      "image_root_env": "PRISM_TRIGAP_IMAGE_ROOT",
+      "image_root_default": "/path/to/datasets/TriGap/images",
+      "image_kind": "trigap",
+      "source_benchmark": "trigap",
+      "sample_image_path": "InfographicVQA/20471.jpeg",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "InfographicVQA"
+    },
+    {
+      "task_id": 19,
+      "name": "Roadside",
+      "train_samples": 10000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_TRIGAP_IMAGE_ROOT",
+      "image_root_default": "/path/to/datasets/TriGap/images",
+      "image_kind": "trigap",
+      "source_benchmark": "trigap",
+      "sample_image_path": "Roadside/train_img/1784_fa2sd4adatasetWest152_420_1621245269_1621245419_268_obstacle.jpg",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "Roadside"
+    },
+    {
+      "task_id": 20,
+      "name": "ChemVQA",
+      "train_samples": 10000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_TRIGAP_IMAGE_ROOT",
+      "image_root_default": "/path/to/datasets/TriGap/images",
+      "image_kind": "trigap",
+      "source_benchmark": "trigap",
+      "sample_image_path": "ChemVQA/train/mol_1684.png",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "ChemVQA"
+    },
+    {
+      "task_id": 21,
+      "name": "FloodNetVQA",
+      "train_samples": 5898,
+      "test_samples": 1833,
+      "image_root_env": "PRISM_TRIGAP_IMAGE_ROOT",
+      "image_root_default": "/path/to/datasets/TriGap/images",
+      "image_kind": "trigap",
+      "source_benchmark": "trigap",
+      "sample_image_path": "FloodNetVQA/train_images/10165.JPG",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "FloodNetVQA"
+    },
+    {
+      "task_id": 22,
+      "name": "AI2D_v2",
+      "train_samples": 1926,
+      "test_samples": 481,
+      "image_root_env": "PRISM_COIN_ROOT",
+      "image_root_default": "/path/to/datasets/CoIN",
+      "image_kind": "coin",
+      "source_benchmark": "flex",
+      "sample_image_path": "AI2D/all_0000002.jpg",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "AI2D"
+    },
+    {
+      "task_id": 23,
+      "name": "AOKVQA",
+      "train_samples": 10000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_COIN_ROOT",
+      "image_root_default": "/path/to/datasets/CoIN",
+      "image_kind": "coin",
+      "source_benchmark": "flex",
+      "sample_image_path": "AOKVQA/all_0000000.jpg",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "AOKVQA"
+    },
+    {
+      "task_id": 24,
+      "name": "OKVQA",
+      "train_samples": 4037,
+      "test_samples": 1009,
+      "image_root_env": "PRISM_COIN_ROOT",
+      "image_root_default": "/path/to/datasets/CoIN",
+      "image_kind": "coin",
+      "source_benchmark": "flex",
+      "sample_image_path": "OKVQA/all_0000001.jpg",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "OKVQA"
+    },
+    {
+      "task_id": 25,
+      "name": "ArtVQA",
+      "train_samples": 10000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_COIN_ROOT",
+      "image_root_default": "/path/to/datasets/CoIN",
+      "image_kind": "coin",
+      "source_benchmark": "flex",
+      "sample_image_path": "ArtVQA/train_0000017.jpg",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "ArtVQA"
+    },
+    {
+      "task_id": 26,
+      "name": "MathVista_v2",
+      "train_samples": 500,
+      "test_samples": 500,
+      "image_root_env": "PRISM_COIN_ROOT",
+      "image_root_default": "/path/to/datasets/CoIN",
+      "image_kind": "coin",
+      "source_benchmark": "flex",
+      "sample_image_path": "MathVista/all_0000000.jpg",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "MathVista"
+    },
+    {
+      "task_id": 27,
+      "name": "PathVQA",
+      "train_samples": 10000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_COIN_ROOT",
+      "image_root_default": "/path/to/datasets/CoIN",
+      "image_kind": "coin",
+      "source_benchmark": "flex",
+      "sample_image_path": "PathVQA/train_0000000.jpg",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "PathVQA"
+    },
+    {
+      "task_id": 28,
+      "name": "PlantVillageVQA",
+      "train_samples": 10000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_COIN_ROOT",
+      "image_root_default": "/path/to/datasets/CoIN",
+      "image_kind": "coin",
+      "source_benchmark": "flex",
+      "sample_image_path": "PlantVillageVQA/train_0000003.JPG",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "PlantVillageVQA"
+    },
+    {
+      "task_id": 29,
+      "name": "SLAKE",
+      "train_samples": 4890,
+      "test_samples": 1052,
+      "image_root_env": "PRISM_COIN_ROOT",
+      "image_root_default": "/path/to/datasets/CoIN",
+      "image_kind": "coin",
+      "source_benchmark": "flex",
+      "sample_image_path": "SLAKE/train_0000000.jpg",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "SLAKE"
+    },
+    {
+      "task_id": 30,
+      "name": "VQARAD",
+      "train_samples": 1792,
+      "test_samples": 451,
+      "image_root_env": "PRISM_COIN_ROOT",
+      "image_root_default": "/path/to/datasets/CoIN",
+      "image_kind": "coin",
+      "source_benchmark": "flex",
+      "sample_image_path": "VQARAD/train_0000000.jpg",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "VQARAD"
+    },
+    {
+      "task_id": 31,
+      "name": "ACL_OCR_v2",
+      "train_samples": 1976,
+      "test_samples": 461,
+      "image_root_env": "PRISM_MLLM_CL_ROOT",
+      "image_root_default": "/path/to/datasets/MLLM-CL",
+      "image_kind": "mllm",
+      "source_benchmark": "mllm_cl_acl",
+      "sample_image_path": "OCR/images/Monkey_150k/DUE_Benchmark/DocVQA/pngs/xnvd0227_27.png",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "ACL_OCR"
+    },
+    {
+      "task_id": 32,
+      "name": "TQA",
+      "train_samples": 7837,
+      "test_samples": 1949,
+      "image_root_env": "PRISM_MLLM_CL_ROOT",
+      "image_root_default": "/path/to/datasets/MLLM-CL",
+      "image_kind": "mllm",
+      "source_benchmark": "tqa",
+      "sample_image_path": "Sci/images/TQA_parts_leaf_3137_4.png",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "TQA"
+    },
+    {
+      "task_id": 33,
+      "name": "StockQA",
+      "train_samples": 10000,
+      "test_samples": 3000,
+      "image_root_env": "PRISM_MLLM_CL_ROOT",
+      "image_root_default": "/path/to/datasets/MLLM-CL",
+      "image_kind": "mllm",
+      "source_benchmark": "stockqa",
+      "sample_image_path": "Fin/images/train/2.png",
+      "files": [
+        "train.json",
+        "test_3000.json"
+      ],
+      "display_name": "StockQA"
+    }
+  ],
+  "excluded_from_release": [
+    "train_full.json",
+    "duplicate aliases such as train_10000.json / test.json when identical to train.json / test_3000.json",
+    "internal repair reports"
+  ],
+  "display_name_policy": "Public task names omit internal _v2 implementation suffixes; VQAv2 is unchanged because it is the official dataset name.",
+  "display_task_order": [
+    "ImageNet200_1",
+    "ImageNet200_2",
+    "ImageNet200_3",
+    "ImageNet200_4",
+    "ImageNet200_5",
+    "ArxivQA",
+    "Vizcap",
+    "IconQA",
+    "CLEVR",
+    "Flickr30k",
+    "ScienceQA",
+    "TextVQA",
+    "GQA",
+    "VQAv2",
+    "OCRVQA",
+    "PMCVQA",
+    "DocVQA",
+    "ChartQA",
+    "InfographicVQA",
+    "Roadside",
+    "ChemVQA",
+    "FloodNetVQA",
+    "AI2D",
+    "AOKVQA",
+    "OKVQA",
+    "ArtVQA",
+    "MathVista",
+    "PathVQA",
+    "PlantVillageVQA",
+    "SLAKE",
+    "VQARAD",
+    "ACL_OCR",
+    "TQA",
+    "StockQA"
+  ]
+}
