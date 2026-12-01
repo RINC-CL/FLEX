@@ -1,9 +1,12 @@
-# FLEX: Soft Task-as-Class Routing for Multimodal Continual Instruction Tuning
+# [AAAI 2027] FLEX: Soft Task-as-Class Routing for Multimodal Continual Instruction Tuning
+
+**Beyond Routing Saturation: A Long-Horizon Class-Incremental Perspective on Expert Routing in Multimodal Continual Instruction Tuning**
 
 This repository contains the official implementation of **FLEX**
 (*Fingerprint-reduced Long-horizon EXpert-routing*), a 34-task benchmark and
 training toolkit for multimodal continual instruction tuning (MCIT).
 
+- **Paper:** [arXiv](https://arxiv.org/abs/2608.01437) · [PDF](https://arxiv.org/pdf/2608.01437)
 - **Code:** [RINC-CL/FLEX](https://github.com/RINC-CL/FLEX)
 - **FLEX instruction data:** [Hugging Face · yhyet/FLEX](https://huggingface.co/datasets/yhyet/FLEX)
 - **Figure PDF:** [open the high-resolution figure](docs/assets/images/flex-main-figure.pdf)
@@ -13,6 +16,10 @@ training toolkit for multimodal continual instruction tuning (MCIT).
 The repository releases instruction JSON only. Images are not redistributed;
 download them from the original dataset providers listed in
 [`data/FLEX/IMAGE_SOURCES.md`](data/FLEX/IMAGE_SOURCES.md).
+
+## News
+
+- **2026-12-01:** FLEX has been accepted to [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/)!
 
 ## What is included
 
@@ -119,6 +126,23 @@ Use `python run.py train -h` and `python run.py infer -h` for all options.
 
 Outputs are written to the gitignored `results/` and `checkpoints/`
 directories.
+
+## Citation
+
+If you use FLEX in your research, please cite our paper:
+
+```bibtex
+@inproceedings{yi2027flex,
+  title     = {Beyond Routing Saturation: A Long-Horizon Class-Incremental Perspective on Expert Routing in Multimodal Continual Instruction Tuning},
+  author    = {Yi, Huiyu and Xu, Yongqi and Zhang, Bogang and Tu, Dunwei and Xu, Zhiming and Xie, Zhen-Hao and Xu, Baile and Shen, Furao},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year      = {2027},
+  eprint    = {2608.01437},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url       = {https://arxiv.org/abs/2608.01437}
+}
+```
 
 ## License
 
