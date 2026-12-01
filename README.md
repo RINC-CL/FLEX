@@ -132,11 +132,10 @@ directories.
 If you use FLEX in your research, please cite our paper:
 
 ```bibtex
-@inproceedings{yi2027flex,
+@misc{yi2026flex,
   title     = {Beyond Routing Saturation: A Long-Horizon Class-Incremental Perspective on Expert Routing in Multimodal Continual Instruction Tuning},
   author    = {Yi, Huiyu and Xu, Yongqi and Zhang, Bogang and Tu, Dunwei and Xu, Zhiming and Xie, Zhen-Hao and Xu, Baile and Shen, Furao},
-  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
-  year      = {2027},
+  year      = {2026},
   eprint    = {2608.01437},
   archivePrefix = {arXiv},
   primaryClass  = {cs.AI},
